@@ -176,6 +176,27 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
 .card:hover{transform:translateY(-5px);border-color:rgba(255,212,0,.65);box-shadow:0 18px 44px rgba(0,0,0,.55),0 0 28px rgba(255,212,0,.22)}
 .banner .blogo{width:76px;height:76px}
 .banner .bic{font-size:58px;line-height:1}
+
+/* Ultra professional effects */
+@keyframes glowPulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes shine{0%{transform:translateX(-130%) skewX(-18deg)}60%,100%{transform:translateX(240%) skewX(-18deg)}}
+@keyframes marqueeMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes heroIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero:before{content:"";position:absolute;inset:-40px -20px auto;height:520px;pointer-events:none;background:radial-gradient(560px 300px at 18% 18%,rgba(255,212,0,.16),transparent 65%),radial-gradient(520px 320px at 86% 10%,rgba(255,212,0,.13),transparent 65%);animation:glowPulse 7s ease-in-out infinite;z-index:0}
+.hero>*{position:relative;z-index:1;animation:heroIn .8s ease both}.hero>*:nth-child(2){animation-delay:.15s}
+.float-chip{animation:floaty 4.5s ease-in-out infinite}.fc-tr{animation-delay:.7s}.fc-bl{animation-delay:1.3s}.fc-br{animation-delay:1.9s}
+.btn-yellow,.view-btn,.wa-btn,.order-wa{position:relative;overflow:hidden}
+.btn-yellow:after,.view-btn:after,.wa-btn:after{content:"";position:absolute;top:0;bottom:0;width:42%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-130%) skewX(-18deg);animation:shine 3.8s ease-in-out infinite;pointer-events:none}
+header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,212,0,.28),0 0 34px rgba(255,212,0,.14);background:rgba(14,14,12,.96)}
+.marquee{overflow:hidden;margin:26px 0 2px;border-top:1px solid var(--border2);border-bottom:1px solid var(--border2);padding:15px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:54px;width:max-content;animation:marqueeMove 30s linear infinite;color:#8f8f84;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:13px;white-space:nowrap}
+.marquee-track span:before{content:"✦ ";color:var(--yellow)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.card{transform-style:preserve-3d;will-change:transform}
+@media(max-width:760px){.hero h1{font-size:clamp(36px,10.2vw,46px)}.float-chip{display:none}.marquee-track{gap:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style></head>
 <body>
 <header><div class="pill">
@@ -192,8 +213,8 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
 <div class="hero" id="home">
 <div>
 <span class="eyebrow">★ Pakistan's Premium Tools Store</span>
-<h1>Everything <span class="y">You Need.</span><br>One <span class="y">Trusted Store.</span></h1>
-<p>ChatGPT Plus, Canva Pro, CapCut Pro aur 32 premium subscriptions — honest PKR prices, instant delivery on WhatsApp, aur payment EasyPaisa, JazzCash ya SadaPay se.</p>
+<h1>Premium Tools.<br><span class="y">Honest Prices.</span><br>Instant Delivery.</h1>
+<p>ToolVault se ChatGPT Plus, Canva Pro, CapCut Pro aur 32+ premium tools — honest PKR prices mein, bina international card ke. Payment EasyPaisa, JazzCash ya SadaPay se, delivery minutes mein WhatsApp par.</p>
 <div class="cta-row"><a class="btn-yellow" href="#tools">🛍 Explore Tools →</a><a class="btn-outline" href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 Join WhatsApp Channel</a></div>
 <div class="mini-trust">
 <div class="mini"><span class="mic">⚡</span><div><small>Instant</small><b>Delivery</b></div></div>
@@ -205,8 +226,9 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
 </div>
 <div class="picks-wrap"><span class="float-chip fc-tl">⚡ <b>Instant</b> Delivery</span><span class="float-chip fc-tr">🛡 <b>Verified</b> Seller</span><span class="float-chip fc-bl">💬 <b>24/7</b> Support</span><span class="float-chip fc-br">💰 Save Up To <b>80%</b></span><div class="picks-panel"><h3>★ Today's Popular Picks</h3><div id="picks"></div><div class="picks-foot"><span><span class="star">★</span> More than <b>32+</b> premium tools available</span><a href="#tools">View All Tools →</a></div></div></div>
 </div>
-<div class="stats"><div><span class="sic">👥</span><div><b>10K+</b><span>Happy Customers</span></div></div><div><span class="sic">⭐</span><div><b>4.9/5</b><span>Average Rating</span><div class="stars">★★★★★</div></div></div><div><span class="sic">⚡</span><div><b>Instant</b><span>Access After Payment</span></div></div><div><span class="sic">🛡</span><div><b>100%</b><span>Secure &amp; Trusted</span></div></div></div>
+<div class="stats"><div><span class="sic">👥</span><div><b data-count="10" data-suffix="K+">10K+</b><span>Happy Customers</span></div></div><div><span class="sic">⭐</span><div><b data-count="4.9" data-decimals="1" data-suffix="/5">4.9/5</b><span>Average Rating</span><div class="stars">★★★★★</div></div></div><div><span class="sic">⚡</span><div><b>Instant</b><span>Access After Payment</span></div></div><div><span class="sic">🛡</span><div><b data-count="100" data-suffix="%">100%</b><span>Secure &amp; Trusted</span></div></div></div>
 
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>ChatGPT Plus</span><span>Canva Pro</span><span>CapCut Pro</span><span>Gemini Advanced</span><span>Claude Pro</span><span>Adobe Creative Cloud</span><span>Filmora Premium</span><span>Leonardo AI</span><span>Midjourney</span><span>Spotify Premium</span><span>ChatGPT Plus</span><span>Canva Pro</span><span>CapCut Pro</span><span>Gemini Advanced</span><span>Claude Pro</span><span>Adobe Creative Cloud</span><span>Filmora Premium</span><span>Leonardo AI</span><span>Midjourney</span><span>Spotify Premium</span></div></div>
 <section id="tools"><div class="sec-head"><span class="eyebrow">● PREMIUM TOOLS</span><h2>Premium Tools at <span class="y">Unbeatable Prices</span></h2><p>Har tool verified, har price honest. Apna tool chuno, plan select karo, WhatsApp par order kar do.</p></div>
 <div class="tools-bar"><div class="chips" id="chips"></div><div class="searchbar"><input id="search" placeholder="Search tools..." oninput="query=this.value;renderTools()"><button onclick="renderTools()">Search</button></div></div>
 <div class="grid" id="grid"></div></section>
@@ -398,5 +420,13 @@ function closeDetail(){
 }
 document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mmenu').classList.remove('open')));
 renderTools();
+
+// Ultra effects: header shadow, reveal, count-up, card tilt
+addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',scrollY>24)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section,.stats,.cta-panel,.box,.review,.pack').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.decimals||0),suf=el.dataset.suffix||'',t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1400);el.textContent=(end*(1-Math.pow(1-k,3))).toFixed(dec)+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+if(matchMedia('(hover:hover)').matches){document.addEventListener('mousemove',e=>{const c=e.target.closest('.card');document.querySelectorAll('.card.tilt').forEach(x=>{if(x!==c){x.classList.remove('tilt');x.style.transform=''}});if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.classList.add('tilt');c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateY(-5px)`})}
 </script>
 </body></html>
