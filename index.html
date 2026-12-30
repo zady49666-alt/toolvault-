@@ -242,6 +242,22 @@ header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,
 .pack .pp:after{content:"";position:absolute;top:0;bottom:0;width:42%;background:linear-gradient(90deg,transparent,rgba(255,212,0,.20),transparent);transform:translateX(-140%) skewX(-18deg);animation:shine 4.2s ease-in-out infinite;pointer-events:none}
 .pack .pp:before{content:"Pack Value";color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-right:auto}
 @media(max-width:760px){.pack-banner{height:138px}.pack-pic .blogo{width:54px;height:54px}.pack-pic .pbrand{font-size:11px}}
+
+/* Editing packs + Z logo + payment colors */
+.z-logo-wrap{display:flex;justify-content:center;margin:0 0 18px}
+.z-logo{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#fff3a6,#FFD400 48%,#b98a00);color:#111;font-size:46px;font-weight:950;letter-spacing:-.04em;border:2px solid rgba(255,212,0,.75);box-shadow:0 0 0 8px rgba(255,212,0,.08),0 18px 44px rgba(0,0,0,.55),0 0 42px rgba(255,212,0,.35);position:relative}
+.z-logo:after{content:"ZAIN";position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.34em;color:var(--yellow);font-weight:900}
+.hero .z-logo-wrap{margin-bottom:30px}
+.pay-easy{color:#22C55E;font-weight:900}.pay-jazz{color:#ff3b57;font-weight:900}.pay-sada{color:#38bdf8;font-weight:900;text-shadow:0 0 14px rgba(56,189,248,.25)}
+.edit-cover{height:172px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;border-bottom:1px solid var(--border2)}
+.edit-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 28%,rgba(255,255,255,.22) 46%,transparent 62%)}
+.edit-cover .free-badge{position:absolute;top:12px;left:12px;background:#FFD400;color:#111;font-size:11px;font-weight:950;letter-spacing:.08em;padding:6px 11px;border-radius:999px;z-index:2}
+.edit-cover .cover-emoji{font-size:58px;line-height:1;filter:drop-shadow(0 12px 22px rgba(0,0,0,.45));position:relative;z-index:1}
+.edit-cover .cover-title{font-size:25px;font-weight:950;letter-spacing:-.02em;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.55);position:relative;z-index:1}
+.edit-cover .cover-sub{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.88);position:relative;z-index:1}
+.pack-cat{color:var(--yellow);font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin-bottom:7px}
+.pack .pp:before{content:"Price"}
+@media(max-width:760px){.z-logo{width:68px;height:68px;font-size:38px}.edit-cover{height:146px}.edit-cover .cover-emoji{font-size:46px}.edit-cover .cover-title{font-size:21px}}
 </style></head>
 <body>
 <header><div class="pill">
@@ -258,8 +274,9 @@ header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,
 <div class="hero" id="home">
 <div>
 <span class="eyebrow">★ Pakistan's Premium Tools Store</span>
+<div class="z-logo-wrap"><div class="z-logo" aria-label="Zain logo">Z</div></div>
 <h1>Premium Tools.<br><span class="y">Honest Prices.</span><br>Instant Delivery.</h1>
-<p>ToolVault se ChatGPT Plus, Canva Pro, CapCut Pro aur 32+ premium tools — honest PKR prices mein, bina international card ke. Payment EasyPaisa, JazzCash ya SadaPay se, delivery minutes mein WhatsApp par.</p>
+<p>ToolVault se ChatGPT Plus, Canva Pro, CapCut Pro aur 32+ premium tools — honest PKR prices mein, bina international card ke. Payment <span class="pay-easy">EasyPaisa</span>, <span class="pay-jazz">JazzCash</span> ya <span class="pay-sada">SadaPay</span> se, delivery minutes mein WhatsApp par.</p>
 <div class="cta-row"><a class="btn-yellow" href="#tools">🛍 Explore Tools →</a><a class="btn-outline" href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 Join WhatsApp Channel</a></div>
 <div class="mini-trust">
 <div class="mini"><span class="mic">⚡</span><div><small>Instant</small><b>Delivery</b></div></div>
@@ -278,7 +295,7 @@ header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,
 <div class="tools-bar"><div class="chips" id="chips"></div><div class="searchbar"><input id="search" placeholder="Search tools..." oninput="query=this.value;renderTools()"><button onclick="renderTools()">Search</button></div></div>
 <div class="grid" id="grid"></div></section>
 
-<section id="packs"><div class="sec-head"><span class="eyebrow">● BEST VALUE</span><h2>Curated <span class="y">Creator Packs</span></h2><p>Bundle mein lo, zyada bachao. Creators aur businesses ke liye best deals.</p></div>
+<section id="packs"><div class="sec-head"><span class="eyebrow">● BEST VALUE</span><h2>Curated <span class="y">Creator Packs</span></h2><p>Free editing packs for creators — claim on WhatsApp, instant delivery.</p></div>
 <div class="packs" id="packRow"></div></section>
 
 <section id="why"><div class="sec-head"><span class="eyebrow">● WHY TOOLVAULT</span><h2>Why Choose <span class="y">ToolVault?</span></h2><p>Hum sirf tools nahi bechte — bharosa, speed aur support bhi dete hain.</p></div>
@@ -395,13 +412,18 @@ function renderTools(){
 const pickIdx=['ChatGPT Plus','Canva Pro','CapCut Pro'].map(n=>TOOLS.findIndex(t=>t.n===n));
 document.getElementById('picks').innerHTML=pickIdx.map(i=>{const t=TOOLS[i];return `<div class="pick-row" onclick="openDetail(${i})"><span class="tile" style="background:${bannerBg(t)}">${logoImg(t,'')||t.i}</span><div><span class="pn">${t.n}</span><span class="flame">🔥 Popular</span><div class="pc">${t.c}</div></div><div class="pp"><small>Starting From</small><b>${fmt(t.p[0])}</b><div class="per">/ ${planLabel(t,0).toLowerCase()}</div></div><span class="arr">→</span></div>`}).join('');
 const PACKS=[
- {n:'Creator Pack',d:'Design + video essentials for creators.',items:['Canva Pro','CapCut Pro','Envato Elements'],price:1999,old:3097},
- {n:'AI Power Pack',d:'Top AI tools in one bundle.',items:['ChatGPT Plus','Gemini Advanced','Perplexity Pro'],price:3999,old:4898},
- {n:'Video Pro Pack',d:'Edit, music and stock for video pros.',items:['CapCut Pro','Artlist','Storyblocks'],price:3499,old:4297},
- {n:'Business Growth Pack',d:'SEO, writing and office tools.',items:['Semrush','Grammarly Premium','Microsoft 365'],price:3999,old:4297}];
-const findTool=name=>TOOLS.find(t=>t.n===name||t.n.startsWith(name)||name.startsWith(t.n.replace(/\s*\(.*\)/,'')))||{n:name,i:'🧰',g:'#10100e'};
-document.getElementById('packRow').innerHTML=PACKS.map(p=>`<article class="pack"><div class="pack-banner">${p.items.map(x=>{const t=findTool(x);return `<div class="pack-pic" style="background:${bannerBg(t)}">${logoImg(t)}<span class="pbrand"${brandStyle(t)}>${brandWord(t)}</span></div>`}).join('')}</div><div class="pack-body"><h3>${p.n}</h3><p>${p.d}</p><ul>${p.items.map(x=>`<li>${x}</li>`).join('')}</ul><div class="pp"><b>${fmt(p.price)}</b><s>${fmt(p.old)}</s></div><button class="view-btn" onclick="orderPack('${p.n}',${p.price})">Claim Pack on WhatsApp</button></div></article>`).join('');
-function orderPack(n,price){window.open(`https://wa.me/${WA}?text=${encodeURIComponent('Assalamualaikum! I want to order '+n+' — '+fmt(price)+' from ToolVault.')}`,'_blank')}
+ {n:'Animated Letter Pack',d:'Colorful animated alphabet letters for titles and intros.',e:'🔤',bg:'linear-gradient(135deg,#7c3aed,#ec4899 55%,#f59e0b)',sub:'A B C • Animated Letters',items:['Animated A–Z letters','Transparent background','Drag & drop ready']},
+ {n:'LUTs Pack',d:'Cinematic color grading LUTs for film-look videos.',e:'🎬',bg:'linear-gradient(135deg,#0f172a,#0e7490 55%,#f59e0b)',sub:'Cinematic Color Grade',items:['Cinematic LUTs','Teal & orange looks','Premiere / CapCut ready']},
+ {n:'GFX Pack',d:'Gaming GFX overlays, thumbnails and design assets.',e:'🎮',bg:'linear-gradient(135deg,#111827,#7c2d12 55%,#dc2626)',sub:'Gaming GFX Assets',items:['Thumbnail GFX','Overlays & effects','Stream design assets']},
+ {n:'Background Music Pack',d:'Royalty-free background music for videos and reels.',e:'🎵',bg:'linear-gradient(135deg,#052e16,#16a34a 55%,#84cc16)',sub:'Royalty-Free Music',items:['Background tracks','Reels & vlog music','No copyright claim']},
+ {n:'Glowing Icons Pack',d:'Neon glowing icons for edits, UI and thumbnails.',e:'✨',bg:'linear-gradient(135deg,#020617,#155e75 50%,#22d3ee)',sub:'Neon Glow Icons',items:['Glowing icon set','Neon style','Transparent PNG']},
+ {n:'Motion Background Pack',d:'Animated motion backgrounds for intros and scenes.',e:'🌌',bg:'linear-gradient(135deg,#1e1b4b,#6d28d9 55%,#db2777)',sub:'Motion Backgrounds',items:['Animated backgrounds','Loop ready','HD quality']},
+ {n:'Animated Arrows Pack',d:'Animated arrows, pointers and callout elements.',e:'➡️',bg:'linear-gradient(135deg,#7f1d1d,#ea580c 55%,#facc15)',sub:'Arrows & Pointers',items:['Animated arrows','Callout pointers','Tutorial ready']},
+ {n:'Animated Icons Pack',d:'Animated social and UI icons for modern edits.',e:'💫',bg:'linear-gradient(135deg,#082f49,#0369a1 55%,#38bdf8)',sub:'Animated UI Icons',items:['Social icons','UI animations','Transparent background']},
+ {n:'All-in-One Editing Pack',d:'Complete editing bundle — everything in one pack.',e:'🧰',bg:'linear-gradient(135deg,#111827,#b45309 55%,#FFD400)',sub:'Complete Bundle',items:['Letters + LUTs + GFX','Music + icons + arrows','Motion backgrounds']},
+ {n:'Super Editing Pack',d:'Premium super bundle for pro video editors.',e:'🚀',bg:'linear-gradient(135deg,#09090b,#701a75 55%,#f472b6)',sub:'Pro Editor Bundle',items:['Super asset collection','Pro editing elements','Best for creators']}];
+document.getElementById('packRow').innerHTML=PACKS.map(p=>`<article class="pack"><div class="edit-cover" style="background:${p.bg}"><span class="free-badge">FREE</span><div class="cover-emoji">${p.e}</div><div class="cover-title">${p.n}</div><div class="cover-sub">${p.sub}</div></div><div class="pack-body"><div class="pack-cat">Editing Packs</div><h3>${p.n}</h3><p>${p.d}</p><ul>${p.items.map(x=>`<li>${x}</li>`).join('')}</ul><div class="pp"><b>FREE</b><s>Paid Pack</s></div><button class="view-btn" onclick="orderPack('${p.n}')">👁 View Details &amp; Claim on WhatsApp</button></div></article>`).join('');
+function orderPack(n){window.open(`https://wa.me/${WA}?text=${encodeURIComponent('Assalamualaikum! I want to claim the FREE '+n+' from ToolVault. Please send details.')}`,'_blank')}
 function policy(name){toast(name+' — details WhatsApp par mil jayengi')}
 function openDetail(idx){
  detailIdx=idx;detailPlan=0;couponApplied=false;const t=TOOLS[idx];
