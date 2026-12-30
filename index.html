@@ -1,681 +1,475 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ToolVault — Premium Tools, Honest Prices | ChatGPT Plus, Canva Pro, CapCut Pro in Pakistan</title>
-<meta name="description" content="ToolVault — premium AI, design, video and streaming subscriptions in Pakistan at honest prices. ChatGPT Plus Rs 2,199, Canva Pro Rs 899, CapCut Pro Rs 899. Order on WhatsApp, pay via EasyPaisa, JazzCash or SadaPay.">
+<meta name="description" content="ToolVault is a digital tools agency in Pakistan. Buy ChatGPT Plus, Canva Pro, CapCut Pro, Gemini and 32 premium tool subscriptions at honest PKR prices. Pay via EasyPaisa, SadaPay or JazzCash, order on WhatsApp, fast delivery with replacement warranty.">
+<meta name="keywords" content="ChatGPT Plus Pakistan, Canva Pro Pakistan, CapCut Pro, Gemini subscription, premium tools Pakistan, ToolVault, AI tools subscription PKR">
 <meta property="og:title" content="ToolVault — Premium Tools, Honest Prices">
-<meta property="og:description" content="32+ premium tools, instant WhatsApp delivery, EasyPaisa/JazzCash/SadaPay payment.">
+<meta property="og:description" content="32 premium tool subscriptions in Pakistan. WhatsApp ordering, EasyPaisa/SadaPay/JazzCash payment, replacement warranty.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23FFD60A'/><text x='50' y='68' font-size='58' font-weight='900' text-anchor='middle' font-family='Arial'>T</text></svg>">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23f5c518'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23111' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23111'/%3E%3C/svg%3E">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#050505;--card:#141414;--line:#2a2a2a;--gold:#FFD60A;--gold2:#ffbe0b;--muted:#a8a8a8;--green:#2ee66b}
+:root{--bg:#070707;--bg2:#0e0d08;--card:#141310;--gold:#f5c518;--gold2:#ffd83d;--text:#fff;--muted:#b8b4a6;--line:#2a2718;--green:#25d366}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:#fff;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;overflow-x:hidden;line-height:1.55}
-a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}section{padding:72px 0}
-.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:12px;text-align:center;text-transform:uppercase}
-h2.sec{font-size:clamp(30px,4.5vw,46px);font-weight:900;text-align:center;margin:10px 0 8px;letter-spacing:-.5px}
-h2.sec span{color:var(--gold)}
-.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#000;font-weight:800;border:none;border-radius:999px;padding:14px 28px;font-size:15px;transition:.2s}
-.btn:hover{background:var(--gold2);transform:translateY(-2px)}
-.btn.outline{background:transparent;color:#fff;border:2px solid #444}.btn.outline:hover{border-color:var(--gold);color:var(--gold)}
-header{position:sticky;top:12px;z-index:100;padding:0 14px}
-.pillbar{max-width:1200px;margin:0 auto;background:rgba(20,20,20,.92);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;display:flex;align-items:center;gap:18px;padding:10px 14px 10px 18px;box-shadow:0 12px 40px rgba(0,0,0,.6)}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px}
-.logo .t{width:40px;height:40px;border-radius:50%;background:var(--gold);color:#000;display:grid;place-items:center;font-size:21px;font-weight:900;box-shadow:0 0 22px rgba(255,214,10,.45)}
-.logo span{color:var(--gold)}
-nav.main{margin:0 auto;display:flex;gap:30px;font-weight:600;color:#ddd}nav.main a:hover{color:var(--gold)}
-.hactions{display:flex;align-items:center;gap:10px;margin-left:auto}
-.iconbtn{width:42px;height:42px;border-radius:50%;background:#222;border:1px solid var(--line);color:#fff;font-size:17px;display:grid;place-items:center;position:relative}
-.iconbtn:hover{border-color:var(--gold)}
-.wapill{background:var(--gold);color:#000;font-weight:800;border-radius:999px;padding:11px 20px;display:inline-flex;gap:7px;align-items:center}
-.cartcount{position:absolute;top:-5px;right:-5px;background:var(--gold);color:#000;font-size:11px;font-weight:900;border-radius:50%;width:19px;height:19px;display:grid;place-items:center}
+body{background:radial-gradient(900px 500px at 50% -100px,rgba(245,197,24,.18),transparent),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;padding-bottom:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:12px;z-index:50;margin:12px auto 0;max-width:1240px;padding:0 14px}
+.pill{display:flex;align-items:center;gap:14px;background:rgba(16,15,10,.92);border:1px solid var(--line);border-radius:999px;padding:9px 16px;backdrop-filter:blur(10px);box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;white-space:nowrap}
+.logo-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(145deg,var(--gold2),#c99700);display:grid;place-items:center;color:#111;font-size:20px;transition:transform .6s}
+.logo:hover .logo-mark{transform:rotate(180deg)}
+.logo b{color:var(--gold)}
+nav.main{display:flex;gap:4px;margin:0 auto}
+nav.main a{padding:8px 13px;border-radius:999px;font-size:14.5px;color:#e8e4d6}
+nav.main a:hover,nav.main a.active{background:var(--gold);color:#111;font-weight:700}
+.icon-btn{background:none;border:0;color:#fff;font-size:19px;cursor:pointer;padding:6px}
+.wa-btn{background:var(--gold);color:#111;font-weight:800;border-radius:999px;padding:9px 18px;display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.wa-btn:hover{background:var(--gold2)}
+.cart-btn{position:relative;background:#1c1a12;border:1px solid var(--line);color:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700}
+.cart-count{position:absolute;top:-7px;right:-5px;background:var(--gold);color:#111;border-radius:999px;font-size:11px;padding:1px 6px;font-weight:900}
 .burger{display:none}
-.drawer{display:none;max-width:1200px;margin:8px auto 0;background:#141414;border:1px solid var(--line);border-radius:20px;padding:14px;max-height:72vh;overflow:auto}
-.drawer.open{display:block}.drawer a{display:block;padding:13px 14px;border-radius:12px;font-weight:700}
-.drawer a:hover{background:#222;color:var(--gold)}
-.drawer .close{float:right;background:#222;color:#fff;border:1px solid var(--line);border-radius:50%;width:38px;height:38px}
-.hero{padding:64px 0 44px;position:relative}
-.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(600px 340px at 78% 30%,rgba(255,214,10,.14),transparent 65%),radial-gradient(500px 300px at 12% 10%,rgba(255,214,10,.07),transparent 60%);pointer-events:none}
-.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;position:relative}
-.badge{display:inline-flex;border:1px solid rgba(255,214,10,.5);color:var(--gold);border-radius:999px;padding:7px 16px;font-size:12.5px;font-weight:800;letter-spacing:1px;background:rgba(255,214,10,.06)}
-.hero h1{font-size:clamp(42px,6.2vw,72px);line-height:1.04;font-weight:900;letter-spacing:-1.5px;margin:20px 0 16px}
-.hero h1 span{color:var(--gold)}
-.hero p.lead{color:var(--muted);font-size:17.5px;max-width:540px}
-.heroBtns{display:flex;gap:14px;margin:28px 0 34px;flex-wrap:wrap}
-.stats{display:flex;gap:38px;flex-wrap:wrap}.stats b{font-size:26px;display:block}
-.stats b i{color:var(--gold);font-style:normal}.stats small{color:var(--muted)}
-.visual{position:relative;background:linear-gradient(160deg,#1c1c1c,#0d0d0d);border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 70px rgba(255,214,10,.12)}
-.visual h3{font-size:15px;letter-spacing:2px;color:var(--gold);margin-bottom:16px}
-.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.tile{border-radius:18px;padding:20px 16px;min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;transition:.2s;border:1px solid rgba(255,255,255,.12)}
-.tile:hover{transform:translateY(-4px)}.tile b{font-size:21px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.tile .pr{color:var(--gold);font-weight:900}
-.floatb{position:absolute;background:#1e1e1e;border:1px solid rgba(255,214,10,.45);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.55);animation:float 3.4s ease-in-out infinite;z-index:2}
-.floatb.f1{top:-16px;right:26px}.floatb.f2{bottom:-16px;left:26px;animation-delay:1.2s}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;background:#0a0a0a}
-.mtrack{display:flex;gap:52px;width:max-content;animation:scroll 26s linear infinite;color:#888;font-weight:800;font-size:17px;white-space:nowrap}
-.mtrack b{color:var(--gold)}@keyframes scroll{to{transform:translateX(-50%)}}
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:44px 0 6px}
-.trust .ti{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}
-.trust .ic{font-size:28px}.trust b{display:block;margin:8px 0 3px}.trust small{color:var(--muted)}
-.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
-.chip{background:#171717;border:1px solid var(--line);color:#ddd;border-radius:999px;padding:10px 20px;font-weight:700;font-size:14px}
-.chip.on{background:var(--gold);color:#000;border-color:var(--gold)}
-.searchbar{max-width:520px;margin:0 auto 34px;display:flex;align-items:center;gap:10px;background:#141414;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 20px}
-.searchbar input{flex:1;background:none;border:none;outline:none;color:#fff;font-size:15px;min-width:0}
-.searchbar button{background:var(--gold);border:none;border-radius:999px;padding:10px 20px;font-weight:800}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.22s}
-.card:hover{transform:translateY(-5px);border-color:rgba(255,214,10,.55);box-shadow:0 20px 45px rgba(0,0,0,.55)}
-.banner{position:relative;aspect-ratio:16/8.2;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden}
-.banner .brandword{font-size:clamp(24px,2.4vw,34px);font-weight:900;text-shadow:0 3px 16px rgba(0,0,0,.65);text-align:center;padding:0 10px;z-index:1}
-.banner .bicon{position:absolute;font-size:88px;opacity:.16;right:6px;bottom:-16px}
-.catpill{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.25);font-size:11px;font-weight:800;border-radius:999px;padding:5px 12px;z-index:2}
-.bestpill{position:absolute;top:12px;right:12px;background:var(--gold);color:#000;font-size:11px;font-weight:900;border-radius:999px;padding:5px 12px;z-index:2}
-.cbody{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.cbody h3{font-size:18px;cursor:pointer}.cbody h3:hover{color:var(--gold)}
-.desc{color:var(--muted);font-size:13.5px;min-height:40px}
-.stars{color:var(--gold);font-size:14px;font-weight:700}.stars small{color:var(--muted);font-weight:500}
-.from{color:var(--muted);font-size:12px;margin-top:6px}
-.pricerow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.price{font-size:25px;font-weight:900}.old{color:#777;text-decoration:line-through;font-size:14px}.per{color:var(--muted);font-size:13px}
-.stock{color:var(--green);font-size:13px;font-weight:700}
-.viewbtn{margin-top:auto;background:var(--gold);color:#000;border:none;border-radius:999px;padding:13px;font-weight:900;font-size:14.5px;width:100%}
-.viewbtn:hover{background:var(--gold2)}
-.cardrow{display:flex;gap:8px;margin-top:8px}
-.mini{flex:1;background:#1f1f1f;border:1px solid var(--line);color:#eee;border-radius:999px;padding:10px 6px;font-weight:700;font-size:13px}
-.mini:hover{border-color:var(--gold);color:var(--gold)}
-.empty{text-align:center;color:var(--muted);padding:50px 0;grid-column:1/-1}
-.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.pack{background:linear-gradient(170deg,#1d1a08,#141414 55%);border:1px solid rgba(255,214,10,.4);border-radius:20px;padding:24px;display:flex;flex-direction:column}
-.pack .tag{align-self:flex-start;background:var(--gold);color:#000;font-size:11px;font-weight:900;border-radius:999px;padding:5px 12px;letter-spacing:1px}
-.pack h3{font-size:21px;margin:14px 0 6px}.pack p{color:var(--muted);font-size:13.5px}
-.pack ul{list-style:none;margin:14px 0;font-size:14px}
-.pack ul li{padding:5px 0;border-bottom:1px dashed #2c2c2c}
-.pack ul li:before{content:'✓ ';color:var(--gold);font-weight:900}
-.pack .val{color:var(--muted);font-size:13px}.pack .val s{color:#777}
-.pack .pprice{font-size:30px;font-weight:900;margin:2px 0 14px}.pack .pprice span{color:var(--gold)}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.why .w{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.why .ic{width:52px;height:52px;border-radius:16px;background:rgba(255,214,10,.12);display:grid;place-items:center;font-size:25px;margin-bottom:14px}
-.why p{color:var(--muted);font-size:14px;margin-top:6px}
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.rev .who{display:flex;gap:12px;align-items:center;margin-top:16px}
-.avatar{width:44px;height:44px;border-radius:50%;background:var(--gold);color:#000;font-weight:900;display:grid;place-items:center}
-.rev small{color:var(--muted);display:block}.rev p{color:#ddd;font-size:14.5px;margin-top:10px}
-.cta{background:linear-gradient(150deg,#241e04,#111 60%);border:1px solid rgba(255,214,10,.45);border-radius:28px;padding:56px 30px;text-align:center}
-.cta h2{font-size:clamp(30px,4.5vw,46px);font-weight:900}.cta h2 span{color:var(--gold)}
-.cta p{color:var(--muted);margin:12px auto 26px;max-width:560px}
-footer{border-top:1px solid var(--line);padding:38px 0 110px;text-align:center;color:var(--muted);font-size:14px;background:#080808}
-footer .flinks{display:flex;gap:24px;justify-content:center;margin:14px 0;flex-wrap:wrap}
+.mobile-menu{display:none;background:#12110b;border:1px solid var(--line);border-radius:20px;margin-top:8px;padding:14px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:11px 12px;border-radius:12px}
+.mobile-menu a:hover{background:#1e1c12}
+.hero{text-align:center;padding:64px 18px 30px}
+.badge{display:inline-block;border:1px solid #554a16;color:var(--gold2);border-radius:999px;padding:7px 18px;font-size:12.5px;letter-spacing:2px;font-weight:700;background:rgba(245,197,24,.06)}
+.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.08;font-weight:950;margin:22px auto 16px;max-width:900px}
+.hero h1 .y{color:var(--gold);text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:10px;text-decoration-color:rgba(245,197,24,.55)}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 26px;font-size:17px}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-gold{background:var(--gold);color:#111;font-weight:900;padding:15px 32px;border-radius:999px;font-size:16px}
+.btn-ghost{border:1px solid var(--line);padding:15px 32px;border-radius:999px;font-weight:700;background:rgba(255,255,255,.03)}
+.searchbar{max-width:640px;margin:30px auto 0;display:flex;background:#12110b;border:1px solid var(--line);border-radius:999px;padding:5px}
+.searchbar input{flex:1;background:none;border:0;color:#fff;padding:12px 18px;font-size:15px;outline:none;min-width:0}
+.searchbar button{background:var(--gold);border:0;border-radius:999px;padding:0 24px;font-weight:900;cursor:pointer}
+.trust-chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px;color:#ddd6bd;font-size:13.5px}
+.trust-chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:rgba(255,255,255,.02)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);max-width:980px;margin:44px auto 0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(255,255,255,.02)}
+.stats div{padding:20px 10px;text-align:center;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{font-size:28px;color:var(--gold);display:block}
+.stats span{color:var(--muted);font-size:13px}
+section{padding:58px 0 10px}
+.sec-head{text-align:center;margin-bottom:30px}
+.sec-head h2{font-size:clamp(27px,4.5vw,42px);font-weight:950}
+.sec-head h2 .y{color:var(--gold)}
+.sec-head p{color:var(--muted);margin-top:8px}
+.picks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pick{background:linear-gradient(160deg,#1a1810,#100f0a);border:1px solid var(--line);border-radius:20px;padding:20px;cursor:pointer;transition:.25s}
+.pick:hover{transform:translateY(-4px);border-color:var(--gold)}
+.pick .ic{font-size:30px}
+.pick h3{margin:10px 0 4px}
+.pick .pr{color:var(--gold);font-weight:900;font-size:19px}
+.pick small{color:var(--muted)}
+.cat-title{font-size:22px;font-weight:900;margin:34px 0 16px}
+.cat-title span{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#554a16}
+.banner{height:92px;display:flex;align-items:center;justify-content:center;font-size:38px;position:relative}
+.stock{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.55);color:#7dff9a;font-size:11px;font-weight:800;border-radius:999px;padding:3px 10px}
+.save{position:absolute;top:10px;right:10px;background:var(--gold);color:#111;font-size:11px;font-weight:900;border-radius:999px;padding:3px 10px}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:17px}
+.card .desc{color:var(--muted);font-size:13.5px;flex:1}
+.plans{display:flex;gap:6px;flex-wrap:wrap}
+.plan{border:1px solid var(--line);background:#0d0c08;color:#e8e4d6;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.plan.sel{background:var(--gold);color:#111;font-weight:900;border-color:var(--gold)}
+.price-row{display:flex;align-items:baseline;gap:9px}
+.price{font-size:21px;font-weight:950;color:var(--gold)}
+.old{color:#777;text-decoration:line-through;font-size:14px}
+.card-btns{display:flex;gap:8px}
+.add{flex:1;background:var(--gold);border:0;border-radius:12px;padding:11px;font-weight:900;cursor:pointer}
+.wa-order{flex:1;text-align:center;border:1px solid #1f5c38;color:#7dff9a;border-radius:12px;padding:10px;font-weight:800;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px}
+.chip{border:1px solid var(--line);background:#12110b;color:#e8e4d6;border-radius:999px;padding:8px 17px;cursor:pointer;font-weight:700}
+.chip.sel{background:var(--gold);color:#111}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.box .ic{font-size:30px;margin-bottom:10px}
+.box h3{margin-bottom:7px}
+.box p{color:var(--muted);font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:linear-gradient(160deg,#1a1810,#100f0a);border:1px solid var(--line);border-radius:20px;padding:24px;text-align:center}
+.step .n{width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--gold);color:#111;font-weight:950;display:grid;place-items:center;font-size:19px}
+.step p{color:var(--muted);font-size:14.5px}
+table.compare{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+table.compare th,table.compare td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:14.5px}
+table.compare th{background:#1a1810}
+table.compare td.yes{color:#7dff9a;font-weight:800}
+table.compare td.no{color:#ff8a8a}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px 20px;margin-bottom:11px}
+summary{cursor:pointer;font-weight:800}
+details p{color:var(--muted);margin-top:9px;font-size:14.5px}
+.page-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;margin-bottom:16px}
+.page-box h3{margin-bottom:10px;color:var(--gold2)}
+.page-box p,.page-box li{color:var(--muted);font-size:14.5px}
+.page-box ul{margin:8px 0 0 19px}
+footer{margin-top:70px;border-top:1px solid var(--line);background:#0a0906;padding:52px 0 30px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:30px}
+footer h4{margin-bottom:13px}
+footer a,footer p{color:var(--muted);font-size:14px;display:block;margin-bottom:8px}
 footer a:hover{color:var(--gold)}
-.bottomnav{display:none}
-.wafloat{position:fixed;right:18px;bottom:96px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:27px;box-shadow:0 12px 32px rgba(0,0,0,.55)}
-#detailView{display:none;padding:34px 0 80px}#detailView.open{display:block}
-.back{background:#1a1a1a;border:1px solid var(--line);color:#fff;border-radius:999px;padding:11px 22px;font-weight:800;margin-bottom:22px}
-.back:hover{border-color:var(--gold);color:var(--gold)}
-.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
-.dbanner{border-radius:24px;min-height:320px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid var(--line)}
-.dbanner .brandword{font-size:clamp(40px,6vw,64px);font-weight:900;text-shadow:0 4px 22px rgba(0,0,0,.65);text-align:center;padding:0 16px;z-index:1}
-.dbanner .bicon{position:absolute;font-size:170px;opacity:.15;right:10px;bottom:-30px}
-.dbadges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.dbadge{border:1px solid var(--line);background:#171717;border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:800}
-.dbadge.gold{background:var(--gold);color:#000;border-color:var(--gold)}
-.dbadge.green{color:var(--green);border-color:rgba(46,230,107,.5)}
-#detailView h1{font-size:clamp(32px,4.6vw,48px);font-weight:900;letter-spacing:-1px}
-.dmeta{color:var(--muted);margin:8px 0 14px}.dmeta .stars{font-size:16px}
-.accept{margin:20px 0}.accept b{letter-spacing:2px;font-size:12px;color:var(--muted)}
-.paypills{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.paypill{border:1px solid rgba(255,214,10,.5);background:rgba(255,214,10,.07);border-radius:999px;padding:9px 18px;font-weight:800;font-size:14px}
-.social{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
-.social .s{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center}
-.social b{font-size:22px;color:var(--gold);display:block}.social small{color:var(--muted)}
-.ticks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px;font-size:14px;font-weight:600}
-.ticks div:before{content:'✓ ';color:var(--green);font-weight:900}
-.plans{margin-top:44px}
-.coupon{display:flex;gap:10px;max-width:480px;margin:0 auto 8px}
-.coupon input{flex:1;background:#141414;border:1px solid var(--line);border-radius:999px;padding:13px 20px;color:#fff;outline:none;min-width:0;text-transform:uppercase}
-.coupon button{background:var(--gold);border:none;border-radius:999px;padding:13px 26px;font-weight:900}
-#couponMsg{text-align:center;min-height:24px;font-size:14px;margin-bottom:16px}
-.plangrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:0 auto}
-.plan{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:26px;text-align:center;position:relative}
-.plan.pop{border-color:var(--gold);box-shadow:0 0 44px rgba(255,214,10,.16)}
-.plan .popTag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:#000;font-size:11px;font-weight:900;border-radius:999px;padding:5px 16px;letter-spacing:1px;white-space:nowrap}
-.plan h4{font-size:18px}
-.plan .disc{display:inline-block;background:rgba(46,230,107,.14);color:var(--green);font-weight:900;font-size:12px;border-radius:999px;padding:4px 12px;margin:10px 0}
-.plan .pold{color:#777;text-decoration:line-through}
-.plan .pprice{font-size:34px;font-weight:900}
-.plan .pper{color:var(--muted);font-size:13.5px;margin-bottom:18px}
-.plan .btn{width:100%;justify-content:center}
-.accs{max-width:860px;margin:48px auto 0;display:grid;gap:12px}
-details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:6px 22px}
-summary{cursor:pointer;font-weight:800;padding:16px 0;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'＋';float:right;color:var(--gold)}
-details[open] summary:after{content:'－'}
-details .accbody{color:var(--muted);padding:0 0 18px;font-size:14.5px}
-details ul{list-style:none}details li{padding:4px 0}
-details li:before{content:'✓ ';color:var(--gold);font-weight:900}
-.also{margin-top:56px}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:200;padding:18px;overflow:auto}
-.modal.open{display:block}
-.mbox{max-width:560px;margin:40px auto;background:#141414;border:1px solid var(--line);border-radius:24px;padding:28px}
-.mbox h3{font-size:22px;margin-bottom:16px}
-.mclose{float:right;background:#222;border:1px solid var(--line);color:#fff;border-radius:50%;width:38px;height:38px}
-.citem{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed #2c2c2c;font-size:14.5px}
-.citem button{background:none;border:none;color:#ff8a8a;font-weight:800}
-.paybox{background:#1b1b1b;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;font-size:14.5px;line-height:2}
-.copybtn{background:var(--gold);border:none;border-radius:999px;padding:5px 15px;font-weight:900;margin-left:8px}
-.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%) translateY(20px);background:var(--gold);color:#000;font-weight:900;border-radius:999px;padding:12px 26px;opacity:0;pointer-events:none;transition:.25s;z-index:300;max-width:92vw;text-align:center}
+.copy{text-align:center;color:#777;font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:20px}
+.bottom-nav{display:none}
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:100;align-items:flex-end;justify-content:center}
+.modal-bg.open{display:flex}
+.modal{background:#141310;border:1px solid var(--line);border-radius:24px 24px 0 0;width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:26px}
+@media(min-width:700px){.modal{border-radius:24px;margin-bottom:4vh}}
+.modal h3{font-size:21px;margin-bottom:14px}
+.cart-item{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.cart-item button{background:none;border:0;color:#ff8a8a;cursor:pointer;font-size:16px}
+.total-row{display:flex;justify-content:space-between;font-size:18px;font-weight:950;padding:16px 0}
+.pay-method{border:1px solid var(--line);border-radius:16px;padding:15px 17px;margin-bottom:11px;background:#0d0c08}
+.pay-method b{display:block}
+.pay-method .num{color:var(--gold);font-size:18px;font-weight:900;letter-spacing:.5px}
+.pay-method small{color:var(--muted)}
+.big-wa{display:block;text-align:center;background:var(--green);color:#062b16;font-weight:950;padding:16px;border-radius:14px;font-size:16.5px;margin-top:14px}
+.close-x{float:right;background:#22201a;border:0;color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:16px}
+.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--gold);color:#111;font-weight:900;padding:12px 24px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:120;white-space:nowrap}
 .toast.show{opacity:1;transform:translateX(-50%)}
+@media(max-width:1024px){.grid,.picks{grid-template-columns:repeat(3,1fr)}nav.main{display:none}.burger{display:block}.cols,.steps{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){
+ body{padding-bottom:92px}
+ .grid,.picks{grid-template-columns:repeat(2,1fr);gap:11px}
+ .cols,.steps{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stats div{border-bottom:1px solid var(--line)}
+ .hero{padding:40px 14px 16px}
+ .cta-row a{flex:1;text-align:center}
+ .wa-btn span{display:none}
+ .wa-btn{padding:9px 14px}
+ .cart-btn{padding:8px 11px}
+ .logo{font-size:18px}
+ .card-body{padding:12px}
+ .banner{height:70px;font-size:30px}
+ .price{font-size:17px}
+ .card-btns{flex-direction:column}
+ .foot-grid{grid-template-columns:1fr}
+ .bottom-nav{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:60;background:rgba(20,19,13,.96);border:1px solid #554a16;border-radius:999px;padding:8px 6px;justify-content:space-around;box-shadow:0 12px 40px rgba(0,0,0,.6)}
+ .bottom-nav a{display:flex;flex-direction:column;align-items:center;font-size:11.5px;color:#ddd6bd;padding:4px 10px;gap:2px}
+ .bottom-nav a .bi{font-size:19px}
+ .bottom-nav a.active{color:var(--gold);font-weight:900}
+ .bottom-nav a.active .bi{background:var(--gold);color:#111;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-top:-20px;border:3px solid #141310}
+}
+@media(max-width:380px){.grid,.picks{grid-template-columns:1fr}}
 
-/* ===== Rich VIP background (not plain) ===== */
-body{background:
- radial-gradient(900px 520px at 85% -5%,rgba(255,214,10,.16),transparent 60%),
- radial-gradient(800px 500px at -10% 22%,rgba(124,58,237,.14),transparent 60%),
- radial-gradient(900px 560px at 110% 55%,rgba(0,196,204,.10),transparent 60%),
- radial-gradient(800px 520px at 0% 85%,rgba(255,122,0,.10),transparent 60%),
- linear-gradient(180deg,#070604,#050505 30%,#06060a 65%,#050505)}
-body:before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
- background-image:linear-gradient(rgba(255,214,10,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,214,10,.035) 1px,transparent 1px);
- background-size:56px 56px;
- -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);
- mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
-header,main,footer,#detailView{position:relative;z-index:1}
-.pillbar{background:linear-gradient(135deg,rgba(38,32,8,.94),rgba(18,18,22,.94) 55%,rgba(28,20,44,.94));border-color:rgba(255,214,10,.35);box-shadow:0 14px 44px rgba(0,0,0,.65),0 0 34px rgba(255,214,10,.14)}
-.hero{background:
- radial-gradient(720px 420px at 82% 18%,rgba(255,214,10,.22),transparent 62%),
- radial-gradient(560px 380px at 8% 0%,rgba(124,58,237,.20),transparent 62%),
- radial-gradient(500px 340px at 45% 110%,rgba(0,196,204,.12),transparent 62%),
- linear-gradient(180deg,rgba(255,214,10,.05),transparent 70%)}
-.hero:after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.55;
- background-image:radial-gradient(rgba(255,214,10,.5) 1.2px,transparent 1.6px),radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.4px);
- background-size:90px 90px,140px 140px;background-position:0 0,45px 60px;
- -webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
-.visual{background:linear-gradient(155deg,#2a2208,#14141c 48%,#1c1030);border-color:rgba(255,214,10,.45);box-shadow:0 34px 90px rgba(0,0,0,.7),0 0 80px rgba(255,214,10,.20),inset 0 1px 0 rgba(255,255,255,.12)}
-.tile{box-shadow:0 16px 36px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.22)}
-.floatb{background:linear-gradient(135deg,#2c2408,#191924);box-shadow:0 12px 32px rgba(0,0,0,.6),0 0 22px rgba(255,214,10,.25)}
-.marquee{background:linear-gradient(90deg,rgba(255,214,10,.10),rgba(124,58,237,.10),rgba(0,196,204,.10),rgba(255,214,10,.10));border-color:rgba(255,214,10,.28)}
-section{position:relative}
-section:before{content:'';position:absolute;inset:0;pointer-events:none}
-section .wrap{position:relative;z-index:1}
-#tools{background:radial-gradient(800px 460px at 90% 0%,rgba(255,214,10,.13),transparent 60%),radial-gradient(700px 440px at 0% 90%,rgba(0,196,204,.10),transparent 60%),linear-gradient(180deg,#0a0903,#050505)}
-#packs{background:radial-gradient(820px 480px at 10% 0%,rgba(255,122,0,.15),transparent 60%),radial-gradient(760px 460px at 95% 100%,rgba(255,214,10,.14),transparent 60%),linear-gradient(180deg,#0d0803,#070505)!important}
-#about{background:radial-gradient(800px 460px at 95% 10%,rgba(124,58,237,.16),transparent 60%),radial-gradient(700px 420px at 0% 95%,rgba(255,214,10,.10),transparent 60%),linear-gradient(180deg,#07060d,#050505)}
-.card{background:linear-gradient(165deg,#1e1c14,#121218 55%,#171126);border-color:rgba(255,214,10,.22);box-shadow:0 16px 40px rgba(0,0,0,.5)}
-.card:hover{border-color:rgba(255,214,10,.7);box-shadow:0 24px 55px rgba(0,0,0,.6),0 0 36px rgba(255,214,10,.18)}
-.banner:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.22),transparent 42%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 55%);pointer-events:none}
-.pack{background:linear-gradient(165deg,#33270a,#17130a 52%,#1d1233);box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 34px rgba(255,214,10,.10)}
-.trust .ti,.why .w,.rev,.plan,.social .s,details{background:linear-gradient(160deg,#1d1a10,#121218 58%,#181128);border-color:rgba(255,214,10,.24);box-shadow:0 16px 42px rgba(0,0,0,.48)}
-.trust .ti:hover,.why .w:hover,.rev:hover{border-color:rgba(255,214,10,.55);box-shadow:0 20px 48px rgba(0,0,0,.55),0 0 30px rgba(255,214,10,.14)}
-.chip{background:linear-gradient(135deg,#1e1a0e,#14141c)}
-.searchbar{background:linear-gradient(135deg,#1e1a0e,#12121a);border-color:rgba(255,214,10,.32);box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 24px rgba(255,214,10,.10)}
-.cta{background:radial-gradient(620px 340px at 50% 0%,rgba(255,214,10,.24),transparent 65%),linear-gradient(150deg,#33270a,#14101f 62%,#0d1a1c);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(255,214,10,.16)}
-.dbanner{box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 60px rgba(255,214,10,.16);border-color:rgba(255,214,10,.4)}
-.dbanner:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.20),transparent 42%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 55%)}
-footer{background:radial-gradient(700px 320px at 50% 0%,rgba(255,214,10,.12),transparent 65%),linear-gradient(180deg,#0a0906,#050505)}
-.mbox{background:linear-gradient(160deg,#211c0d,#121218 58%,#1a1230);border-color:rgba(255,214,10,.35);box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 44px rgba(255,214,10,.14)}
-.drawer{background:linear-gradient(160deg,#211c0d,#121218 60%,#1a1230);border-color:rgba(255,214,10,.35)}
-/* ===== Responsive fit: 1920 desktop / 1366 laptop / 1024 tablet / 430+390+360 mobile ===== */
-img,video{max-width:100%;height:auto}
-.wrap,.pillbar,.drawer{width:100%}
-.grid>*,.packs>*,.why>*,.reviews>*,.trust>*,.plangrid>*,.heroGrid>*,.dgrid>*{min-width:0}
-h1,h2,h3,.brandword{overflow-wrap:break-word}
-.btn{white-space:normal;text-align:center;justify-content:center}
-footer{padding-bottom:48px}
-.wafloat{bottom:24px}
-/* Large desktop 1920x1080 */
-@media(min-width:1600px){
- .wrap,.pillbar,.drawer{max-width:1280px}
- section{padding:84px 0}.hero{padding:76px 0 52px}
- .hero h1{font-size:76px}
-}
-/* Laptop 1366x768 */
-@media(max-width:1400px){
- .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
- .heroGrid{gap:36px}
- nav.main{gap:24px}
-}
-/* Tablet 1024x768 */
-@media(max-width:1024px){
- .heroGrid,.dgrid{grid-template-columns:minmax(0,1fr)}
- .hero{text-align:center;padding-top:44px}
- .hero p.lead{margin:0 auto}
- .heroBtns,.stats{justify-content:center}
- .visual{max-width:720px;width:100%;margin:8px auto 0;text-align:left}
- .dbanner{max-width:760px;width:100%}
- .packs,.why{grid-template-columns:repeat(2,minmax(0,1fr))}
- .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
- section{padding:60px 0}
-}
-/* Small tablet / nav collapse */
-@media(max-width:900px){
- nav.main{display:none}.burger{display:grid}
- .wapill{padding:0;width:42px;height:42px;border-radius:50%;justify-content:center;flex:none}
- .wapill .wt{display:none}
- .reviews{grid-template-columns:repeat(2,minmax(0,1fr))}
- .plangrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
- .plan{padding:22px 14px}.plan .pprice{font-size:28px}
-}
-/* Mobile 430x932 / 390x844 */
-@media(max-width:767px){
- header{top:8px;padding:0 10px}
- .pillbar{gap:8px;padding:8px 10px}
- .logo{font-size:17px;gap:7px;flex:none}.logo .t{width:34px;height:34px;font-size:18px}
- .hactions{gap:6px}.iconbtn,.wapill{width:38px;height:38px;flex:none}
- .wrap{padding:0 16px}
- section{padding:48px 0}
- .hero{padding:36px 0 34px}
- .hero h1{font-size:clamp(34px,10vw,46px);letter-spacing:-1px}
- .hero p.lead{font-size:15.5px}
- .badge{font-size:11px;padding:6px 12px}
- .heroBtns{flex-direction:column;align-items:stretch;max-width:360px;margin:24px auto 30px}
- .heroBtns .btn{width:100%;padding:14px 18px}
- .stats{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;gap:18px 52px}
- .visual{padding:18px;border-radius:22px}
- .collage{gap:10px}.tile{min-height:92px;padding:14px 12px}.tile b{font-size:17px}
- .floatb{font-size:11.5px;padding:7px 12px}.floatb.f1{right:14px}.floatb.f2{left:14px}
- .trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:32px 0 2px}
- .trust .ti{padding:16px 10px}.trust .ic{font-size:23px}
- .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:2px 2px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
- .chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap;flex:none;padding:9px 16px}
- .searchbar{padding-left:14px}.searchbar button{padding:10px 14px;flex:none}
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- .packs,.why,.reviews{grid-template-columns:minmax(0,1fr)}
- .plangrid{grid-template-columns:minmax(0,1fr);max-width:440px}
- .plan{padding:26px 20px}.plan .pprice{font-size:34px}
- .cbody{padding:13px}.desc{display:none}.price{font-size:19px}.cbody h3{font-size:15.5px}
- .banner .brandword{font-size:20px}.banner .bicon{font-size:64px}
- .catpill{top:8px;left:8px;font-size:10px;padding:4px 9px}
- .bestpill{top:auto;bottom:8px;right:8px;font-size:10px;padding:4px 9px}
- .viewbtn{font-size:12.5px;padding:11px 6px}.mini{font-size:11.5px;padding:9px 3px}
- .dbanner{min-height:220px}.ticks{grid-template-columns:minmax(0,1fr)}
- .coupon{max-width:100%}.coupon button{padding:13px 18px;flex:none}
- .cta{padding:40px 20px}
- .modal{padding:12px}.mbox{margin:18px auto;padding:22px 18px}
- .paybox{font-size:13.5px}
- .bottomnav{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:95;background:rgba(22,22,22,.96);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;padding:8px;justify-content:space-around;align-items:center;box-shadow:0 16px 44px rgba(0,0,0,.65)}
- .bottomnav a{font-size:12px;font-weight:800;color:#ccc;text-align:center;padding:6px 8px}
- .bottomnav a .bi{display:block;font-size:18px}
- .bottomnav a.home{width:54px;height:54px;flex:none;border-radius:50%;background:var(--gold);color:#000;display:grid;place-items:center;font-size:22px;margin-top:-26px;box-shadow:0 10px 26px rgba(255,214,10,.4)}
- body{padding-bottom:86px}footer{padding-bottom:104px}
- .wafloat{right:14px;bottom:102px;width:50px;height:50px;font-size:24px}
- .toast{bottom:100px}
-}
-/* Small mobile 360px */
-@media(max-width:380px){
+/* Mobile fix v2 */
+html,body{overflow-x:hidden;max-width:100%}
+img,table{max-width:100%}
+@media(max-width:680px){
+ header{top:8px;padding:0 8px;margin-top:8px}
+ .pill{gap:6px;padding:7px 9px;justify-content:space-between}
+ .logo{font-size:16px;gap:6px}
+ .logo-mark{width:34px;height:34px;font-size:17px;border-radius:9px}
+ nav.main{display:none!important}
+ .icon-btn{width:40px;height:40px;min-width:40px;display:grid;place-items:center;padding:0;font-size:17px}
+ .burger{display:grid!important}
+ .cart-btn{padding:8px 9px;font-size:0;line-height:1}
+ .cart-btn::before{content:"🛒";font-size:17px}
+ .wa-btn{padding:9px 13px;font-size:16px}
+ .mobile-menu{position:absolute;left:8px;right:8px;top:calc(100% + 6px);max-height:72vh;overflow:auto;z-index:80;box-shadow:0 18px 50px rgba(0,0,0,.65)}
+ .mobile-menu a{padding:13px 12px;font-size:15.5px;border-bottom:1px solid #211f14}
+ .mobile-menu a:last-child{border-bottom:0}
+ .hero h1{font-size:clamp(34px,10.5vw,46px)}
+ .badge{font-size:10.5px;letter-spacing:1.2px;padding:6px 12px;max-width:100%}
  .wrap{padding:0 12px}
- .logo{font-size:15.5px}.logo .t{width:31px;height:31px}
- .iconbtn,.wapill{width:35px;height:35px;font-size:15px}
- .grid{gap:9px}.cbody{padding:11px}
- .banner .brandword{font-size:17.5px}
- .price{font-size:17.5px}.old{font-size:12px}
- .viewbtn{font-size:11.5px}.mini{font-size:10.5px}
- .stats{gap:16px 38px}.stats b{font-size:22px}
- .social{gap:10px}.social b{font-size:19px}
- .bottomnav a{padding:6px 5px;font-size:11px}
+ .grid,.picks{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+ .card h3{font-size:14.5px}
+ .card .desc{font-size:12px}
+ .plan{padding:5px 8px;font-size:11px}
+ .add,.wa-order{padding:10px 6px;font-size:13px}
+ table.compare{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .searchbar button{padding:0 16px}
+ .bottom-nav a{min-width:56px;min-height:48px;justify-content:center}
 }
-</style></head><body>
+@media(max-width:380px){.grid,.picks{grid-template-columns:repeat(2,minmax(0,1fr))!important}.logo{font-size:15px}}
+.copy-num{background:var(--gold);border:0;border-radius:999px;padding:5px 13px;font-weight:900;cursor:pointer;margin-left:8px}
+.wa-float{position:fixed;right:16px;bottom:96px;z-index:70;background:#25d366;color:#062b16;font-weight:950;border-radius:999px;padding:13px 18px;box-shadow:0 12px 34px rgba(0,0,0,.55)}
+@media(min-width:681px){.wa-float{bottom:22px}}
+</style>
+</head>
+<body>
 <header>
- <div class="pillbar">
-  <a class="logo" href="#top" onclick="goHome(event)"><span class="t">T</span>Tool<span>Vault</span></a>
-  <nav class="main"><a href="#top" onclick="goHome(event)">Home</a><a href="#tools" onclick="goHome(event,'tools')">Tools</a><a href="#packs" onclick="goHome(event,'packs')">Packs</a><a href="#about" onclick="goHome(event,'about')">About</a></nav>
-  <div class="hactions">
-   <button class="iconbtn" aria-label="Search tools" onclick="focusSearch()">🔍</button>
-   <button class="iconbtn" aria-label="Cart" onclick="openCart()">🛒<span class="cartcount" id="cartCount" style="display:none">0</span></button>
-   <a class="wapill" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20tool%20chahiye." target="_blank" rel="noopener">💬<span class="wt">WhatsApp</span></a>
-   <button class="iconbtn burger" aria-label="Menu" onclick="document.getElementById('drawer').classList.toggle('open')">☰</button>
-  </div>
+ <div class="pill">
+  <a class="logo" href="#home"><span class="logo-mark">◎</span>Tool<b>Vault</b></a>
+  <nav class="main">
+   <a href="#home" class="active">Home</a><a href="#shop">Shop</a><a href="#about">About Us</a><a href="#how">How to Order</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a>
+  </nav>
+  <button class="icon-btn" onclick="document.getElementById('search').focus();document.getElementById('shop').scrollIntoView()" aria-label="Search">🔍</button>
+  <button class="cart-btn" onclick="openCart()">🛒 Cart<span class="cart-count" id="cartCount" style="display:none">0</span></button>
+  <a class="wa-btn" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20tool%20subscription%20chahiye." target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
+  <button class="icon-btn burger" onclick="document.getElementById('mmenu').classList.toggle('open')" aria-label="Menu">☰</button>
  </div>
- <div class="drawer" id="drawer">
-  <button class="close" onclick="document.getElementById('drawer').classList.remove('open')">✕</button>
-  <a href="#top" onclick="goHome(event)">🏠 Home</a>
-  <a href="#tools" onclick="goHome(event,'tools')">🧰 Tools</a>
-  <a href="#packs" onclick="goHome(event,'packs')">📦 Packs</a>
-  <a href="#about" onclick="goHome(event,'about')">ℹ️ About</a>
-  <a href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 WhatsApp: 0323 2653675</a>
-  <a href="mailto:zady49666@gmail.com">✉️ zady49666@gmail.com</a>
+ <div class="mobile-menu" id="mmenu"><button class="close-x" onclick="document.getElementById('mmenu').classList.remove('open')" aria-label="Close menu">✕</button>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About Us</a><a href="#how">How to Order</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="#refund">Refund / Replacement Policy</a>
  </div>
 </header>
+
 <main id="home">
-<div class="hero" id="top"><div class="wrap heroGrid">
- <div>
-  <span class="badge">★ PAKISTAN'S PREMIUM TOOLS STORE</span>
-  <h1>Every Premium Tool.<br><span>One Golden Vault.</span></h1>
-  <p class="lead">ChatGPT Plus, Canva Pro, CapCut Pro aur 32+ premium subscriptions — honest PKR prices, instant delivery on WhatsApp, aur payment EasyPaisa, JazzCash ya SadaPay se.</p>
-  <div class="heroBtns"><a class="btn" href="#tools">Browse Tools →</a><a class="btn outline" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20tool%20ki%20details%20chahiye." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div>
+ <div class="hero">
+  <span class="badge">★ TOOLVAULT · DIGITAL TOOLS AGENCY</span>
+  <h1>Every Premium Tool.<br><span class="y">One Golden Vault.</span></h1>
+  <p>AI, design, video &amp; creative subscriptions — delivered fast in Pakistan, backed by real support and replacement warranty.</p>
+  <div class="cta-row">
+   <a class="btn-gold" href="#shop">Explore Tools</a>
+   <a class="btn-ghost" href="https://wa.me/923232653675" target="_blank" rel="noopener">Order on WhatsApp</a>
+  </div>
+  <div class="searchbar"><input id="search" type="search" placeholder="Search tools… ChatGPT, Canva, CapCut"><button onclick="applySearch()">Search</button></div>
+  <div class="trust-chips"><span>✓ Replacement warranty</span><span>✓ EasyPaisa · SadaPay · JazzCash</span><span>✓ Fast WhatsApp delivery</span><span>✓ Support 9 AM – 11 PM PKT</span></div>
   <div class="stats">
-   <div><b>10K<i>+</i></b><small>Happy Customers</small></div>
-   <div><b>4.9<i>/5</i></b><small>Average Rating</small></div>
-   <div><b>32<i>+</i></b><small>Premium Tools</small></div>
-   <div><b>5<i>min</i></b><small>Fast Delivery</small></div>
+   <div><b>32+</b><span>Premium tools</span></div>
+   <div><b>4</b><span>Tool categories</span></div>
+   <div><b>9–11</b><span>Support hours (PKT)</span></div>
+   <div><b>100%</b><span>Replacement promise*</span></div>
   </div>
  </div>
- <div class="visual"><div class="floatb f1">⚡ Instant Delivery</div><h3>TODAY'S POPULAR PICKS</h3><div class="collage" id="collage"></div><div class="floatb f2">🛡️ Replacement Warranty</div></div>
-</div></div>
-<div class="marquee"><div class="mtrack" id="mtrack"></div></div>
-<div class="wrap"><div class="trust">
- <div class="ti"><div class="ic">⚡</div><b>Instant Delivery</b><small>Payment ke baad minutes mein access</small></div>
- <div class="ti"><div class="ic">🛡️</div><b>Replacement Warranty</b><small>Masla ho to free replacement</small></div>
- <div class="ti"><div class="ic">💳</div><b>Easy Payment</b><small>EasyPaisa · JazzCash · SadaPay</small></div>
- <div class="ti"><div class="ic">💬</div><b>24/7 WhatsApp Support</b><small>Har waqt madad ke liye hazir</small></div>
-</div></div>
-<section id="tools"><div class="wrap">
- <div class="eyebrow">Premium Tools</div>
- <h2 class="sec">Explore Our <span>Tools</span></h2>
- <p class="sub">Har tool verified, har price honest. Apna tool chuno, plan select karo, WhatsApp par order kar do.</p>
- <div class="chips" id="chips"></div>
- <div class="searchbar"><span>🔍</span><input id="searchInput" type="text" placeholder="Search tools… e.g. ChatGPT, Canva, CapCut" oninput="setQuery(this.value)"><button onclick="setQuery(document.getElementById('searchInput').value)">Search</button></div>
- <div class="grid" id="grid"></div>
-</div></section>
-<section id="packs" style="background:#090909;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
- <div class="eyebrow">Best Value</div>
- <h2 class="sec">Top <span>Packs</span></h2>
- <p class="sub">Bundle mein lo, zyada bachao. Creators aur businesses ke liye sab se best deals.</p>
- <div class="packs" id="packGrid"></div>
-</div></section>
-<section id="about"><div class="wrap">
- <div class="eyebrow">Why ToolVault</div>
- <h2 class="sec">Why Choose <span>ToolVault?</span></h2>
- <p class="sub">Hum sirf tools nahi bechte — bharosa, speed aur support bhi dete hain.</p>
- <div class="why">
-  <div class="w"><div class="ic">💰</div><b>Honest PKR Prices</b><p>International tools, Pakistani prices mein. Koi hidden charges nahi, jo price likha hai wohi dena hai.</p></div>
-  <div class="w"><div class="ic">⚡</div><b>5-Minute Delivery</b><p>Payment confirm hote hi WhatsApp par access bhej diya jata hai. Lambi waiting khatam.</p></div>
-  <div class="w"><div class="ic">🛡️</div><b>Full Warranty</b><p>Har subscription par replacement warranty. Access ruk jaye to hum foran theek karte hain.</p></div>
-  <div class="w"><div class="ic">🤝</div><b>Real Human Support</b><p>WhatsApp par asal banda jawab deta hai — setup se lekar har maslay tak, 24/7.</p></div>
- </div>
-</div></section>
-<section style="padding-top:10px"><div class="wrap">
- <div class="eyebrow">Customer Reviews</div>
- <h2 class="sec">Log Kya <span>Kehte Hain</span></h2>
- <p class="sub">Pakistan bhar ke creators, students aur businesses ToolVault par bharosa karte hain.</p>
- <div class="reviews">
-  <div class="rev"><div class="stars">★★★★★</div><p>"ChatGPT Plus sirf 5 minute mein mil gaya. Price bhi market se kam aur support bhi bohat fast. Highly recommended!"</p><div class="who"><div class="avatar">A</div><div><b>Ahmed Raza</b><small>Lahore · ChatGPT Plus</small></div></div></div>
-  <div class="rev"><div class="stars">★★★★★</div><p>"Canva Pro aur CapCut Pro dono liye pack mein. Dono perfect chal rahe hain, ek dafa masla aya to foran replacement mil gaya."</p><div class="who"><div class="avatar">F</div><div><b>Fatima Khan</b><small>Karachi · Creator Pack</small></div></div></div>
-  <div class="rev"><div class="stars">★★★★★</div><p>"Pehle shak tha ke online payment safe hai ya nahi, lekin EasyPaisa par payment ki aur foran access mil gaya. Ab har month yahin se leta hoon."</p><div class="who"><div class="avatar">U</div><div><b>Usman Tariq</b><small>Islamabad · Gemini Advanced</small></div></div></div>
- </div>
-</div></section>
-<section style="padding-top:10px"><div class="wrap">
- <div class="cta"><h2>Ready to Get <span>Started?</span></h2>
- <p>Apna favourite premium tool aaj hi hasil karo. WhatsApp par message karo, payment karo, aur minutes mein access pao.</p>
- <a class="btn" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20order%20karna%20hai." target="_blank" rel="noopener">💬 Order via WhatsApp</a></div>
-</div></section>
-</main>
-<div id="detailView"><div class="wrap" id="detailWrap"></div></div>
-<footer><div class="wrap">
- <a class="logo" href="#top" onclick="goHome(event)" style="justify-content:center"><span class="t">T</span>Tool<span>Vault</span></a>
- <p style="margin-top:12px">Premium tools, honest prices. ToolVault online agency, Pakistan.<br>💬 WhatsApp: <a href="https://wa.me/923232653675">0323 2653675</a> · ✉️ <a href="mailto:zady49666@gmail.com">zady49666@gmail.com</a><br>Support: Mon–Sun, 9 AM – 11 PM PKT</p>
- <div class="flinks">
-  <a href="#" onclick="showPolicy('privacy');return false">Privacy Policy</a>
-  <a href="#" onclick="showPolicy('refund');return false">Refund / Replacement Policy</a>
-  <a href="#" onclick="showPolicy('terms');return false">Terms of Service</a>
-  <a href="#tools" onclick="goHome(event,'tools')">Tools</a>
-  <a href="#packs" onclick="goHome(event,'packs')">Packs</a>
- </div>
- <p>© 2026 ToolVault. All rights reserved.</p>
-</div></footer>
-<a class="wafloat" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20tool%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-<nav class="bottomnav">
- <a href="#packs" onclick="goHome(event,'packs')"><span class="bi">📦</span>Packs</a>
- <a href="#tools" onclick="goHome(event,'tools')"><span class="bi">🧰</span>Tools</a>
- <a class="home" href="#top" onclick="goHome(event)" aria-label="Home">⌂</a>
- <a href="#about" onclick="goHome(event,'about')"><span class="bi">ℹ️</span>About</a>
- <a href="https://wa.me/923232653675" target="_blank" rel="noopener"><span class="bi">💬</span>Chat</a>
-</nav>
-<div class="modal" id="cartModal"><div class="mbox">
- <button class="mclose" onclick="closeModal('cartModal')">✕</button>
- <h3>🛒 Your Cart &amp; Checkout</h3>
- <div id="cartItems"></div>
- <div class="paybox"><b>Payment Methods</b><br>
- EasyPaisa: <b>03299477420</b><button class="copybtn" onclick="copyNum()">Copy</button><br>
- JazzCash: <b>03299477420</b><button class="copybtn" onclick="copyNum()">Copy</button><br>
- SadaPay: <b>03299477420</b><button class="copybtn" onclick="copyNum()">Copy</button>
- <div style="color:var(--muted);font-size:13px;line-height:1.5;margin-top:6px">Account title payment se pehle WhatsApp par confirm kar lein. Payment karke screenshot WhatsApp chat mein bhej dein — order confirm ho jayega.</div></div>
- <button class="btn" style="width:100%;justify-content:center" onclick="checkoutWA()">💬 Order on WhatsApp</button>
- <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:10px">Support: <a href="mailto:zady49666@gmail.com" style="color:var(--gold)">zady49666@gmail.com</a> · WhatsApp 0323 2653675</p>
-</div></div>
-<div class="modal" id="policyModal"><div class="mbox">
- <button class="mclose" onclick="closeModal('policyModal')">✕</button>
- <h3 id="policyTitle"></h3><div id="policyBody" style="color:var(--muted);font-size:14.5px"></div>
-</div></div>
-<div class="toast" id="toast">Added to cart ✓</div>
-<script>
 
-const WA='923232653675', PAY='03299477420';
+ <section class="wrap">
+  <div class="sec-head"><h2>Today's <span class="y">Popular Picks</span></h2><p>Most ordered subscriptions right now</p></div>
+  <div class="picks" id="picks"></div>
+ </section>
+
+ <section class="wrap" id="shop">
+  <div class="sec-head"><h2>Shop <span class="y">Premium Tools</span></h2><p>Choose your plan — 1 Month, 3 Months or 1 Year — add to cart and order in minutes.</p></div>
+  <div class="chips" id="chips"></div>
+  <div id="catalog"></div>
+  <p id="noResult" style="display:none;text-align:center;color:var(--muted);padding:30px">No tool found. WhatsApp par pooch lein, hum arrange kar dein ge.</p>
+ </section>
+
+ <section class="wrap" id="services">
+  <div class="sec-head"><h2>Our <span class="y">Services</span></h2><p>One agency for all your premium tool needs</p></div>
+  <div class="cols">
+   <div class="box"><div class="ic">🤖</div><h3>AI Tool Subscriptions</h3><p>ChatGPT Plus, Claude, Gemini, Perplexity and more — activated fast on your account or shared access as listed.</p></div>
+   <div class="box"><div class="ic">🎨</div><h3>Design &amp; Video Tools</h3><p>Canva Pro, CapCut Pro, Adobe, Envato and creative tools for designers, editors and content creators.</p></div>
+   <div class="box"><div class="ic">🛡️</div><h3>Warranty &amp; Support</h3><p>If your access stops during the paid period, we replace it. Real human support on WhatsApp, 9 AM – 11 PM PKT.</p></div>
+  </div>
+ </section>
+
+ <section class="wrap" id="how">
+  <div class="sec-head"><h2>How to <span class="y">Order</span></h2><p>Three simple steps</p></div>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><h3>Pick Your Tool &amp; Plan</h3><p>Choose 1 Month, 3 Months or 1 Year and add to cart.</p></div>
+   <div class="step"><div class="n">2</div><h3>Pay &amp; Send Screenshot</h3><p>Pay via EasyPaisa, SadaPay or JazzCash and send the payment screenshot on WhatsApp.</p></div>
+   <div class="step"><div class="n">3</div><h3>Get Access Fast</h3><p>We activate your subscription and stay available for support during your full plan.</p></div>
+  </div>
+ </section>
+
+ <section class="wrap">
+  <div class="sec-head"><h2>Why Clients Choose <span class="y">ToolVault</span></h2></div>
+  <div class="cols">
+   <div class="box"><div class="ic">💰</div><h3>Honest PKR Prices</h3><p>No dollar card needed. Pay in rupees from your mobile wallet.</p></div>
+   <div class="box"><div class="ic">⚡</div><h3>Fast Delivery</h3><p>Most orders are delivered shortly after payment confirmation during support hours.</p></div>
+   <div class="box"><div class="ic">🤝</div><h3>Replacement Promise</h3><p>Access issue during your paid term? We replace or fix it — that's our promise.</p></div>
+  </div>
+ </section>
+
+ <section class="wrap">
+  <div class="sec-head"><h2>Random Sellers vs <span class="y">ToolVault</span></h2></div>
+  <table class="compare">
+   <tr><th></th><th>Random Sellers</th><th>ToolVault</th></tr>
+   <tr><td>Replacement warranty</td><td class="no">✗ Often none</td><td class="yes">✓ Included</td></tr>
+   <tr><td>Support after payment</td><td class="no">✗ Disappear</td><td class="yes">✓ 9 AM – 11 PM PKT</td></tr>
+   <tr><td>Clear PKR pricing</td><td class="no">✗ Hidden charges</td><td class="yes">✓ Listed upfront</td></tr>
+   <tr><td>Agency you can return to</td><td class="no">✗ One-time seller</td><td class="yes">✓ ToolVault agency</td></tr>
+  </table>
+ </section>
+
+ <section class="wrap" id="faq">
+  <div class="sec-head"><h2>Frequently Asked <span class="y">Questions</span></h2></div>
+  <details><summary>Payment kaise karni hai?</summary><p>Cart se order karein, payment methods saamne aa jayenge: EasyPaisa / SadaPay <b>03299477420</b>, JazzCash details WhatsApp par confirm karein. Payment karke screenshot WhatsApp par bhej dein.</p></details>
+  <details><summary>Tool kitni dair mein milega?</summary><p>Payment confirm hone ke baad support hours (9 AM – 11 PM PKT) mein aam tor par jald delivery ho jati hai. Kuch tools mein thora waqt lag sakta hai, hum pehle bata dein ge.</p></details>
+  <details><summary>Agar access band ho jaye to?</summary><p>Paid period ke andar access ruk jaye to replacement di jayegi. Bas WhatsApp par message kar dein.</p></details>
+  <details><summary>Kya ye official subscriptions hain?</summary><p>ToolVault ek independent reseller agency hai, kisi tool company ki official store nahi. Har tool ki access type (own email / invite / shared) order se pehle WhatsApp par confirm kar lein.</p></details>
+  <details><summary>Refund milta hai?</summary><p>Agar hum tool deliver na kar saken to full refund. Delivery ke baad masla ho to pehle replacement di jati hai. Details Refund Policy mein hain.</p></details>
+ </section>
+
+ <section class="wrap" id="about">
+  <div class="sec-head"><h2>About <span class="y">ToolVault</span></h2></div>
+  <div class="page-box"><h3>Who We Are</h3><p>ToolVault is a Pakistan-based digital tools agency helping students, freelancers, designers and creators access premium AI, design and video tools at honest rupee prices — without needing an international card. We focus on fast delivery, clear pricing and support that actually replies.</p></div>
+ </section>
+
+ <section class="wrap" id="contact">
+  <div class="sec-head"><h2>Contact <span class="y">Us</span></h2></div>
+  <div class="page-box"><h3>Our Address &amp; Support Hours</h3>
+  <p><b>ToolVault</b> — Online Digital Tools Agency, Pakistan<br>
+  WhatsApp: <a href="https://wa.me/923232653675" style="color:var(--gold);font-weight:800">0323 2653675</a><br>
+  Email: <a href="mailto:Zady49666@gmail.com" style="color:var(--gold);font-weight:800">Zady49666@gmail.com</a><br>
+  Support: Monday – Sunday, 9 AM – 11 PM (PKT)<br>
+  Payments: EasyPaisa / SadaPay 03299477420 · JazzCash (confirm on WhatsApp)</p>
+  <p style="margin-top:12px"><a class="btn-gold" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20madad%20chahiye." target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+ </section>
+
+ <section class="wrap" id="privacy">
+  <div class="page-box"><h3>Privacy Policy</h3><p>We only collect the information needed to complete your order — your name, WhatsApp number and, where activation requires it, the email for your subscription. We never sell your data. Payment screenshots are used only to verify your payment. To request deletion of your details, message us on WhatsApp.</p></div>
+ </section>
+ <section class="wrap" id="terms">
+  <div class="page-box"><h3>Terms of Service</h3><ul>
+   <li>ToolVault is an independent reseller agency, not affiliated with the tool companies listed.</li>
+   <li>Access type (own email, invite or shared) is confirmed on WhatsApp before payment.</li>
+   <li>Do not change passwords/emails on shared access accounts; doing so voids warranty.</li>
+   <li>Prices may change; the price confirmed at order time applies to your order.</li>
+   <li>Use of each tool remains subject to that tool company's own terms.</li></ul></div>
+ </section>
+ <section class="wrap" id="refund">
+  <div class="page-box"><h3>Refund / Replacement Policy</h3><ul>
+   <li><b>Full refund</b> if we cannot deliver your tool.</li>
+   <li><b>Replacement</b> if access stops during your paid period and cannot be restored.</li>
+   <li>No refund after successful delivery and use, except where replacement is impossible — then a fair pro-rata refund applies.</li>
+   <li>Refunds are sent to your EasyPaisa/JazzCash/SadaPay after verification.</li></ul></div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot-grid">
+   <div>
+    <a class="logo" href="#home"><span class="logo-mark">◎</span>Tool<b>Vault</b></a>
+    <p style="margin-top:12px">Premium Tools, Honest Prices.<br>Digital tools agency — Pakistan.</p>
+   </div>
+   <div><h4>Shop</h4><a href="#shop">All Tools</a><a href="#shop">AI Tools</a><a href="#shop">Design Tools</a><a href="#shop">Video Tools</a></div>
+   <div><h4>Company</h4><a href="#about">About Us</a><a href="#how">How to Order</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a></div>
+   <div><h4>Support &amp; Legal</h4>
+    <p>WhatsApp: 0323 2653675<br>Email: <a href="mailto:Zady49666@gmail.com">Zady49666@gmail.com</a><br>Support: Mon–Sun 9 AM – 11 PM PKT<br>EasyPaisa / SadaPay: 03299477420</p>
+    <a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="#refund">Refund / Replacement Policy</a>
+   </div>
+  </div>
+  <div class="copy">© 2026 ToolVault. Independent reseller agency — not affiliated with the tool companies listed. *Replacement promise applies during your paid term.</div>
+ </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20tool%20chahiye." target="_blank" rel="noopener">💬 WhatsApp</a>
+<nav class="bottom-nav">
+ <a href="#shop"><span class="bi">🛍️</span>Shop</a>
+ <a href="#shop"><span class="bi">🔧</span>Tools</a>
+ <a href="#home" class="active"><span class="bi">⌂</span>Home</a>
+ <a href="#about"><span class="bi">ⓘ</span>About</a>
+</nav>
+
+<div class="modal-bg" id="cartModal" onclick="if(event.target===this)closeCart()">
+ <div class="modal">
+  <button class="close-x" onclick="closeCart()">✕</button>
+  <h3>🛒 Order Summary &amp; Checkout</h3><p style="color:var(--muted);font-size:13.5px;margin-bottom:10px">Plan aur total check karein, payment karke screenshot WhatsApp (0323 2653675) par bhej dein.</p>
+  <div id="cartItems"></div>
+  <div class="total-row"><span>Total</span><span id="cartTotal">PKR 0</span></div>
+  <h3 style="margin-top:8px">Payment Methods</h3>
+  <div class="pay-method"><b>EasyPaisa</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp. Total amount bhej kar screenshot WhatsApp par bhej dein.</small></div>
+  <div class="pay-method"><b>SadaPay</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp. SadaPay se bhi isi number par payment kar sakte hain.</small></div>
+  <div class="pay-method"><b>JazzCash</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp before paying.</small></div>
+  <a class="big-wa" id="waCheckout" href="#" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
+  <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:10px">Payment karke screenshot isi WhatsApp chat mein bhej dein — order confirm ho jayega.<br>Support email: <a href="mailto:Zady49666@gmail.com" style="color:var(--gold)">Zady49666@gmail.com</a></p>
+ </div>
+</div>
+<div class="toast" id="toast">Added to cart ✓</div>
+
+<script>
+const WA='923232653675';
 const TOOLS=[
-{n:'ChatGPT Plus',c:'AI Tools',b:'ChatGPT',i:'🤖',g:'linear-gradient(135deg,#10a37f,#0b5c46)',d:'GPT premium access for writing, coding and analysis.',p:[2199,5999,19999],old:2300,best:1},
-{n:'Claude Pro',c:'AI Tools',b:'Claude',i:'🧠',g:'linear-gradient(135deg,#d97757,#8a3b22)',d:'Advanced AI assistant for long documents and coding.',p:[2499,6799,22999],old:2800},
-{n:'Gemini Advanced (18 Months)',c:'AI Tools',b:'Gemini',i:'✨',g:'linear-gradient(135deg,#4285f4,#9b72cb)',d:'Google Gemini premium with long 18-month access.',p:[899,null,null],old:1500,pl:['18 Months'],best:1},
-{n:'Perplexity Pro',c:'AI Tools',b:'Perplexity',i:'🔎',g:'linear-gradient(135deg,#20808d,#0e3a40)',d:'AI search with sources for research and answers.',p:[1499,3999,12999],old:1800},
-{n:'Grok Premium',c:'AI Tools',b:'Grok',i:'⚡',g:'linear-gradient(135deg,#333,#000)',d:'xAI Grok premium chat and image features.',p:[1799,4799,15999],old:2100},
-{n:'Leonardo AI',c:'AI Tools',b:'Leonardo',i:'🦁',g:'linear-gradient(135deg,#b06ab3,#4568dc)',d:'AI art, logos and product images with credits.',p:[1299,3499,11499],old:1600},
-{n:'ElevenLabs',c:'AI Tools',b:'ElevenLabs',i:'🎙️',g:'linear-gradient(135deg,#222,#000)',d:'Realistic AI voiceover in many languages.',p:[1599,4299,14499],old:1900},
-{n:'Runway AI',c:'AI Video',b:'Runway',i:'🎬',g:'linear-gradient(135deg,#00c853,#004d40)',d:'AI video generation and editing tools.',p:[2999,7999,26999],old:3500},
-{n:'CapCut Pro',c:'AI Video',b:'CapCut',i:'✂️',g:'linear-gradient(135deg,#2b2b2b,#000)',d:'Watermark-free 4K export, effects and auto captions.',p:[899,2399,7999],old:1000,best:1},
-{n:'Filmora Premium',c:'AI Video',b:'Filmora',i:'🎞️',g:'linear-gradient(135deg,#00d2c6,#005f5a)',d:'Easy video editing with premium effects pack.',p:[1199,3199,10799],old:1500},
-{n:'InVideo AI',c:'AI Video',b:'InVideo',i:'📹',g:'linear-gradient(135deg,#5a31f4,#241064)',d:'Turn text prompts into ready videos.',p:[1499,3999,12999],old:1800},
-{n:'Descript',c:'AI Video',b:'Descript',i:'🗣️',g:'linear-gradient(135deg,#6c5ce7,#2d2566)',d:'Edit video by editing text, AI voice tools.',p:[1899,5099,16999],old:2300},
-{n:'Midjourney',c:'AI Video',b:'Midjourney',i:'🎨',g:'linear-gradient(135deg,#5865f2,#1e1f4d)',d:'Stunning AI image and video generation for creators.',p:[2799,7499,24999],old:3200},
-{n:'Canva Pro',c:'Creative',b:'Canva',i:'🖌️',g:'linear-gradient(135deg,#00c4cc,#7d2ae8)',d:'Premium templates, background remover, brand kit.',p:[899,2399,4999],old:1000,best:1},
-{n:'Adobe Creative Cloud',c:'Creative',b:'Adobe',i:'🅰️',g:'linear-gradient(135deg,#ed1c24,#7a0c10)',d:'Photoshop, Illustrator, Premiere and full Adobe suite.',p:[3499,9499,31999],old:4200},
-{n:'Envato Elements',c:'Creative',b:'Envato',i:'🌿',g:'linear-gradient(135deg,#82b541,#3d6212)',d:'Unlimited stock, templates, fonts and graphics.',p:[1299,3499,11499],old:1600},
-{n:'Freepik Premium',c:'Creative',b:'Freepik',i:'🖼️',g:'linear-gradient(135deg,#1273eb,#0a3d80)',d:'Premium vectors, photos and PSD downloads.',p:[999,2699,8999],old:1300},
-{n:'Picsart Gold',c:'Creative',b:'Picsart',i:'📸',g:'linear-gradient(135deg,#c209c1,#5e0a5c)',d:'Photo editing, AI effects and premium stickers.',p:[699,1899,6299],old:900},
-{n:'Artlist',c:'Creative',b:'Artlist',i:'🎵',g:'linear-gradient(135deg,#ffb400,#8a5d00)',d:'Royalty-free music and SFX for videos.',p:[1799,4799,15999],old:2200},
-{n:'Storyblocks',c:'Creative',b:'Storyblocks',i:'🎥',g:'linear-gradient(135deg,#ff5a5f,#8a1f23)',d:'Unlimited stock video, audio and templates.',p:[1599,4299,14499],old:1900},
-{n:'Notion Plus',c:'Productivity',b:'Notion',i:'📓',g:'linear-gradient(135deg,#2a2a2a,#000)',d:'Notes, docs and team workspace premium.',p:[1199,3199,10799],old:1500},
-{n:'Microsoft 365',c:'Productivity',b:'Microsoft 365',i:'📊',g:'linear-gradient(135deg,#d83b01,#7a2000)',d:'Word, Excel, PowerPoint with OneDrive storage.',p:[1299,3499,9999],old:1700},
-{n:'Spotify Premium',c:'Streaming',b:'Spotify',i:'🎧',g:'linear-gradient(135deg,#1db954,#0b4d24)',d:'Ad-free music, offline downloads.',p:[599,1599,4999],old:800,best:1},
-{n:'YouTube Premium',c:'Streaming',b:'YouTube',i:'▶️',g:'linear-gradient(135deg,#ff0000,#7a0000)',d:'Ad-free YouTube with background play.',p:[699,1899,6299],old:900},
-{n:'Figma Professional',c:'Dev Tools',b:'Figma',i:'✏️',g:'linear-gradient(135deg,#f24e1e,#a259ff)',d:'UI/UX design collaboration without limits.',p:[1699,4599,15499],old:2000},
-{n:'Microsoft Copilot Pro',c:'Dev Tools',b:'Copilot',i:'🪟',g:'linear-gradient(135deg,#0078d4,#5c2d91)',d:'Copilot AI inside Word, Excel and Windows.',p:[1999,5399,17999],old:2400},
-{n:'Semrush',c:'Business',b:'Semrush',i:'📈',g:'linear-gradient(135deg,#ff642d,#8a2c08)',d:'Keyword research, site audit and competitor data.',p:[1999,5399,17999],old:2600},
-{n:'Ahrefs',c:'Business',b:'Ahrefs',i:'🔗',g:'linear-gradient(135deg,#ff7a00,#7a3a00)',d:'Backlink analysis and keyword explorer.',p:[2199,5999,19999],old:2800},
-{n:'LinkedIn Premium',c:'Business',b:'LinkedIn',i:'💼',g:'linear-gradient(135deg,#0a66c2,#053a6e)',d:'InMail, profile insights and learning access.',p:[2499,6799,22999],old:3000},
-{n:'NordVPN',c:'Business',b:'NordVPN',i:'🛡️',g:'linear-gradient(135deg,#4687ff,#163a75)',d:'Fast, private VPN for all your devices.',p:[899,2399,5999],old:1200},
-{n:'Grammarly Premium',c:'Learning',b:'Grammarly',i:'✍️',g:'linear-gradient(135deg,#15c39a,#0a5c48)',d:'Grammar, tone and plagiarism checking.',p:[999,2699,8999],old:1300},
-{n:'QuillBot Premium',c:'Learning',b:'QuillBot',i:'🪶',g:'linear-gradient(135deg,#499557,#1e4426)',d:'Paraphrasing and writing assistant premium.',p:[799,2099,6999],old:1100}
+ // AI Tools
+ {n:'ChatGPT Plus',c:'AI Tools',i:'🤖',g:'linear-gradient(135deg,#10a37f,#0b5c46)',d:'GPT premium access for writing, coding and analysis.',p:[2199,5999,19999],old:2300},
+ {n:'Claude Pro',c:'AI Tools',i:'🧠',g:'linear-gradient(135deg,#d97757,#8a3b22)',d:'Advanced AI assistant for long documents and coding.',p:[2499,6799,22999],old:2800},
+ {n:'Gemini Advanced (18 Months)',c:'AI Tools',i:'✨',g:'linear-gradient(135deg,#4285f4,#9b72cb)',d:'Google Gemini premium with long 18-month access.',p:[899,null,null],old:1500,planLabels:['18 Months']},
+ {n:'Perplexity Pro',c:'AI Tools',i:'🔎',g:'linear-gradient(135deg,#20808d,#0e3a40)',d:'AI search with sources for research and answers.',p:[1499,3999,12999],old:1800},
+ {n:'Grok Premium',c:'AI Tools',i:'⚡',g:'linear-gradient(135deg,#333,#000)',d:'xAI Grok premium chat and image features.',p:[1799,4799,15999],old:2100},
+ {n:'Microsoft Copilot Pro',c:'AI Tools',i:'🪟',g:'linear-gradient(135deg,#0078d4,#5c2d91)',d:'Copilot AI inside Word, Excel and Windows.',p:[1999,5399,17999],old:2400},
+ {n:'Midjourney',c:'AI Tools',i:'🎨',g:'linear-gradient(135deg,#5865f2,#1e1f4d)',d:'Stunning AI image generation for creators.',p:[2799,7499,24999],old:3200},
+ {n:'Leonardo AI',c:'AI Tools',i:'🦁',g:'linear-gradient(135deg,#b06ab3,#4568dc)',d:'AI art, logos and product images with credits.',p:[1299,3499,11499],old:1600},
+ {n:'Runway AI',c:'AI Tools',i:'🎬',g:'linear-gradient(135deg,#00c853,#004d40)',d:'AI video generation and editing tools.',p:[2999,7999,26999],old:3500},
+ {n:'ElevenLabs',c:'AI Tools',i:'🎙️',g:'linear-gradient(135deg,#111,#444)',d:'Realistic AI voiceover in many languages.',p:[1599,4299,14499],old:1900},
+ // Design
+ {n:'Canva Pro',c:'Design Tools',i:'🖌️',g:'linear-gradient(135deg,#00c4cc,#7d2ae8)',d:'Premium templates, background remover, brand kit.',p:[899,2399,4999],old:1000},
+ {n:'Adobe Creative Cloud',c:'Design Tools',i:'🅰️',g:'linear-gradient(135deg,#ed1c24,#7a0c10)',d:'Photoshop, Illustrator, Premiere and full Adobe suite.',p:[3499,9499,31999],old:4200},
+ {n:'Envato Elements',c:'Design Tools',i:'🌿',g:'linear-gradient(135deg,#82b541,#3d6212)',d:'Unlimited stock, templates, fonts and graphics.',p:[1299,3499,11499],old:1600},
+ {n:'Freepik Premium',c:'Design Tools',i:'🖼️',g:'linear-gradient(135deg,#1273eb,#0a3d80)',d:'Premium vectors, photos and PSD downloads.',p:[999,2699,8999],old:1300},
+ {n:'Figma Professional',c:'Design Tools',i:'✏️',g:'linear-gradient(135deg,#f24e1e,#a259ff)',d:'UI/UX design collaboration without limits.',p:[1699,4599,15499],old:2000},
+ {n:'Picsart Gold',c:'Design Tools',i:'📸',g:'linear-gradient(135deg,#c209c1,#5e0a5c)',d:'Photo editing, AI effects and premium stickers.',p:[699,1899,6299],old:900},
+ {n:'Grammarly Premium',c:'Design Tools',i:'✍️',g:'linear-gradient(135deg,#15c39a,#0a5c48)',d:'Grammar, tone and plagiarism checking.',p:[999,2699,8999],old:1300},
+ {n:'Notion Plus',c:'Design Tools',i:'📓',g:'linear-gradient(135deg,#222,#000)',d:'Notes, docs and team workspace premium.',p:[1199,3199,10799],old:1500},
+ // Video
+ {n:'CapCut Pro',c:'Video Tools',i:'✂️',g:'linear-gradient(135deg,#222,#000)',d:'Watermark-free 4K export, effects and auto captions.',p:[899,2399,7999],old:1000},
+ {n:'Filmora Premium',c:'Video Tools',i:'🎞️',g:'linear-gradient(135deg,#00d2c6,#005f5a)',d:'Easy video editing with premium effects pack.',p:[1199,3199,10799],old:1500},
+ {n:'Artlist',c:'Video Tools',i:'🎵',g:'linear-gradient(135deg,#ffb400,#8a5d00)',d:'Royalty-free music and SFX for videos.',p:[1799,4799,15999],old:2200},
+ {n:'Storyblocks',c:'Video Tools',i:'🎥',g:'linear-gradient(135deg,#ff5a5f,#8a1f23)',d:'Unlimited stock video, audio and templates.',p:[1599,4299,14499],old:1900},
+ {n:'Descript',c:'Video Tools',i:'🗣️',g:'linear-gradient(135deg,#6c5ce7,#2d2566)',d:'Edit video by editing text, AI voice tools.',p:[1899,5099,16999],old:2300},
+ {n:'InVideo AI',c:'Video Tools',i:'📹',g:'linear-gradient(135deg,#5a31f4,#241064)',d:'Turn text prompts into ready videos.',p:[1499,3999,12999],old:1800},
+ // SEO & More
+ {n:'Semrush',c:'SEO & Marketing',i:'📈',g:'linear-gradient(135deg,#ff642d,#8a2c08)',d:'Keyword research, site audit and competitor data.',p:[1999,5399,17999],old:2600},
+ {n:'Ahrefs',c:'SEO & Marketing',i:'🔗',g:'linear-gradient(135deg,#ff7a00,#7a3a00)',d:'Backlink analysis and keyword explorer.',p:[2199,5999,19999],old:2800},
+ {n:'QuillBot Premium',c:'SEO & Marketing',i:'🪶',g:'linear-gradient(135deg,#499557,#1e4426)',d:'Paraphrasing and writing assistant premium.',p:[799,2099,6999],old:1100},
+ {n:'LinkedIn Premium',c:'SEO & Marketing',i:'💼',g:'linear-gradient(135deg,#0a66c2,#053a6e)',d:'InMail, profile insights and learning access.',p:[2499,6799,22999],old:3000},
+ {n:'Microsoft 365',c:'SEO & Marketing',i:'📊',g:'linear-gradient(135deg,#d83b01,#7a2000)',d:'Word, Excel, PowerPoint with OneDrive storage.',p:[1299,3499,9999],old:1700},
+ {n:'NordVPN',c:'SEO & Marketing',i:'🛡️',g:'linear-gradient(135deg,#4687ff,#163a75)',d:'Fast, private VPN for all your devices.',p:[899,2399,5999],old:1200},
+ {n:'Spotify Premium',c:'SEO & Marketing',i:'🎧',g:'linear-gradient(135deg,#1db954,#0b4d24)',d:'Ad-free music, offline downloads.',p:[599,1599,4999],old:800},
+ {n:'YouTube Premium',c:'SEO & Marketing',i:'▶️',g:'linear-gradient(135deg,#ff0000,#7a0000)',d:'Ad-free YouTube with background play.',p:[699,1899,6299],old:900},
 ];
-const CATS=['All','AI Tools','AI Video','Creative','Productivity','Streaming','Dev Tools','Business','Learning'];
-const PACKS=[
-{n:'Creator Pack',tag:'MOST POPULAR',d:'Content creators ke liye complete setup — design, video aur AI ek saath.',tools:['Canva Pro','CapCut Pro','ChatGPT Plus'],price:3499},
-{n:'AI Power Pack',tag:'BEST VALUE',d:'Teen top AI assistants ek hi pack mein, kaam 3x fast.',tools:['ChatGPT Plus','Claude Pro','Gemini Advanced (18 Months)'],price:4499},
-{n:'Video Pro Pack',tag:'FOR EDITORS',d:'Professional video editing ke liye premium combo.',tools:['CapCut Pro','Filmora Premium','Artlist'],price:2999},
-{n:'Business Growth Pack',tag:'FOR BUSINESS',d:'SEO, marketing aur professional growth ka full package.',tools:['Semrush','LinkedIn Premium','Canva Pro'],price:4499}
-];
-const PLAN_NAMES=['1 Month','3 Months','1 Year'], MONTHS=[1,3,12];
-let cart=[],activeCat='All',query='',detailIdx=null,coupon=false;
-const fmt=n=>'Rs '+n.toLocaleString('en-PK');
-const rating=i=>(4.7+((i*7)%3)*0.1).toFixed(1);
-const reviews=i=>180+((i*137)%900);
-const planLabel=(t,i)=>(t.pl&&t.pl[i])||PLAN_NAMES[i];
-const waLink=txt=>'https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
-function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
-function cardHTML(t,i){
+const PLAN_NAMES=['1 Month','3 Months','1 Year'];
+let cart=[], selPlan={}, activeCat='All', query='';
+const fmt=n=>'PKR '+n.toLocaleString('en-PK');
+function planLabel(t,i){return (t.planLabels&&t.planLabels[i])||PLAN_NAMES[i]}
+function savePct(t){return Math.round((1-t.p[0]/t.old)*100)}
+function cardHTML(t,idx){
+ const sel=selPlan[idx]??0;
+ const plans=t.p.map((p,i)=>p?`<button class="plan ${i===sel?'sel':''}" onclick="setPlan(${idx},${i})">${planLabel(t,i)}</button>`:'').join('');
+ const oldPrice=Math.round(t.old*(sel===0?1:sel===1?2.7:9));
+ const waText=encodeURIComponent(`Assalamualaikum! Mujhe ToolVault se ${t.n} (${planLabel(t,sel)}) ${fmt(t.p[sel])} mein chahiye.`);
  return `<div class="card">
-  <div class="banner" style="background:${t.g}" onclick="openDetail(${i})"><span class="catpill">${t.c}</span>${t.best?'<span class="bestpill">★ Best Seller</span>':''}<span class="brandword">${t.b}</span><span class="bicon">${t.i}</span></div>
-  <div class="cbody">
-   <h3 onclick="openDetail(${i})">${t.n}</h3>
-   <p class="desc">${t.d}</p>
-   <div class="stars">★★★★★ ${rating(i)} <small>(${reviews(i)} reviews)</small></div>
-   <div class="from">Starting from</div>
-   <div class="pricerow"><span class="price">${fmt(t.p[0])}</span><span class="old">${fmt(t.old)}</span><span class="per">/${t.pl?'18 months':'month'}</span></div>
-   <div class="stock">● In Stock · Instant Delivery</div>
-   <button class="viewbtn" onclick="openDetail(${i})">View Details & Plans →</button>
-   <div class="cardrow"><button class="mini" onclick="addCart(${i})">🛒 Add to Cart</button><a class="mini" style="text-align:center" target="_blank" rel="noopener" href="${waLink('Assalamualaikum! Mujhe '+t.n+' ('+planLabel(t,0)+') chahiye. Price: '+fmt(t.p[0]))}">💬 WhatsApp</a></div>
+  <div class="banner" style="background:${t.g}"><span class="stock">● In Stock</span><span class="save">Save ${savePct(t)}%</span>${t.i}</div>
+  <div class="card-body"><h3>${t.n}</h3><p class="desc">${t.d}</p>
+  <div class="plans">${plans}</div>
+  <div class="price-row"><span class="price">${fmt(t.p[sel])}</span><span class="old">${fmt(oldPrice)}</span></div>
+  <div class="card-btns"><button class="add" onclick="addToCart(${idx})">Add to Cart</button>
+  <a class="wa-order" href="https://wa.me/${WA}?text=${waText}" target="_blank" rel="noopener">WhatsApp Order</a></div>
   </div></div>`;
 }
-function renderChips(){
- document.getElementById('chips').innerHTML=CATS.map(c=>`<button class="chip ${c===activeCat?'on':''}" onclick="setCat('${c}')">${c}</button>`).join('');
+function render(){
+ const cats=['All',...new Set(TOOLS.map(t=>t.c))];
+ document.getElementById('chips').innerHTML=cats.map(c=>`<button class="chip ${c===activeCat?'sel':''}" onclick="setCat('${c}')">${c}</button>`).join('');
+ let html='',shown=0;
+ cats.slice(1).forEach((c,ci)=>{
+  if(activeCat!=='All'&&activeCat!==c)return;
+  const items=TOOLS.map((t,i)=>({t,i})).filter(x=>x.t.c===c&&x.t.n.toLowerCase().includes(query));
+  if(!items.length)return;
+  shown+=items.length;
+  html+=`<h3 class="cat-title"><span>${ci+1}.</span> ${c} <small style="color:var(--muted);font-size:14px">(${items.length} tools)</small></h3><div class="grid">${items.map(x=>cardHTML(x.t,x.i)).join('')}</div>`;
+ });
+ document.getElementById('catalog').innerHTML=html;
+ document.getElementById('noResult').style.display=shown?'none':'block';
+ const picks=[0,10,18,2];
+ document.getElementById('picks').innerHTML=picks.map(i=>{const t=TOOLS[i];return `<div class="pick" onclick="document.getElementById('shop').scrollIntoView()"><div class="ic">${t.i}</div><h3>${t.n}</h3><div class="pr">${fmt(t.p[0])}</div><small>${planLabel(t,0)} · was ${fmt(t.old)}</small></div>`}).join('');
 }
-function renderGrid(){
- const items=TOOLS.map((t,i)=>({t,i})).filter(x=>(activeCat==='All'||x.t.c===activeCat)&&(x.t.n+' '+x.t.c).toLowerCase().includes(query));
- document.getElementById('grid').innerHTML=items.length?items.map(x=>cardHTML(x.t,x.i)).join(''):'<div class="empty">Koi tool nahi mila. Doosra naam try karo ya WhatsApp par pooch lo 💬</div>';
+function setCat(c){activeCat=c;render()}
+function setPlan(idx,i){selPlan[idx]=i;render()}
+function applySearch(){query=document.getElementById('search').value.trim().toLowerCase();render();document.getElementById('shop').scrollIntoView()}
+document.getElementById('search').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();render()});
+function addToCart(idx){
+ const t=TOOLS[idx],sel=selPlan[idx]??0;
+ cart.push({name:t.n,plan:planLabel(t,sel),price:t.p[sel]});
+ updateCart();showToast(t.n+' added ✓');
 }
-function setCat(c){activeCat=c;renderChips();renderGrid()}
-function setQuery(v){query=v.trim().toLowerCase();renderGrid()}
-function focusSearch(){goHome(null,'tools');setTimeout(()=>document.getElementById('searchInput').focus(),350)}
-function renderPacks(){
- document.getElementById('packGrid').innerHTML=PACKS.map(p=>{
-  const val=p.tools.reduce((s,n)=>{const t=TOOLS.find(x=>x.n===n);return s+(t?t.old:0)},0);
-  return `<div class="pack"><span class="tag">${p.tag}</span><h3>${p.n}</h3><p>${p.d}</p>
-  <ul>${p.tools.map(n=>`<li>${n}</li>`).join('')}</ul>
-  <div class="val">Total value <s>${fmt(val)}/month</s></div>
-  <div class="pprice"><span>${fmt(p.price)}</span><small style="font-size:14px;color:var(--muted)">/month</small></div>
-  <a class="btn" style="justify-content:center;margin-top:auto" target="_blank" rel="noopener" href="${waLink('Assalamualaikum! Mujhe '+p.n+' chahiye ('+p.tools.join(' + ')+'). Price: '+fmt(p.price)+'/month')}">💬 Claim Pack on WhatsApp</a></div>`;
- }).join('');
-}
-function renderHero(){
- const picks=[0,13,8,2];
- document.getElementById('collage').innerHTML=picks.map(i=>{const t=TOOLS[i];return `<div class="tile" style="background:${t.g}" onclick="openDetail(${i})"><b>${t.b}</b><small>${t.n}</small><span class="pr">${fmt(t.p[0])}${t.pl?' / 18mo':'/mo'}</span></div>`}).join('');
- const brands=['ChatGPT','Canva','CapCut','Gemini','Claude','Adobe','Spotify','YouTube','Midjourney','Figma','Semrush','NordVPN'];
- const seq=brands.map(b=>`<span><b>✦</b> ${b}</span>`).join('');
- document.getElementById('mtrack').innerHTML=seq+seq;
-}
-function openDetail(i){
- detailIdx=i;coupon=false;
- document.getElementById('home').style.display='none';
- const dv=document.getElementById('detailView');dv.classList.add('open');
- renderDetail();window.scrollTo({top:0,behavior:'smooth'});
-}
-function closeDetail(){
- document.getElementById('detailView').classList.remove('open');
- document.getElementById('home').style.display='';
- detailIdx=null;
- setTimeout(()=>document.getElementById('tools').scrollIntoView({behavior:'smooth'}),50);
-}
-function goHome(e,id){
- if(e)e.preventDefault();
- document.getElementById('drawer').classList.remove('open');
- if(detailIdx!==null){document.getElementById('detailView').classList.remove('open');document.getElementById('home').style.display='';detailIdx=null;}
- setTimeout(()=>{const el=id?document.getElementById(id):document.body;if(id&&el)el.scrollIntoView({behavior:'smooth'});else window.scrollTo({top:0,behavior:'smooth'})},60);
-}
-function applyCoupon(){
- const v=document.getElementById('couponInput').value.trim().toUpperCase();
- coupon=(v==='TOOLVAULT10');renderDetail();
- const m=document.getElementById('couponMsg');
- m.innerHTML=coupon?'<span style="color:var(--green);font-weight:800">✓ Coupon TOOLVAULT10 applied — 10% off all plans!</span>':'<span style="color:#ff8a8a;font-weight:800">Coupon valid nahi. TOOLVAULT10 try karo.</span>';
- const inp=document.getElementById('couponInput');if(inp)inp.value=v;
-}
-function renderDetail(){
- const t=TOOLS[detailIdx],i=detailIdx;
- const sold=120+((i*89)%700), viewing=14+((i*31)%80);
- const plans=t.p.map((pr,pi)=>{
-  if(!pr)return '';
-  const months=t.pl?18:MONTHS[pi];
-  const fullOld=t.old*months;
-  const final=coupon?Math.round(pr*0.9):pr;
-  const disc=Math.round((1-final/fullOld)*100);
-  const perMonth=Math.round(final/months);
-  return `<div class="plan ${pi===1?'pop':''}">${pi===1?'<span class="popTag">MOST POPULAR</span>':''}
-   <h4>${planLabel(t,pi)}</h4>
-   <div class="disc">SAVE ${disc}%</div><br>
-   <span class="pold">${fmt(fullOld)}</span>
-   <div class="pprice">${fmt(final)}</div>
-   <div class="pper">${fmt(perMonth)}/month · ${planLabel(t,pi)} access</div>
-   <a class="btn" target="_blank" rel="noopener" href="${waLink('Assalamualaikum! Mujhe '+t.n+' ka '+planLabel(t,pi)+' plan chahiye. Price: '+fmt(final)+(coupon?' (coupon TOOLVAULT10 applied)':''))}">💬 Order on WhatsApp</a>
-   <button class="mini" style="width:100%;margin-top:9px" onclick="addCart(${i},${pi})">🛒 Add to Cart</button>
-  </div>`;
- }).join('');
- const also=TOOLS.map((x,xi)=>({x,xi})).filter(o=>o.xi!==i&&o.x.c===t.c).concat(TOOLS.map((x,xi)=>({x,xi})).filter(o=>o.xi!==i&&o.x.c!==t.c)).slice(0,4);
- document.getElementById('detailWrap').innerHTML=`
- <button class="back" onclick="closeDetail()">← Back to All Tools</button>
- <div class="dgrid">
-  <div class="dbanner" style="background:${t.g}"><span class="brandword">${t.b}</span><span class="bicon">${t.i}</span></div>
-  <div>
-   <div class="dbadges"><span class="dbadge gold">✓ Verified</span><span class="dbadge green">● In Stock</span><span class="dbadge">${t.c}</span>${t.best?'<span class="dbadge gold">★ Best Seller</span>':''}</div>
-   <h1>${t.n}</h1>
-   <div class="dmeta"><span class="stars">★★★★★ ${rating(i)}</span> · ${reviews(i)} reviews · ${sold}+ sold</div>
-   <p style="color:var(--muted)">${t.d} ToolVault se genuine premium access lo — honest PKR price, instant WhatsApp delivery aur full replacement warranty ke saath.</p>
-   <div class="accept"><b>WE ACCEPT</b>
-    <div class="paypills"><span class="paypill">EasyPaisa · ${PAY}</span><span class="paypill">JazzCash · ${PAY}</span><span class="paypill">SadaPay · ${PAY}</span></div>
-   </div>
-   <div class="social">
-    <div class="s"><b>${sold}+</b><small>customers ne ye tool liya</small></div>
-    <div class="s"><b>${viewing}</b><small>log abhi ye page dekh rahe hain</small></div>
-   </div>
-   <div class="ticks">
-    <div>Instant WhatsApp Delivery</div><div>Genuine Premium Access</div>
-    <div>Replacement Warranty</div><div>24/7 WhatsApp Support</div>
-   </div>
-  </div>
- </div>
- <div class="plans">
-  <div class="eyebrow">Pricing</div>
-  <h2 class="sec">Choose Your <span>Plan</span></h2>
-  <p class="sub">Coupon hai to apply karo, phir apna plan WhatsApp par order kar do.</p>
-  <div class="coupon"><input id="couponInput" placeholder="Coupon code (TOOLVAULT10)"><button onclick="applyCoupon()">Apply</button></div>
-  <div id="couponMsg"></div>
-  <div class="plangrid">${plans}</div>
- </div>
- <div class="accs">
-  <details open><summary>What's Included</summary><div class="accbody"><ul>
-   <li>${t.n} ka full premium access (${t.pl?'18 months':'selected plan duration'})</li>
-   <li>${t.d}</li>
-   <li>Instant activation — payment ke baad minutes mein</li>
-   <li>Replacement warranty poori duration ke liye</li>
-   <li>Setup guide aur WhatsApp support</li></ul></div></details>
-  <details><summary>How It Works</summary><div class="accbody">1) Apna plan choose karke WhatsApp par order karo.<br>2) EasyPaisa / JazzCash / SadaPay <b>${PAY}</b> par payment karke screenshot bhejo (account title pehle WhatsApp par confirm kar lo).<br>3) Minutes mein access mil jayega. Bas!</div></details>
-  <details><summary>FAQs</summary><div class="accbody"><b>Delivery kitni dair mein hogi?</b> Aam tor par 5–15 minute.<br><br><b>Access ruk jaye to?</b> Replacement warranty hai — WhatsApp par batao, hum theek kar denge.<br><br><b>Payment safe hai?</b> Payment seedha hamare number par jati hai aur har order WhatsApp par confirm hota hai.</div></details>
-  <details><summary>Reviews (${reviews(i)})</summary><div class="accbody"><span class="stars">★★★★★</span> "Bohat fast delivery, tool perfect chal raha hai. Price bhi sab se kam mili." — Verified Buyer<br><br><span class="stars">★★★★★</span> "Support bohat achi hai, setup mein bhi guide kar diya. Recommended!" — Verified Buyer</div></details>
- </div>
- <div class="also">
-  <div class="eyebrow">More Tools</div>
-  <h2 class="sec">You May Also <span>Like</span></h2>
-  <div class="grid" style="margin-top:30px">${also.map(o=>cardHTML(o.x,o.xi)).join('')}</div>
- </div>
- <div class="cta" style="margin-top:56px">
-  <h2>Ready to Get <span>${t.b}?</span></h2>
-  <p>Abhi WhatsApp par order karo aur minutes mein premium access pao.</p>
-  <a class="btn" target="_blank" rel="noopener" href="${waLink('Assalamualaikum! Mujhe '+t.n+' chahiye. Details bhej dein.')}">💬 Order via WhatsApp</a>
- </div>`;
-}
-function addCart(i,pi){
- pi=pi||0;const t=TOOLS[i];
- cart.push({n:t.n,plan:planLabel(t,pi),price:t.p[pi]});
- updateCart();toast(t.n+' cart mein add ho gaya ✓');
-}
-function removeCart(idx){cart.splice(idx,1);updateCart();renderCart()}
+function removeItem(i){cart.splice(i,1);updateCart()}
 function updateCart(){
- const c=document.getElementById('cartCount');
- c.textContent=cart.length;c.style.display=cart.length?'grid':'none';
-}
-function renderCart(){
+ const cc=document.getElementById('cartCount');
+ cc.textContent=cart.length;cc.style.display=cart.length?'block':'none';
  const box=document.getElementById('cartItems');
- if(!cart.length){box.innerHTML='<p style="color:var(--muted)">Cart khali hai. Koi tool add karo 🧰</p>';return;}
- const total=cart.reduce((s,x)=>s+x.price,0);
- box.innerHTML=cart.map((x,idx)=>`<div class="citem"><span><b>${x.n}</b><br><small style="color:var(--muted)">${x.plan}</small></span><span>${fmt(x.price)} <button onclick="removeCart(${idx})">✕</button></span></div>`).join('')
-  +`<div class="citem" style="font-size:17px"><b>Total</b><b style="color:var(--gold)">${fmt(total)}</b></div>`;
+ if(!cart.length){box.innerHTML='<p style="color:var(--muted);padding:14px 0">Cart khaali hai. Shop se tool add karein.</p>'}
+ else box.innerHTML=cart.map((it,i)=>`<div class="cart-item"><span><b>${it.name}</b><br><small style="color:var(--muted)">${it.plan}</small></span><span>${fmt(it.price)} <button onclick="removeItem(${i})" aria-label="Remove">✕</button></span></div>`).join('');
+ const total=cart.reduce((s,it)=>s+it.price,0);
+ document.getElementById('cartTotal').textContent=fmt(total);
+ const lines=cart.map(it=>`• ${it.name} (${it.plan}) — ${fmt(it.price)}`).join('\n');
+ const msg=cart.length?`Assalamualaikum! Mujhe ToolVault se order karna hai:\n${lines}\nTotal: ${fmt(total)}\nPayment kar di hai / kar raha hoon, screenshot bhej raha hoon.`:'Assalamualaikum! Mujhe ToolVault se tool subscription chahiye.';
+ document.getElementById('waCheckout').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
 }
-function openCart(){renderCart();document.getElementById('cartModal').classList.add('open')}
-function closeModal(id){document.getElementById(id).classList.remove('open')}
-function copyNum(){
- if(navigator.clipboard)navigator.clipboard.writeText(PAY);
- toast('Number copy ho gaya: '+PAY);
-}
-function checkoutWA(){
- if(!cart.length){toast('Cart khali hai');return;}
- const total=cart.reduce((s,x)=>s+x.price,0);
- const lines=cart.map(x=>'• '+x.n+' ('+x.plan+') — '+fmt(x.price)).join('\n');
- window.open(waLink('Assalamualaikum! Mujhe ToolVault se order karna hai:\n'+lines+'\nTotal: '+fmt(total)+'\nPayment EasyPaisa/JazzCash/SadaPay '+PAY+' par kar raha hoon, screenshot bhej dunga.'),'_blank');
-}
-const POLICIES={
- privacy:['Privacy Policy','ToolVault sirf order ke liye zaroori maloomat leta hai — naam, WhatsApp number aur payment screenshot. Ye maloomat kisi teesri party ko nahi di jati. Sawal ho to zady49666@gmail.com par email karo.'],
- refund:['Refund / Replacement Policy','Har subscription par replacement warranty hai. Access mein masla aye to WhatsApp (0323 2653675) par batao — hum pehle replacement/​fix denge. Agar masla hal na ho sake to baqi duration ke hisab se refund diya jayega.'],
- terms:['Terms of Service','ToolVault premium tool subscriptions resell karta hai. Access sirf personal use ke liye hai, aage share/resell karna mana hai. Prices PKR mein hain aur baghair notice badal sakti hain. Order WhatsApp par confirm hota hai.']
-};
-function showPolicy(k){
- document.getElementById('policyTitle').textContent=POLICIES[k][0];
- document.getElementById('policyBody').textContent=POLICIES[k][1];
- document.getElementById('policyModal').classList.add('open');
-}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('cartModal');closeModal('policyModal');if(detailIdx!==null)closeDetail();}});
-renderHero();renderChips();renderGrid();renderPacks();
-
+function openCart(){updateCart();document.getElementById('cartModal').classList.add('open')}
+function closeCart(){document.getElementById('cartModal').classList.remove('open')}
+function showToast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+render();updateCart();
 </script>
-</body></html>
+<script>document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mmenu').classList.remove('open')));</script>
+<script>function copyNum(b){navigator.clipboard&&navigator.clipboard.writeText('03299477420');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)}</script>
+</body>
+</html>
