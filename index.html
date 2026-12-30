@@ -158,6 +158,37 @@ footer a:hover{color:var(--gold)}
  .bottom-nav a.active .bi{background:var(--gold);color:#111;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-top:-20px;border:3px solid #141310}
 }
 @media(max-width:380px){.grid,.picks{grid-template-columns:1fr}}
+
+/* Mobile fix v2 */
+html,body{overflow-x:hidden;max-width:100%}
+img,table{max-width:100%}
+@media(max-width:680px){
+ header{top:8px;padding:0 8px;margin-top:8px}
+ .pill{gap:6px;padding:7px 9px;justify-content:space-between}
+ .logo{font-size:16px;gap:6px}
+ .logo-mark{width:34px;height:34px;font-size:17px;border-radius:9px}
+ nav.main{display:none!important}
+ .icon-btn{width:40px;height:40px;min-width:40px;display:grid;place-items:center;padding:0;font-size:17px}
+ .burger{display:grid!important}
+ .cart-btn{padding:8px 9px;font-size:0;line-height:1}
+ .cart-btn::before{content:"🛒";font-size:17px}
+ .wa-btn{padding:9px 13px;font-size:16px}
+ .mobile-menu{position:absolute;left:8px;right:8px;top:calc(100% + 6px);max-height:72vh;overflow:auto;z-index:80;box-shadow:0 18px 50px rgba(0,0,0,.65)}
+ .mobile-menu a{padding:13px 12px;font-size:15.5px;border-bottom:1px solid #211f14}
+ .mobile-menu a:last-child{border-bottom:0}
+ .hero h1{font-size:clamp(34px,10.5vw,46px)}
+ .badge{font-size:10.5px;letter-spacing:1.2px;padding:6px 12px;max-width:100%}
+ .wrap{padding:0 12px}
+ .grid,.picks{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+ .card h3{font-size:14.5px}
+ .card .desc{font-size:12px}
+ .plan{padding:5px 8px;font-size:11px}
+ .add,.wa-order{padding:10px 6px;font-size:13px}
+ table.compare{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .searchbar button{padding:0 16px}
+ .bottom-nav a{min-width:56px;min-height:48px;justify-content:center}
+}
+@media(max-width:380px){.grid,.picks{grid-template-columns:repeat(2,minmax(0,1fr))!important}.logo{font-size:15px}}
 </style>
 </head>
 <body>
@@ -172,7 +203,7 @@ footer a:hover{color:var(--gold)}
   <a class="wa-btn" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20tool%20subscription%20chahiye." target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
   <button class="icon-btn burger" onclick="document.getElementById('mmenu').classList.toggle('open')" aria-label="Menu">☰</button>
  </div>
- <div class="mobile-menu" id="mmenu">
+ <div class="mobile-menu" id="mmenu"><button class="close-x" onclick="document.getElementById('mmenu').classList.remove('open')" aria-label="Close menu">✕</button>
   <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About Us</a><a href="#how">How to Order</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="#refund">Refund / Replacement Policy</a>
  </div>
 </header>
@@ -265,6 +296,7 @@ footer a:hover{color:var(--gold)}
   <div class="page-box"><h3>Our Address &amp; Support Hours</h3>
   <p><b>ToolVault</b> — Online Digital Tools Agency, Pakistan<br>
   WhatsApp: <a href="https://wa.me/923232653675" style="color:var(--gold);font-weight:800">0323 2653675</a><br>
+  Email: <a href="mailto:Zady49666@gmail.com" style="color:var(--gold);font-weight:800">Zady49666@gmail.com</a><br>
   Support: Monday – Sunday, 9 AM – 11 PM (PKT)<br>
   Payments: EasyPaisa / SadaPay 03299477420 · JazzCash (confirm on WhatsApp)</p>
   <p style="margin-top:12px"><a class="btn-gold" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20madad%20chahiye." target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
@@ -300,7 +332,7 @@ footer a:hover{color:var(--gold)}
    <div><h4>Shop</h4><a href="#shop">All Tools</a><a href="#shop">AI Tools</a><a href="#shop">Design Tools</a><a href="#shop">Video Tools</a></div>
    <div><h4>Company</h4><a href="#about">About Us</a><a href="#how">How to Order</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a></div>
    <div><h4>Support &amp; Legal</h4>
-    <p>WhatsApp: 0323 2653675<br>Support: Mon–Sun 9 AM – 11 PM PKT<br>EasyPaisa / SadaPay: 03299477420</p>
+    <p>WhatsApp: 0323 2653675<br>Email: <a href="mailto:Zady49666@gmail.com">Zady49666@gmail.com</a><br>Support: Mon–Sun 9 AM – 11 PM PKT<br>EasyPaisa / SadaPay: 03299477420</p>
     <a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="#refund">Refund / Replacement Policy</a>
    </div>
   </div>
@@ -326,7 +358,7 @@ footer a:hover{color:var(--gold)}
   <div class="pay-method"><b>SadaPay</b><span class="num">03299477420</span><br><small>SadaPay se bhi isi number par payment kar sakte hain.</small></div>
   <div class="pay-method"><b>JazzCash</b><span class="num">Confirm on WhatsApp</span><br><small>JazzCash number aur account title payment se pehle WhatsApp par confirm karein.</small></div>
   <a class="big-wa" id="waCheckout" href="#" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
-  <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:10px">Payment karke screenshot isi WhatsApp chat mein bhej dein — order confirm ho jayega.</p>
+  <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:10px">Payment karke screenshot isi WhatsApp chat mein bhej dein — order confirm ho jayega.<br>Support email: <a href="mailto:Zady49666@gmail.com" style="color:var(--gold)">Zady49666@gmail.com</a></p>
  </div>
 </div>
 <div class="toast" id="toast">Added to cart ✓</div>
@@ -433,5 +465,6 @@ function closeCart(){document.getElementById('cartModal').classList.remove('open
 function showToast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
 render();updateCart();
 </script>
+<script>document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mmenu').classList.remove('open')));</script>
 </body>
 </html>
