@@ -66,9 +66,9 @@ section{padding:72px 0 28px}@media(max-width:760px){section{padding:44px 0 22px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
 .card{background:var(--surface);border:1px solid var(--border2);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 14px 36px rgba(0,0,0,.42)}
 .card:hover{transform:translateY(-5px);border-color:var(--border);box-shadow:0 20px 46px rgba(0,0,0,.55)}
-.banner{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;overflow:hidden;cursor:pointer}
-.blogo{width:88px;height:88px;object-fit:contain;filter:drop-shadow(0 8px 20px rgba(0,0,0,.65));position:relative;z-index:2}.banner:after{content:'';position:absolute;inset:0;background:radial-gradient(320px 160px at 50% 20%,rgba(255,255,255,.28),transparent 65%),linear-gradient(180deg,transparent,rgba(0,0,0,.38))}.banner .brand{position:relative;z-index:2}.tile img{width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}.detail-banner .blogo{width:110px;height:110px}.banner .bic{font-size:36px;position:relative;z-index:1;filter:drop-shadow(0 5px 14px rgba(0,0,0,.6))}
-.banner .brand{font-size:clamp(21px,2.2vw,31px);font-weight:950;letter-spacing:1px;text-transform:uppercase;text-shadow:0 3px 18px rgba(0,0,0,.65);text-align:center;padding:0 10px;line-height:1.05}
+.banner{aspect-ratio:16/9;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;overflow:hidden;cursor:pointer}
+.blogo{width:120px;height:120px;max-width:52%;object-fit:contain;filter:drop-shadow(0 8px 20px rgba(0,0,0,.65));position:relative;z-index:2}.banner:after{content:'';position:absolute;inset:0;background:radial-gradient(320px 160px at 50% 20%,rgba(255,255,255,.28),transparent 65%),linear-gradient(180deg,transparent,rgba(0,0,0,.38))}.banner .brand{position:relative;z-index:2}.tile img{width:52px;height:52px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}.detail-banner .blogo{width:170px;height:170px;max-width:46%}.banner .bic{font-size:36px;position:relative;z-index:1;filter:drop-shadow(0 5px 14px rgba(0,0,0,.6))}
+.banner .brand{font-size:clamp(24px,2.6vw,36px);font-weight:950;letter-spacing:1px;text-transform:uppercase;text-shadow:0 3px 18px rgba(0,0,0,.65);text-align:center;padding:0 10px;line-height:1.05}
 .verified{z-index:3;position:absolute;top:11px;right:11px;background:linear-gradient(145deg,var(--yellow2),#e6b800);color:#111;font-size:11.5px;font-weight:950;border-radius:999px;padding:5px 12px}
 .stock{z-index:3;position:absolute;top:11px;left:11px;background:#0d2b17;color:#5ee88a;border:1px solid rgba(34,197,94,.45);font-size:11.5px;font-weight:900;border-radius:999px;padding:5px 12px}
 .card-body{padding:17px;display:flex;flex-direction:column;gap:9px;flex:1}
@@ -116,7 +116,7 @@ footer a:hover{color:var(--yellow)}
 .detail{display:none;padding:34px 0 10px}.detail.open{display:block}
 .back-pill{display:inline-flex;gap:8px;border:1px solid var(--border);border-radius:999px;padding:10px 20px;font-weight:850;background:rgba(255,212,0,.05);margin-bottom:24px;color:#fff}
 .detail-grid{display:grid;grid-template-columns:44% 56%;gap:30px;align-items:start}
-.detail-banner{height:320px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden;border:1px solid var(--border2)}
+.detail-banner{aspect-ratio:16/9;min-height:300px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden;border:1px solid var(--border2)}
 .detail-banner .bic{font-size:72px}.detail-banner .brand{font-size:44px;font-weight:950;text-transform:uppercase;text-shadow:0 4px 22px rgba(0,0,0,.65)}
 .accept{background:var(--surface);border:1px solid var(--border2);border-radius:22px;padding:20px;margin-top:16px}
 .accept h4{letter-spacing:2px;font-size:12px;color:var(--muted);margin-bottom:13px}
@@ -155,12 +155,12 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
  .hero{padding:42px 0 28px;text-align:center}.hero h1{font-size:clamp(38px,10.6vw,48px)}.mini-trust{margin-inline:auto;text-align:left}.picks-panel{text-align:left}.stats>div{padding:18px 14px;border-bottom:1px solid var(--border)}
  .hero p{margin-inline:auto}.cta-row a{flex:1 1 100%;justify-content:center}
  .stats{grid-template-columns:repeat(2,1fr)}.stats div{border-bottom:1px solid var(--border2)}
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.banner{height:108px}.banner .brand{font-size:17px}.banner .bic{font-size:25px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.banner{min-height:104px}.banner .brand{font-size:17px}.banner .bic{font-size:25px}
  .verified,.stock{font-size:9.5px;padding:4px 8px;top:8px}.verified{right:8px}.stock{left:8px}
  .card-body{padding:12px}.card h3{font-size:14.5px}.card .desc{font-size:12px;min-height:36px}
  .price-box{padding:10px}.price-box .price{font-size:19px}.best{font-size:9px;top:8px;right:8px}.feats{font-size:11.5px}.view-btn{padding:12px 5px;font-size:13px}
  .cols,.compare,.reviews{grid-template-columns:1fr}.tools-bar{flex-direction:column;align-items:stretch}.searchbar{min-width:0}
- .foot-grid{grid-template-columns:1fr}.detail-banner{height:230px}.detail-banner .brand{font-size:31px}
+ .foot-grid{grid-template-columns:1fr}.detail-banner{min-height:220px}.detail-banner .brand{font-size:31px}
  .wa-float{bottom:96px;right:14px;padding:12px 16px}
  .bottom-nav{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:75;background:rgba(18,18,16,.96);border:1px solid var(--border);border-radius:999px;padding:8px 6px;justify-content:space-around;box-shadow:0 14px 42px rgba(0,0,0,.65);backdrop-filter:blur(12px)}
  .bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:#deded2;padding:4px 9px;gap:2px;min-width:54px;min-height:48px}
@@ -174,8 +174,17 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
 #tools .sec-head h2{text-shadow:0 0 34px rgba(255,212,0,.35)}
 .card{transition:transform .25s,box-shadow .25s,border-color .25s}
 .card:hover{transform:translateY(-5px);border-color:rgba(255,212,0,.65);box-shadow:0 18px 44px rgba(0,0,0,.55),0 0 28px rgba(255,212,0,.22)}
-.banner .blogo{width:76px;height:76px}
+.banner .blogo{width:120px;height:120px;max-width:52%}
 .banner .bic{font-size:58px;line-height:1}
+
+
+/* Real brand picture banners */
+.banner:before,.detail-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.20) 46%,transparent 62%),radial-gradient(380px 200px at 50% 0%,rgba(255,255,255,.30),transparent 65%);pointer-events:none;z-index:1}
+.banner .blogo,.detail-banner .blogo{transition:transform .35s ease}
+.card:hover .banner .blogo{transform:scale(1.07)}
+.banner .brand,.detail-banner .brand{letter-spacing:.04em}
+.tile{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+@media(max-width:760px){.banner .blogo{width:82px;height:82px}.detail-banner .blogo{width:120px;height:120px}}
 
 /* Ultra professional effects */
 @keyframes glowPulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
@@ -326,14 +335,15 @@ const cats=['All',...new Set(TOOLS.map(t=>t.c))];
 document.getElementById('chips').innerHTML=cats.map(c=>`<button class="chip ${c==='All'?'sel':''}" onclick="setCat('${c}',this)">${c}</button>`).join('');
 function setCat(c,el){activeCat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');renderTools()}
 const LOGOS={'ChatGPT Plus':'openai','Claude Pro':'anthropic','Gemini Advanced (18 Months)':'googlegemini','Perplexity Pro':'perplexity','Grok Premium':'x','Microsoft Copilot Pro':'githubcopilot','ElevenLabs':'elevenlabs','Canva Pro':'canva','Adobe Creative Cloud':'adobe','Envato Elements':'envato','Freepik Premium':'freepik','Figma Professional':'figma','Grammarly Premium':'grammarly','Notion Plus':'notion','Semrush':'semrush','LinkedIn Premium':'linkedin','NordVPN':'nordvpn','Spotify Premium':'spotify','YouTube Premium':'youtube','Netflix':'netflix','Picsart Gold':'picsart','Filmora Premium':'wondersharefilmora'};
-const BANNERS={'ChatGPT Plus':{bg:'#ffffff',brand:'#000',dark:1},'Claude Pro':{bg:'#f5efe6',brand:'#8a3b22',dark:1},'Gemini Advanced (18 Months)':{bg:'radial-gradient(420px 220px at 50% 40%,#1d4ed8,#0a1230 70%)',brand:'#dbeafe',big:1},'CapCut Pro':{bg:'#ffffff',brand:'#000',dark:1,url:'https://ai.sitebard.com/icons/svg/capcut.svg'},'Grok Premium':{bg:'#ffffff',brand:'#000',dark:1},'Canva Pro':{bg:'#ffffff',brand:'#111',dark:1},'Netflix':{bg:'#000',brand:'#E50914'},'Notion Plus':{bg:'#ffffff',brand:'#000',dark:1},'ElevenLabs':{bg:'#ffffff',brand:'#000',dark:1}};
-const bannerBg=t=>t.g||'#10100e';
-const brandStyle=t=>' style="color:#fff"';
-const logoImg=(t,cls='blogo')=>{const b=BANNERS[t.n];const src=b&&b.url?b.url:(LOGOS[t.n]?`https://cdn.jsdelivr.net/npm/simple-icons@13/icons/${LOGOS[t.n]}.svg`:'');if(!src)return cls?`<span class="bic">${t.i}</span>`:t.i;const big=(b&&b.big)?'width:104px;height:104px;':'';return `<img class="${cls}" style="${big}filter:brightness(0) invert(1) drop-shadow(0 8px 20px rgba(0,0,0,.55))" src="${src}" alt="${t.n} logo" loading="lazy" onerror="this.outerHTML='<span class=\'bic\'>${t.i}</span>'">`};
+const BANNERS={'ChatGPT Plus':{bg:'linear-gradient(160deg,#ffffff,#e8f6f1)',brand:'#000',dark:1,word:'ChatGPT'},'Claude Pro':{bg:'linear-gradient(160deg,#faf3e8,#f0e2d0)',brand:'#c15f3c',dark:1,word:'Claude',tint:'invert(42%) sepia(58%) saturate(900%) hue-rotate(-18deg)'},'Gemini Advanced (18 Months)':{bg:'radial-gradient(520px 300px at 50% 38%,#2b5cff,#0a1230 72%)',brand:'#dbeafe',big:1,word:'Gemini'},'CapCut Pro':{bg:'linear-gradient(160deg,#ffffff,#ececec)',brand:'#000',dark:1,word:'CapCut',url:'https://ai.sitebard.com/icons/svg/capcut.svg'},'Grok Premium':{bg:'#ffffff',brand:'#000',dark:1,word:'Grok'},'Canva Pro':{bg:'linear-gradient(135deg,#00c4cc,#5a32fa 55%,#7d2ae8)',brand:'#fff',word:'Canva'},'Netflix':{bg:'#000',brand:'#E50914',word:'NETFLIX'},'Notion Plus':{bg:'#ffffff',brand:'#000',dark:1,word:'Notion'},'ElevenLabs':{bg:'#ffffff',brand:'#000',dark:1,word:'ElevenLabs'},'Adobe Creative Cloud':{bg:'linear-gradient(150deg,#fa0f00,#7a0c10)',brand:'#fff',word:'Adobe'},'Spotify Premium':{bg:'linear-gradient(150deg,#1ed760,#0b4d24)',brand:'#fff',word:'Spotify'},'YouTube Premium':{bg:'linear-gradient(150deg,#ff0000,#6e0000)',brand:'#fff',word:'YouTube'}};
+const bannerBg=t=>(BANNERS[t.n]&&BANNERS[t.n].bg)||t.g||'#10100e';
+const brandStyle=t=>` style="color:${(BANNERS[t.n]&&BANNERS[t.n].brand)||'#fff'}${BANNERS[t.n]&&BANNERS[t.n].dark?';text-shadow:none':''}"`;
+const brandWord=t=>(BANNERS[t.n]&&BANNERS[t.n].word)||brand(t);
+const logoImg=(t,cls='blogo')=>{const b=BANNERS[t.n];const src=b&&b.url?b.url:(LOGOS[t.n]?`https://cdn.jsdelivr.net/npm/simple-icons@13/icons/${LOGOS[t.n]}.svg`:'');if(!src)return cls?`<span class="bic">${t.i}</span>`:t.i;const big=(b&&b.big&&cls)?'width:150px;height:150px;max-width:62%;':'';const filt=b&&b.tint?b.tint+' drop-shadow(0 10px 24px rgba(0,0,0,.28))':(b&&b.dark?'brightness(0) drop-shadow(0 10px 24px rgba(0,0,0,.28))':'brightness(0) invert(1) drop-shadow(0 10px 24px rgba(0,0,0,.55))');return `<img class="${cls}" style="${big}filter:${filt}" src="${src}" alt="${t.n} logo" loading="lazy" onerror="this.outerHTML='<span class=\'bic\'>${t.i}</span>'">`};
 function cardHTML(t,idx){
  const best=[0,2,10,18].includes(idx);
  return `<article class="card">
- <div class="banner" style="background:${bannerBg(t)}" onclick="openDetail(${idx})"><span class="verified">🛡 Verified</span><span class="stock">● In Stock</span>${logoImg(t)}<span class="brand"${brandStyle(t)}>${brand(t)}</span></div>
+ <div class="banner" style="background:${bannerBg(t)}" onclick="openDetail(${idx})"><span class="verified">🛡 Verified</span><span class="stock">● In Stock</span>${logoImg(t)}<span class="brand"${brandStyle(t)}>${brandWord(t)}</span></div>
  <div class="card-body"><h3 onclick="openDetail(${idx})">${t.n}</h3><p class="desc">${t.d}</p>
  <div class="rate-row"><span class="star">★ 4.9</span><span class="cat">${t.c}</span></div>
  <div class="price-box"><span class="plabel">${planLabel(t,0)==='1 Month'?'Starting from · Month Price':planLabel(t,0)+' Price'}</span>${best?'<span class="best">Best Value</span>':''}
@@ -364,7 +374,7 @@ function openDetail(idx){
  <button class="back-pill" onclick="closeDetail()">← Back to All Tools</button>
  <div class="detail-grid">
   <div>
-   <div class="detail-banner" style="background:${bannerBg(t)}"><span class="verified">🛡 Verified</span><span class="stock">● In Stock</span>${logoImg(t)}<span class="brand"${brandStyle(t)}>${brand(t)}</span></div>
+   <div class="detail-banner" style="background:${bannerBg(t)}"><span class="verified">🛡 Verified</span><span class="stock">● In Stock</span>${logoImg(t)}<span class="brand"${brandStyle(t)}>${brandWord(t)}</span></div>
    <div class="accept"><h4>WE ACCEPT</h4><div class="pay-pills">
     <span class="pay-pill"><i style="background:#22C55E"></i>EasyPaisa</span>
     <span class="pay-pill"><i style="background:#e31837"></i>JazzCash</span>
