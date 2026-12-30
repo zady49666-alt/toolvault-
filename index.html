@@ -192,6 +192,30 @@ img,table{max-width:100%}
 .copy-num{background:var(--gold);border:0;border-radius:999px;padding:5px 13px;font-weight:900;cursor:pointer;margin-left:8px}
 .wa-float{position:fixed;right:16px;bottom:96px;z-index:70;background:#25d366;color:#062b16;font-weight:950;border-radius:999px;padding:13px 18px;box-shadow:0 12px 34px rgba(0,0,0,.55)}
 @media(min-width:681px){.wa-float{bottom:22px}}
+
+/* Tool cards - screenshot style */
+.card{background:#111;border:1px solid #2b2718;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.banner{height:150px;flex-direction:column;gap:2px;overflow:hidden}
+.banner .brand{font-size:clamp(22px,2.4vw,34px);font-weight:950;letter-spacing:1px;text-transform:uppercase;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.65);text-align:center;padding:0 8px;line-height:1.05}
+.banner .bic{font-size:34px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.6))}
+.stock{background:#159947;color:#fff;font-size:12px;padding:6px 13px;top:12px;left:12px}
+.verified{position:absolute;top:12px;right:12px;background:#f59e0b;color:#1a1000;font-size:12px;font-weight:900;border-radius:999px;padding:6px 13px}
+.card-body{gap:9px}
+.card h3{font-size:19px}
+.card .desc{flex:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.rate-row{font-size:14px;font-weight:800}.rate-row .star{color:var(--gold)} .rate-row .cat{color:#e8e4d6;margin-left:14px}
+.price-box{border:1px solid #2e2a1c;background:#0b0b09;border-radius:14px;padding:13px 15px;position:relative}
+.price-box .plabel{color:#d8d3c3;font-size:13.5px}
+.best{position:absolute;top:12px;right:12px;background:var(--gold2);color:#111;font-size:11.5px;font-weight:900;border-radius:999px;padding:4px 11px}
+.price-box .old{display:block;margin-top:7px;font-size:14px}
+.price-box .price{color:#fff;font-size:27px}
+.price-box .per{color:#d8d3c3;font-size:14px}
+.limited{color:#b8b4a6;font-size:13px;margin-top:3px}
+.feats{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;color:#f0ecdd}
+.feats li::before{content:"✓ ";color:var(--gold);font-weight:950}
+.view-btn{width:100%;background:linear-gradient(180deg,#ffe45c,#f5c518);border:0;border-radius:13px;padding:15px 10px;font-weight:800;font-size:16px;color:#171300;cursor:pointer;margin-top:auto}
+.view-btn:hover{filter:brightness(1.06)}
+@media(max-width:680px){.banner{height:104px}.banner .brand{font-size:17px}.banner .bic{font-size:24px}.stock,.verified{font-size:10px;padding:4px 8px;top:8px}.stock{left:8px}.verified{right:8px}.card h3{font-size:15px}.card .desc{min-height:34px}.price-box{padding:10px}.price-box .price{font-size:19px}.best{font-size:9.5px;padding:3px 7px;top:9px;right:9px}.feats{font-size:11.5px;gap:5px}.view-btn{padding:12px 6px;font-size:13.5px}.rate-row{font-size:12px}}
 </style>
 </head>
 <body>
@@ -416,14 +440,18 @@ function cardHTML(t,idx){
  const sel=selPlan[idx]??0;
  const plans=t.p.map((p,i)=>p?`<button class="plan ${i===sel?'sel':''}" onclick="setPlan(${idx},${i})">${planLabel(t,i)}</button>`:'').join('');
  const oldPrice=Math.round(t.old*(sel===0?1:sel===1?2.7:9));
- const waText=encodeURIComponent(`Assalamualaikum! Mujhe ToolVault se ${t.n} (${planLabel(t,sel)}) ${fmt(t.p[sel])} mein chahiye.`);
+ const brand=t.n.split(' ')[0];
+ const pl=planLabel(t,sel);
+ const priceLabel=pl==='1 Month'?'Month Price':pl.replace('Months','Month').replace('Year','12 Month')+' Price';
+ const per=pl==='1 Month'?'/month':'/'+pl.replace('Months','Month').replace('Year','12 Month');
  return `<div class="card">
-  <div class="banner" style="background:${t.g}"><span class="stock">● In Stock</span><span class="save">Save ${savePct(t)}%</span>${t.i}</div>
+  <div class="banner" style="background:${t.g}"><span class="stock">● In Stock</span><span class="verified">🛡 Verified</span><span class="bic">${t.i}</span><span class="brand">${brand}</span></div>
   <div class="card-body"><h3>${t.n}</h3><p class="desc">${t.d}</p>
+  <div class="rate-row"><span class="star">★</span> 4.9 <span class="cat">${t.c}</span></div>
   <div class="plans">${plans}</div>
-  <div class="price-row"><span class="price">${fmt(t.p[sel])}</span><span class="old">${fmt(oldPrice)}</span></div>
-  <div class="card-btns"><button class="add" onclick="addToCart(${idx})">Add to Cart</button>
-  <a class="wa-order" href="https://wa.me/${WA}?text=${waText}" target="_blank" rel="noopener">WhatsApp Order</a></div>
+  <div class="price-box"><span class="plabel">${priceLabel}</span><span class="best">Best Value</span><span class="old">Rs ${oldPrice.toLocaleString('en-PK')}</span><div><span class="price">Rs ${t.p[sel].toLocaleString('en-PK')}</span> <span class="per">${per}</span></div><div class="limited">Limited Time Offer</div></div>
+  <ul class="feats"><li>100% Genuine Official License</li><li>Instant WhatsApp Delivery</li><li>Replacement Warranty</li></ul>
+  <button class="view-btn" onclick="addToCart(${idx});openCart()">👁 View Details &amp; Plans</button>
   </div></div>`;
 }
 function render(){
