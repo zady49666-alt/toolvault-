@@ -169,6 +169,13 @@ details ul{margin:9px 0 0 19px;display:grid;gap:6px}
  .bottom-nav a.active .bi{background:var(--yellow);color:#111;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-top:-22px;border:3px solid #121210}
 }
 @media(max-width:380px){.logo{font-size:15.5px}.icon-btn{width:37px;height:37px;min-width:37px}.grid{gap:9px}}
+
+#tools{background:radial-gradient(900px 420px at 50% 0%,rgba(255,212,0,.14),transparent 65%),radial-gradient(700px 380px at 90% 30%,rgba(255,212,0,.07),transparent 60%)}
+#tools .sec-head h2{text-shadow:0 0 34px rgba(255,212,0,.35)}
+.card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,212,0,.65);box-shadow:0 18px 44px rgba(0,0,0,.55),0 0 28px rgba(255,212,0,.22)}
+.banner .blogo{width:76px;height:76px}
+.banner .bic{font-size:58px;line-height:1}
 </style></head>
 <body>
 <header><div class="pill">
@@ -296,11 +303,11 @@ function focusSearch(){document.getElementById('tools').scrollIntoView({behavior
 const cats=['All',...new Set(TOOLS.map(t=>t.c))];
 document.getElementById('chips').innerHTML=cats.map(c=>`<button class="chip ${c==='All'?'sel':''}" onclick="setCat('${c}',this)">${c}</button>`).join('');
 function setCat(c,el){activeCat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');renderTools()}
-const LOGOS={'ChatGPT Plus':'openai','Claude Pro':'anthropic','Gemini Advanced (18 Months)':'googlegemini','Perplexity Pro':'perplexity','Grok Premium':'x','Microsoft Copilot Pro':'githubcopilot','ElevenLabs':'elevenlabs','Canva Pro':'canva','Adobe Creative Cloud':'adobe','Envato Elements':'envato','Freepik Premium':'freepik','Figma Professional':'figma','Grammarly Premium':'grammarly','Notion Plus':'notion','Semrush':'semrush','LinkedIn Premium':'linkedin','NordVPN':'nordvpn','Spotify Premium':'spotify','YouTube Premium':'youtube','Netflix':'netflix'};
+const LOGOS={'ChatGPT Plus':'openai','Claude Pro':'anthropic','Gemini Advanced (18 Months)':'googlegemini','Perplexity Pro':'perplexity','Grok Premium':'x','Microsoft Copilot Pro':'githubcopilot','ElevenLabs':'elevenlabs','Canva Pro':'canva','Adobe Creative Cloud':'adobe','Envato Elements':'envato','Freepik Premium':'freepik','Figma Professional':'figma','Grammarly Premium':'grammarly','Notion Plus':'notion','Semrush':'semrush','LinkedIn Premium':'linkedin','NordVPN':'nordvpn','Spotify Premium':'spotify','YouTube Premium':'youtube','Netflix':'netflix','Picsart Gold':'picsart','Filmora Premium':'wondersharefilmora'};
 const BANNERS={'ChatGPT Plus':{bg:'#ffffff',brand:'#000',dark:1},'Claude Pro':{bg:'#f5efe6',brand:'#8a3b22',dark:1},'Gemini Advanced (18 Months)':{bg:'radial-gradient(420px 220px at 50% 40%,#1d4ed8,#0a1230 70%)',brand:'#dbeafe',big:1},'CapCut Pro':{bg:'#ffffff',brand:'#000',dark:1,url:'https://ai.sitebard.com/icons/svg/capcut.svg'},'Grok Premium':{bg:'#ffffff',brand:'#000',dark:1},'Canva Pro':{bg:'#ffffff',brand:'#111',dark:1},'Netflix':{bg:'#000',brand:'#E50914'},'Notion Plus':{bg:'#ffffff',brand:'#000',dark:1},'ElevenLabs':{bg:'#ffffff',brand:'#000',dark:1}};
-const bannerBg=t=>(BANNERS[t.n]&&BANNERS[t.n].bg)||'#10100e';
-const brandStyle=t=>BANNERS[t.n]?` style="color:${BANNERS[t.n].brand};text-shadow:none"`:'';
-const logoImg=(t,cls='blogo')=>{const b=BANNERS[t.n];const src=b&&b.url?b.url:(LOGOS[t.n]?`https://cdn.jsdelivr.net/npm/simple-icons@13/icons/${LOGOS[t.n]}.svg`:'');if(!src)return '';const big=b&&b.big?'width:118px;height:118px;':'';const filt=b&&b.dark?'filter:brightness(0);':(b?'':'filter:brightness(0) invert(1);');return `<img class="${cls}" style="${big}${filt}" src="${src}" alt="${t.n} logo" loading="lazy" onerror="this.remove()">`};
+const bannerBg=t=>t.g||'#10100e';
+const brandStyle=t=>' style="color:#fff"';
+const logoImg=(t,cls='blogo')=>{const b=BANNERS[t.n];const src=b&&b.url?b.url:(LOGOS[t.n]?`https://cdn.jsdelivr.net/npm/simple-icons@13/icons/${LOGOS[t.n]}.svg`:'');if(!src)return cls?`<span class="bic">${t.i}</span>`:t.i;const big=(b&&b.big)?'width:104px;height:104px;':'';return `<img class="${cls}" style="${big}filter:brightness(0) invert(1) drop-shadow(0 8px 20px rgba(0,0,0,.55))" src="${src}" alt="${t.n} logo" loading="lazy" onerror="this.outerHTML='<span class=\'bic\'>${t.i}</span>'">`};
 function cardHTML(t,idx){
  const best=[0,2,10,18].includes(idx);
  return `<article class="card">
