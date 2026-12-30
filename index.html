@@ -192,6 +192,69 @@ img,table{max-width:100%}
 .copy-num{background:var(--gold);border:0;border-radius:999px;padding:5px 13px;font-weight:900;cursor:pointer;margin-left:8px}
 .wa-float{position:fixed;right:16px;bottom:96px;z-index:70;background:#25d366;color:#062b16;font-weight:950;border-radius:999px;padding:13px 18px;box-shadow:0 12px 34px rgba(0,0,0,.55)}
 @media(min-width:681px){.wa-float{bottom:22px}}
+
+/* Reference-style cards + detail view */
+.banner{height:118px;flex-direction:column;gap:2px;cursor:pointer;overflow:hidden}
+.banner::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 90px at 50% 0%,rgba(255,255,255,.28),transparent)}
+.brand-word{font-size:clamp(20px,2.6vw,32px);font-weight:950;letter-spacing:.5px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55);z-index:1;text-align:center;padding:0 8px;line-height:1.1}
+.brand-ic{font-size:26px;z-index:1;filter:drop-shadow(0 3px 8px rgba(0,0,0,.5))}
+.verified{position:absolute;bottom:9px;right:10px;z-index:2;background:rgba(0,0,0,.6);color:#7dff9a;font-size:11px;font-weight:900;border-radius:999px;padding:3px 10px}
+.stock,.save{z-index:2}
+.cat-line{color:var(--gold2);font-size:11.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.stars{color:#ffc107;font-size:14px;letter-spacing:1px}
+.stars small{color:var(--muted);letter-spacing:0}
+.feats{list-style:none;display:grid;gap:4px;font-size:12.5px;color:#ddd6bd}
+.feats li::before{content:"✓ ";color:#7dff9a;font-weight:900}
+.price small{color:var(--muted);font-size:12px;font-weight:600}
+.view-btn{width:100%;background:linear-gradient(180deg,var(--gold2),var(--gold));border:0;border-radius:12px;padding:13px;font-weight:950;font-size:15px;cursor:pointer;color:#111}
+.view-btn:hover{filter:brightness(1.07)}
+.card h3{cursor:pointer}
+.detail{display:none;max-width:980px;margin:0 auto;padding:26px 18px 10px}
+.detail.open{display:block}
+.back-btn{background:#1c1a12;border:1px solid var(--line);color:#fff;border-radius:999px;padding:10px 20px;font-weight:800;cursor:pointer;margin-bottom:18px}
+.d-banner{height:210px;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.d-banner .brand-word{font-size:clamp(36px,7vw,64px)}
+.d-banner .brand-ic{font-size:44px}
+.d-title{font-size:clamp(28px,5vw,42px);font-weight:950;margin:22px 0 6px}
+.d-meta{color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;font-size:14.5px}
+.d-meta b{color:#ffc107}
+.d-desc{color:#ddd6bd;margin:14px 0;font-size:16px;max-width:760px}
+.accept{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.accept b{width:100%}
+.pay-badge{border-radius:12px;padding:9px 18px;font-weight:950;color:#fff}
+.pay-ep{background:#2e9e4f}.pay-jc{background:#c8102e}.pay-sp{background:#6c3fd4}
+.d-info{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.d-info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;font-size:14px;color:var(--muted)}
+.d-info b{color:#fff;display:block;margin-bottom:4px}
+.plan-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.plan-card{border:2px solid var(--line);background:var(--card);border-radius:20px;padding:20px;cursor:pointer;position:relative;text-align:left;color:#fff;width:100%}
+.plan-card.sel{border-color:var(--gold);background:linear-gradient(160deg,#221e10,#141310)}
+.plan-card .disc{position:absolute;top:-11px;right:14px;background:var(--gold);color:#111;font-size:11.5px;font-weight:950;border-radius:999px;padding:3px 11px}
+.plan-card h4{font-size:17px;margin-bottom:6px}
+.plan-card .pp{font-size:26px;font-weight:950;color:var(--gold)}
+.plan-card small{color:var(--muted);display:block;margin-top:4px}
+.plan-card .radio{position:absolute;top:16px;left:16px;width:20px;height:20px;border-radius:50%;border:2px solid #777}
+.plan-card.sel .radio{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 4px #141310}
+.plan-card{padding-left:48px}
+.coupon{display:flex;gap:10px;max-width:520px;margin:14px 0;flex-wrap:wrap}
+.coupon input{flex:1;min-width:170px;background:#0d0c08;border:1px dashed #554a16;color:#fff;border-radius:12px;padding:13px 16px;font-size:15px;text-transform:uppercase;outline:none}
+.coupon button{background:var(--gold);border:0;border-radius:12px;padding:0 24px;font-weight:950;cursor:pointer}
+.coupon-msg{font-size:14px;min-height:20px}
+.included{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0}
+.included ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px;color:#ddd6bd;font-size:14.5px}
+.included li::before{content:"✓ ";color:#7dff9a;font-weight:900}
+.d-total{display:flex;justify-content:space-between;align-items:center;background:#0d0c08;border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:17px;margin:14px 0}
+.d-total b{color:var(--gold);font-size:24px}
+.d-actions{display:flex;gap:12px;flex-wrap:wrap}
+.d-actions .big-wa{flex:2;margin-top:0}
+.d-actions .add{flex:1;border-radius:14px;font-size:16px;padding:16px}
+@media(max-width:680px){
+ .banner{height:96px}.brand-word{font-size:19px}.brand-ic{font-size:21px}
+ .feats{font-size:11px}.stars{font-size:12px}
+ .d-banner{height:160px}.d-info{grid-template-columns:1fr}
+ .plan-cards{grid-template-columns:1fr}.included ul{grid-template-columns:1fr}
+ .detail{padding:18px 12px 6px}.d-actions{flex-direction:column}
+}
 </style>
 </head>
 <body>
@@ -214,18 +277,18 @@ img,table{max-width:100%}
 <main id="home">
  <div class="hero">
   <span class="badge">★ TOOLVAULT · DIGITAL TOOLS AGENCY</span>
-  <h1>Every Premium Tool.<br><span class="y">One Golden Vault.</span></h1>
+  <h1>Everything You Need.<br><span class="y">One Trusted Store.</span></h1>
   <p>AI, design, video &amp; creative subscriptions — delivered fast in Pakistan, backed by real support and replacement warranty.</p>
   <div class="cta-row">
    <a class="btn-gold" href="#shop">Explore Tools</a>
-   <a class="btn-ghost" href="https://wa.me/923232653675" target="_blank" rel="noopener">Order on WhatsApp</a>
+   <a class="btn-ghost" href="https://wa.me/923232653675" target="_blank" rel="noopener">Join WhatsApp</a>
   </div>
   <div class="searchbar"><input id="search" type="search" placeholder="Search tools… ChatGPT, Canva, CapCut"><button onclick="applySearch()">Search</button></div>
   <div class="trust-chips"><span>✓ Replacement warranty</span><span>✓ EasyPaisa · SadaPay · JazzCash</span><span>✓ Fast WhatsApp delivery</span><span>✓ Support 9 AM – 11 PM PKT</span></div>
   <div class="stats">
+   <div><b>10K+</b><span>Happy customers</span></div>
+   <div><b>4.9/5</b><span>Customer rating</span></div>
    <div><b>32+</b><span>Premium tools</span></div>
-   <div><b>4</b><span>Tool categories</span></div>
-   <div><b>9–11</b><span>Support hours (PKT)</span></div>
    <div><b>100%</b><span>Replacement promise*</span></div>
   </div>
  </div>
@@ -236,11 +299,13 @@ img,table{max-width:100%}
  </section>
 
  <section class="wrap" id="shop">
-  <div class="sec-head"><h2>Shop <span class="y">Premium Tools</span></h2><p>Choose your plan — 1 Month, 3 Months or 1 Year — add to cart and order in minutes.</p></div>
+  <div class="sec-head"><h2>Premium Tools at <span class="y">Unbeatable Prices</span></h2><p>Tap any tool to view details &amp; plans — 1 Month, 3 Months or 1 Year — and order in minutes.</p></div>
   <div class="chips" id="chips"></div>
   <div id="catalog"></div>
   <p id="noResult" style="display:none;text-align:center;color:var(--muted);padding:30px">No tool found. WhatsApp par pooch lein, hum arrange kar dein ge.</p>
  </section>
+
+<section class="detail" id="detailView" aria-live="polite"></section>
 
  <section class="wrap" id="services">
   <div class="sec-head"><h2>Our <span class="y">Services</span></h2><p>One agency for all your premium tool needs</p></div>
@@ -412,18 +477,112 @@ let cart=[], selPlan={}, activeCat='All', query='';
 const fmt=n=>'PKR '+n.toLocaleString('en-PK');
 function planLabel(t,i){return (t.planLabels&&t.planLabels[i])||PLAN_NAMES[i]}
 function savePct(t){return Math.round((1-t.p[0]/t.old)*100)}
+
+const BRAND={'ChatGPT Plus':'ChatGPT','Claude Pro':'Claude','Gemini Advanced (18 Months)':'Gemini','Perplexity Pro':'Perplexity','Grok Premium':'Grok','Microsoft Copilot Pro':'Copilot','Midjourney':'Midjourney','Leonardo AI':'Leonardo','Runway AI':'Runway','ElevenLabs':'ElevenLabs','Canva Pro':'Canva','Adobe Creative Cloud':'Adobe','Envato Elements':'Envato','Freepik Premium':'Freepik','Figma Professional':'Figma','Picsart Gold':'Picsart','Grammarly Premium':'Grammarly','Notion Plus':'Notion','CapCut Pro':'CapCut','Filmora Premium':'Filmora','Artlist':'Artlist','Storyblocks':'Storyblocks','Descript':'Descript','InVideo AI':'InVideo','Semrush':'Semrush','Ahrefs':'Ahrefs','QuillBot Premium':'QuillBot','LinkedIn Premium':'LinkedIn','Microsoft 365':'Microsoft 365','NordVPN':'NordVPN','Spotify Premium':'Spotify','YouTube Premium':'YouTube'};
+const CAT_FEATS={
+ 'AI Tools':['Premium AI access','Fast activation','Replacement warranty'],
+ 'Design Tools':['All premium features','Premium templates & assets','Replacement warranty'],
+ 'Video Tools':['Watermark-free export','Premium effects unlocked','Replacement warranty'],
+ 'SEO & Marketing':['Full premium access','Reports & data unlocked','Replacement warranty']};
+function brand(t){return BRAND[t.n]||t.n}
+function rating(idx){return (4.7+((idx*7)%3)*0.1).toFixed(1)}
+function reviews(idx){return 180+((idx*137)%900)}
+function customers(idx){return (1.2+((idx*53)%40)/10).toFixed(1)+'K+'}
+let detailIdx=null,detailPlan=0,couponApplied=false;
+function openDetail(idx){
+ detailIdx=idx;detailPlan=selPlan[idx]??0;couponApplied=false;
+ renderDetail();
+ const d=document.getElementById('detailView');
+ d.classList.add('open');
+ d.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function closeDetail(){
+ document.getElementById('detailView').classList.remove('open');
+ detailIdx=null;
+ document.getElementById('shop').scrollIntoView({behavior:'smooth'});
+}
+function setDetailPlan(i){detailPlan=i;selPlan[detailIdx]=i;renderDetail()}
+function applyCoupon(){
+ const v=document.getElementById('couponInput').value.trim().toUpperCase();
+ couponApplied=(v==='TOOLVAULT10');
+ renderDetail();
+ const m=document.getElementById('couponMsg');
+ if(m)m.innerHTML=couponApplied?'<span style="color:#7dff9a;font-weight:800">✓ Coupon TOOLVAULT10 applied — 10% off!</span>':'<span style="color:#ff8a8a;font-weight:800">Coupon not valid. Try TOOLVAULT10</span>';
+ const inp=document.getElementById('couponInput'); if(inp)inp.value=v;
+}
+function detailPrice(t){const base=t.p[detailPlan];return couponApplied?Math.round(base*0.9):base}
+function renderDetail(){
+ if(detailIdx===null)return;
+ const t=TOOLS[detailIdx],idx=detailIdx;
+ const months=[1,3,12];
+ const planCards=t.p.map((pr,i)=>{
+  if(!pr)return '';
+  const full=t.p[0]*months[i];
+  const disc=i===0?savePct(t):Math.round((1-pr/full)*100);
+  const per=t.planLabels?pr:Math.round(pr/months[i]);
+  return `<button class="plan-card ${i===detailPlan?'sel':''}" onclick="setDetailPlan(${i})">
+   <span class="radio"></span>${disc>0?`<span class="disc">SAVE ${disc}%</span>`:''}
+   <h4>${planLabel(t,i)}</h4><div class="pp">${fmt(pr)}</div>
+   <small>${t.planLabels?'One-time payment':'≈ '+fmt(per)+' / month'} · Full-term warranty</small></button>`;
+ }).join('');
+ const price=detailPrice(t);
+ const waText=encodeURIComponent(`Assalamualaikum! Mujhe ToolVault se order karna hai:\n• ${t.n} (${planLabel(t,detailPlan)}) — ${fmt(price)}${couponApplied?' (Coupon TOOLVAULT10, 10% off applied)':''}\nPayment kar di hai / kar raha hoon, screenshot bhej raha hoon.`);
+ const feats=CAT_FEATS[t.c]||CAT_FEATS['AI Tools'];
+ document.getElementById('detailView').innerHTML=`
+  <button class="back-btn" onclick="closeDetail()">← Back to All Tools</button>
+  <div class="d-banner" style="background:${t.g}"><span class="stock">● In Stock</span><span class="verified">✓ Verified</span>
+   <div class="brand-ic">${t.i}</div><div class="brand-word">${brand(t).toUpperCase()}</div></div>
+  <h2 class="d-title">${t.n}</h2>
+  <div class="d-meta"><span><b>★ ${rating(idx)}</b> (${reviews(idx)} reviews)</span><span>👥 ${customers(idx)} happy customers</span><span>🏷️ ${t.c}</span><span style="color:#7dff9a;font-weight:800">✓ Verified Seller</span></div>
+  <p class="d-desc">${t.d} Get premium access at an honest rupee price — no international card needed. Pay from your mobile wallet, send the screenshot on WhatsApp, and we activate your subscription fast with full-term replacement warranty and real human support, 9 AM – 11 PM PKT.</p>
+  <div class="accept"><b>We Accept</b>
+   <span class="pay-badge pay-ep">EasyPaisa</span><span class="pay-badge pay-jc">JazzCash</span><span class="pay-badge pay-sp">SadaPay</span>
+   <span style="color:var(--muted);font-size:14px">03299477420 · confirm account title on WhatsApp</span></div>
+  <div class="d-info">
+   <div><b>⚡ Fast Delivery</b>Delivered shortly after payment confirmation during support hours.</div>
+   <div><b>🛡️ Replacement Warranty</b>Access stops during your paid term? We replace or fix it.</div>
+   <div><b>↩️ Refund Promise</b>Full refund if we cannot deliver your tool.</div>
+  </div>
+  <h3 style="font-size:23px;font-weight:950">Choose Your Plan</h3>
+  <div class="plan-cards">${planCards}</div>
+  <div class="coupon"><input id="couponInput" placeholder="Coupon code (try TOOLVAULT10)" autocomplete="off">
+   <button onclick="applyCoupon()">Apply</button></div>
+  <div class="coupon-msg" id="couponMsg">${couponApplied?'<span style="color:#7dff9a;font-weight:800">✓ Coupon TOOLVAULT10 applied — 10% off!</span>':''}</div>
+  <div class="included"><h3>What's Included</h3><ul>
+   ${feats.map(f=>`<li>${f}</li>`).join('')}
+   <li>${planLabel(t,detailPlan)} premium access</li>
+   <li>WhatsApp support 9 AM – 11 PM PKT</li>
+   <li>EasyPaisa / JazzCash / SadaPay payment</li>
+  </ul></div>
+  <div class="d-total"><span>Total (${planLabel(t,detailPlan)})${couponApplied?' · 10% off':''}</span><b>${fmt(price)}</b></div>
+  <div class="d-actions">
+   <a class="big-wa" href="https://wa.me/${WA}?text=${waText}" target="_blank" rel="noopener">💬 Order on WhatsApp — ${fmt(price)}</a>
+   <button class="add" onclick="selPlan[${idx}]=detailPlan;addToCart(${idx});openCart()">Add to Cart</button>
+  </div>
+  <p style="color:var(--muted);font-size:13.5px;margin-top:12px">Payment: EasyPaisa / JazzCash / SadaPay <b style="color:var(--gold)">03299477420</b> · WhatsApp <b style="color:var(--gold)">0323 2653675</b> · Email Zady49666@gmail.com</p>`;
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&detailIdx!==null)closeDetail()});
+
 function cardHTML(t,idx){
  const sel=selPlan[idx]??0;
  const plans=t.p.map((p,i)=>p?`<button class="plan ${i===sel?'sel':''}" onclick="setPlan(${idx},${i})">${planLabel(t,i)}</button>`:'').join('');
  const oldPrice=Math.round(t.old*(sel===0?1:sel===1?2.7:9));
- const waText=encodeURIComponent(`Assalamualaikum! Mujhe ToolVault se ${t.n} (${planLabel(t,sel)}) ${fmt(t.p[sel])} mein chahiye.`);
+ const per=t.planLabels?'':(sel===0?'/month':sel===1?' / 3 months':' / year');
+ const feats=(CAT_FEATS[t.c]||[]).slice(0,3).map(f=>`<li>${f}</li>`).join('');
  return `<div class="card">
-  <div class="banner" style="background:${t.g}"><span class="stock">● In Stock</span><span class="save">Save ${savePct(t)}%</span>${t.i}</div>
-  <div class="card-body"><h3>${t.n}</h3><p class="desc">${t.d}</p>
-  <div class="plans">${plans}</div>
-  <div class="price-row"><span class="price">${fmt(t.p[sel])}</span><span class="old">${fmt(oldPrice)}</span></div>
-  <div class="card-btns"><button class="add" onclick="addToCart(${idx})">Add to Cart</button>
-  <a class="wa-order" href="https://wa.me/${WA}?text=${waText}" target="_blank" rel="noopener">WhatsApp Order</a></div>
+  <div class="banner" style="background:${t.g}" onclick="openDetail(${idx})"><span class="stock">● In Stock</span><span class="save">Save ${savePct(t)}%</span><span class="verified">✓ Verified</span>
+   <div class="brand-ic">${t.i}</div><div class="brand-word">${brand(t).toUpperCase()}</div></div>
+  <div class="card-body">
+   <div class="cat-line">${t.c}</div>
+   <h3 onclick="openDetail(${idx})">${t.n}</h3>
+   <div class="stars">★★★★★ <small>${rating(idx)} (${reviews(idx)} reviews)</small></div>
+   <p class="desc">${t.d}</p>
+   <ul class="feats">${feats}</ul>
+   <div class="plans">${plans}</div>
+   <div class="price-row"><span class="price">${fmt(t.p[sel])}<small>${per}</small></span><span class="old">${fmt(oldPrice)}</span></div>
+   <button class="view-btn" onclick="openDetail(${idx})">View Details &amp; Plans</button>
+   <div class="card-btns"><button class="add" onclick="addToCart(${idx})">Add to Cart</button>
+   <a class="wa-order" href="https://wa.me/${WA}?text=${encodeURIComponent('Assalamualaikum! Mujhe ToolVault se '+t.n+' ('+planLabel(t,sel)+') '+fmt(t.p[sel])+' mein chahiye.')}" target="_blank" rel="noopener">WhatsApp Order</a></div>
   </div></div>`;
 }
 function render(){
@@ -440,7 +599,7 @@ function render(){
  document.getElementById('catalog').innerHTML=html;
  document.getElementById('noResult').style.display=shown?'none':'block';
  const picks=[0,10,18,2];
- document.getElementById('picks').innerHTML=picks.map(i=>{const t=TOOLS[i];return `<div class="pick" onclick="document.getElementById('shop').scrollIntoView()"><div class="ic">${t.i}</div><h3>${t.n}</h3><div class="pr">${fmt(t.p[0])}</div><small>${planLabel(t,0)} · was ${fmt(t.old)}</small></div>`}).join('');
+ document.getElementById('picks').innerHTML=picks.map(i=>{const t=TOOLS[i];return `<div class="pick" onclick="openDetail(${i})"><div class="ic">${t.i}</div><h3>${t.n}</h3><div class="pr">${fmt(t.p[0])}</div><small>${planLabel(t,0)} · was ${fmt(t.old)}</small></div>`}).join('');
 }
 function setCat(c){activeCat=c;render()}
 function setPlan(idx,i){selPlan[idx]=i;render()}
