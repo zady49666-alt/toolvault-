@@ -189,6 +189,9 @@ img,table{max-width:100%}
  .bottom-nav a{min-width:56px;min-height:48px;justify-content:center}
 }
 @media(max-width:380px){.grid,.picks{grid-template-columns:repeat(2,minmax(0,1fr))!important}.logo{font-size:15px}}
+.copy-num{background:var(--gold);border:0;border-radius:999px;padding:5px 13px;font-weight:900;cursor:pointer;margin-left:8px}
+.wa-float{position:fixed;right:16px;bottom:96px;z-index:70;background:#25d366;color:#062b16;font-weight:950;border-radius:999px;padding:13px 18px;box-shadow:0 12px 34px rgba(0,0,0,.55)}
+@media(min-width:681px){.wa-float{bottom:22px}}
 </style>
 </head>
 <body>
@@ -340,6 +343,7 @@ img,table{max-width:100%}
  </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/923232653675?text=Assalamualaikum!%20Mujhe%20ToolVault%20se%20tool%20chahiye." target="_blank" rel="noopener">💬 WhatsApp</a>
 <nav class="bottom-nav">
  <a href="#shop"><span class="bi">🛍️</span>Shop</a>
  <a href="#shop"><span class="bi">🔧</span>Tools</a>
@@ -350,13 +354,13 @@ img,table{max-width:100%}
 <div class="modal-bg" id="cartModal" onclick="if(event.target===this)closeCart()">
  <div class="modal">
   <button class="close-x" onclick="closeCart()">✕</button>
-  <h3>🛒 Your Cart &amp; Checkout</h3>
+  <h3>🛒 Order Summary &amp; Checkout</h3><p style="color:var(--muted);font-size:13.5px;margin-bottom:10px">Plan aur total check karein, payment karke screenshot WhatsApp (0323 2653675) par bhej dein.</p>
   <div id="cartItems"></div>
   <div class="total-row"><span>Total</span><span id="cartTotal">PKR 0</span></div>
   <h3 style="margin-top:8px">Payment Methods</h3>
-  <div class="pay-method"><b>EasyPaisa</b><span class="num">03299477420</span><br><small>Is number par total amount bhej kar screenshot WhatsApp par bhej dein.</small></div>
-  <div class="pay-method"><b>SadaPay</b><span class="num">03299477420</span><br><small>SadaPay se bhi isi number par payment kar sakte hain.</small></div>
-  <div class="pay-method"><b>JazzCash</b><span class="num">Confirm on WhatsApp</span><br><small>JazzCash number aur account title payment se pehle WhatsApp par confirm karein.</small></div>
+  <div class="pay-method"><b>EasyPaisa</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp. Total amount bhej kar screenshot WhatsApp par bhej dein.</small></div>
+  <div class="pay-method"><b>SadaPay</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp. SadaPay se bhi isi number par payment kar sakte hain.</small></div>
+  <div class="pay-method"><b>JazzCash</b><span class="num">03299477420</span> <button class="copy-num" onclick="copyNum(this)">Copy</button><br><small>Account title: confirm name on WhatsApp before paying.</small></div>
   <a class="big-wa" id="waCheckout" href="#" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
   <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:10px">Payment karke screenshot isi WhatsApp chat mein bhej dein — order confirm ho jayega.<br>Support email: <a href="mailto:Zady49666@gmail.com" style="color:var(--gold)">Zady49666@gmail.com</a></p>
  </div>
@@ -466,5 +470,6 @@ function showToast(m){const t=document.getElementById('toast');t.textContent=m;t
 render();updateCart();
 </script>
 <script>document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mmenu').classList.remove('open')));</script>
+<script>function copyNum(b){navigator.clipboard&&navigator.clipboard.writeText('03299477420');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)}</script>
 </body>
 </html>
