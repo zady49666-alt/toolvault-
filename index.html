@@ -393,16 +393,25 @@ section,.hero,footer{scroll-margin-top:92px}
  .card-body{padding:9px}
  .price-box .price{font-size:16.5px}
 }
+
+/* social-page-section-2027-01-01 */
+.social-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.social-card{background:var(--surface);border:1px solid var(--border2);border-radius:22px;padding:28px 22px;text-align:center}
+.social-card .sic2{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-size:30px;font-weight:950;color:#fff}
+.social-card h3{font-size:20px;margin-bottom:8px}.social-card p{color:var(--muted);font-size:14px;margin-bottom:18px;min-height:42px}
+.social-card .view-btn{display:block;text-decoration:none}
+.social-card.soon{opacity:.75}
+@media(max-width:760px){.social-grid{grid-template-columns:1fr;gap:13px}.social-card{padding:24px 18px}.social-card p{min-height:0}}
 </style></head>
 <body>
 <header><div class="pill">
 <a class="logo" href="#home"><span class="logo-mark">T</span>Tool<b>Vault</b></a>
-<nav class="main"><a href="#home" class="active">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav class="main"><a href="#home" class="active">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#social">Social</a><a href="#contact">Contact</a></nav>
 <button class="icon-btn" onclick="focusSearch()" aria-label="Search">🔍</button>
 <a class="wa-btn" href="https://wa.me/923232653675" target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
 <button class="icon-btn burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu" onclick="const m=document.getElementById('mmenu');const o=m.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'✕':'☰'">☰</button>
 </div>
-<div class="mobile-menu" id="mmenu"><a href="#home">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a><div class="social-row"><a href="https://facebook.com/61598160152474" target="_blank" rel="noopener">f Facebook</a><a href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 WhatsApp</a><a class="soon" href="#contact" aria-label="Instagram coming soon">◎ Instagram Soon</a></div><a href="https://wa.me/923232653675">WhatsApp: 0323 2653675</a></div>
+<div class="mobile-menu" id="mmenu"><a href="#home">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#social">Follow Us / Social Media</a><a href="https://wa.me/923232653675">WhatsApp: 0323 2653675</a></div>
 </header>
 
 <main id="homePage"><div class="wrap">
@@ -454,14 +463,21 @@ section,.hero,footer{scroll-margin-top:92px}
 
 <section id="about"><div class="sec-head"><span class="eyebrow">● ABOUT US</span><h2>About <span class="y">ToolVault</span></h2><p>ToolVault is a Pakistan-based digital tools agency helping students, freelancers, designers and creators access premium AI, design and video tools at honest rupee prices — without needing an international card.</p></div></section>
 
+
+<section id="social"><div class="sec-head"><span class="eyebrow">● FOLLOW US</span><h2>Our <span class="y">Social Media</span></h2><p>Visit our pages, see daily posts and offers, and message us directly. Real store, real updates — follow us to build trust before you order.</p></div>
+<div class="social-grid">
+<div class="social-card"><div class="sic2" style="background:#1877F2">f</div><h3>Facebook</h3><p>Daily tool posts, prices and offers on our Facebook profile.</p><a class="view-btn" href="https://facebook.com/61598160152474" target="_blank" rel="noopener">Visit Facebook</a></div>
+<div class="social-card soon"><div class="sic2" style="background:linear-gradient(45deg,#f59e0b,#ec4899,#8b5cf6)">◎</div><h3>Instagram</h3><p>Coming soon. Our Instagram page is being set up.</p><a class="view-btn" href="#social" aria-disabled="true">Coming Soon</a></div>
+<div class="social-card"><div class="sic2" style="background:#25D366">💬</div><h3>WhatsApp</h3><p>Order directly and get instant delivery on WhatsApp.</p><a class="view-btn" href="https://wa.me/923232653675" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</div></section>
 <div class="cta-panel"><h2>Ready to Get Started?</h2><p>Apna favourite premium tool aaj hi hasil karo. WhatsApp par message karo, payment karo, aur minutes mein access pao.</p><a class="btn-yellow" href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 Order via WhatsApp</a></div>
 </div></main>
 
 <div class="detail wrap" id="detail"></div>
 
 <footer id="contact"><div class="wrap"><div class="foot-grid">
-<div><a class="logo" href="#home"><span class="logo-mark">T</span>Tool<b>Vault</b></a><p style="margin-top:14px">Premium Tools, Honest Prices. Pakistan's trusted digital tools agency — instant WhatsApp delivery with replacement warranty.</p><div class="social-row"><a href="https://facebook.com/61598160152474" target="_blank" rel="noopener">f Facebook</a><a href="https://wa.me/923232653675" target="_blank" rel="noopener">💬 WhatsApp</a><a class="soon" href="#contact" aria-label="Instagram coming soon">◎ Instagram Soon</a><a href="mailto:zady49666@gmail.com">✉️ Email</a></div><p style="margin-top:12px">WhatsApp: 0323 2653675<br>zady49666@gmail.com</p></div>
-<div><h4>Explore</h4><a href="#home">Home</a><a href="#tools">All Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></div>
+<div><a class="logo" href="#home"><span class="logo-mark">T</span>Tool<b>Vault</b></a><p style="margin-top:14px">Premium Tools, Honest Prices. Pakistan's trusted digital tools agency — instant WhatsApp delivery with replacement warranty.</p><div class="social-row"><a href="#social">Follow Us / Social Media</a></div><p style="margin-top:12px">WhatsApp: 0323 2653675<br>zady49666@gmail.com</p></div>
+<div><h4>Explore</h4><a href="#home">Home</a><a href="#tools">All Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About Us</a><a href="#social">Social Media</a><a href="#contact">Contact Us</a></div>
 <div><h4>Subscriptions</h4><a href="#tools">ChatGPT Plus</a><a href="#tools">Canva Pro</a><a href="#tools">CapCut Pro</a><a href="#tools">Gemini Advanced</a><a href="#tools">Netflix / Streaming</a></div>
 <div><h4>Security &amp; Trust</h4><div class="security-box"><div class="shield">🛡️</div><b>100% Secure Checkout</b><p style="margin-top:8px">EasyPaisa / JazzCash / SadaPay<br>03299477420</p><p>Replacement warranty on every subscription. Support Mon–Sun, 9 AM – 11 PM PKT.</p></div></div>
 </div>
