@@ -258,6 +258,108 @@ header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,
 .pack-cat{color:var(--yellow);font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin-bottom:7px}
 .pack .pp:before{content:"Price"}
 @media(max-width:760px){.z-logo{width:68px;height:68px;font-size:38px}.edit-cover{height:146px}.edit-cover .cover-emoji{font-size:46px}.edit-cover .cover-title{font-size:21px}}
+
+/* mobile-trust-fix-2027-01-01: phone layout, menu, hero, picks, cards */
+html,body{overflow-x:hidden;max-width:100%}
+img{max-width:100%}
+section,.hero,footer{scroll-margin-top:92px}
+@media(max-width:1024px){
+ .pill .logo{margin-right:auto}
+ .hero>div:first-child{max-width:760px}
+ .picks-wrap{max-width:720px;width:100%}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stats>div{border-bottom:1px solid var(--border)}
+}
+@media(max-width:760px){
+ body{padding-bottom:104px}
+ header{top:8px}
+ .pill{gap:6px;padding:7px 8px 7px 11px}
+ .logo{gap:7px;font-size:16.5px}.logo-mark{width:34px;height:34px;min-width:34px;font-size:16px}
+ .icon-btn{width:44px;height:44px;min-width:44px;font-size:16px}
+ .wa-btn{padding:10px 13px;min-height:44px}
+ .mobile-menu{top:calc(100% + 8px);border-radius:20px;padding:10px;max-height:min(72vh,520px);z-index:90}
+ .mobile-menu a{padding:14px 15px;font-size:16px;font-weight:700}
+ .mobile-menu a:last-child{background:var(--wa);color:#052e14;border-radius:14px;margin-top:8px;text-align:center;font-weight:950}
+ .hero{padding:30px 0 24px;gap:30px}
+ .hero>div:first-child{display:flex;flex-direction:column;align-items:center;width:100%;min-width:0}
+ .z-logo-wrap{order:-1;margin:0 0 34px}
+ .z-logo{width:64px;height:64px;font-size:36px}
+ .eyebrow{font-size:10px;letter-spacing:.16em;padding:7px 12px;text-align:center;max-width:100%}
+ .hero h1{font-size:clamp(33px,9.6vw,44px);line-height:1.08;margin:18px 0 16px;max-width:100%}
+ .hero p{font-size:16.5px;line-height:1.6;margin-bottom:24px;max-width:100%}
+ .cta-row{width:100%;gap:11px}.cta-row a{flex:1 1 100%;min-height:54px;font-size:16px;padding:0 18px}
+ .mini-trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;margin-top:22px}
+ .mini-trust .mini{padding:11px;gap:8px;min-width:0}.mini-trust .mic{width:32px;height:32px;min-width:32px}
+ .mini-trust b{white-space:normal;font-size:13px}
+ .avatar-trust{flex-direction:column;align-items:center;text-align:center;gap:10px;margin-top:22px;width:100%}
+ .avatar-stack span{width:38px;height:38px;margin-left:-10px}.avatar-stack span:first-child{margin-left:0}
+ .picks-panel{padding:16px;border-radius:20px}
+ .picks-panel h3{font-size:10px;letter-spacing:.16em;padding:7px 12px;margin-bottom:14px}
+ .pick-row{gap:10px;padding:12px;margin-bottom:11px;border-radius:15px}
+ .tile{width:50px;height:50px;min-width:50px;border-radius:12px}.tile img{width:38px;height:38px}
+ .pick-row>div{min-width:0}
+ .pick-row .pn{font-size:15px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .flame{display:inline-block;margin:4px 0 0;font-size:9px;padding:2px 7px}
+ .pick-row .pc{font-size:12px;margin-top:3px}
+ .pick-row .pp{flex-shrink:0}.pick-row .pp b{font-size:16.5px}.pick-row .pp small{font-size:8.5px}
+ .pick-row .arr{display:none}
+ .picks-foot{flex-direction:column;align-items:flex-start;gap:5px;font-size:13px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));border-radius:18px}
+ .stats>div{padding:16px 12px;gap:10px;align-items:flex-start}
+ .stats .sic{width:36px;height:36px;min-width:36px;font-size:18px;border-radius:10px}
+ .stats b{font-size:19px}.stats span{font-size:10px;letter-spacing:.08em;line-height:1.35;display:block}
+ .marquee{margin-top:20px}
+ .sec-head{margin-bottom:24px}.sec-head h2{font-size:clamp(27px,7.6vw,36px);line-height:1.15}
+ .sec-head p{font-size:15px;padding:0 4px}
+ .tools-bar{gap:11px}.chips{max-width:100%;width:100%;padding:2px 0 6px}
+ .chip{padding:10px 16px;min-height:44px}
+ .searchbar{width:100%}.searchbar input{font-size:16px;padding:12px 14px}.searchbar button{min-height:46px;padding:0 18px}
+ .grid{gap:11px}
+ .banner{aspect-ratio:auto;min-height:118px;padding:26px 6px 12px;gap:5px}
+ .banner .blogo{width:54px;height:54px;max-width:60%}
+ .banner .brand{font-size:15.5px;line-height:1.1}
+ .verified,.stock{font-size:8.5px;padding:3px 7px;top:7px}.verified{right:7px}.stock{left:7px}
+ .card-body{padding:12px 11px;gap:8px}.card h3{font-size:14.5px;line-height:1.3}
+ .card .desc{font-size:12px;min-height:0;line-height:1.45}
+ .rate-row{font-size:12px;flex-wrap:wrap;gap:5px}
+ .price-box{padding:10px}.price-box .plabel{font-size:11.5px;display:block;padding-right:52px;line-height:1.3}
+ .price-box .price{font-size:19px}.price-box .per{font-size:12px}.price-box .old{font-size:12.5px}
+ .best{font-size:8.5px;padding:3px 7px}
+ .feats{font-size:11.5px;gap:5px;line-height:1.35}
+ .view-btn{min-height:48px;padding:12px 6px;font-size:13px;line-height:1.25}
+ .packs{gap:13px;padding-bottom:14px}.pack{min-width:min(340px,88vw)}
+ .edit-cover{height:138px}.pack-body{padding:18px}
+ .box,.review{padding:21px}.cta-panel{padding:34px 20px;margin-top:44px}
+ .cta-panel .btn-yellow{width:100%;min-height:54px}
+ footer{margin-top:50px;padding-top:42px}.foot-grid{gap:26px}
+ footer a{padding:4px 0}.socials a{width:46px;height:46px}
+ .bottom-bar{flex-direction:column;gap:8px;padding-bottom:8px}
+ .wa-float{display:inline-flex;align-items:center;gap:6px;bottom:100px;right:12px;padding:12px 17px;font-size:14.5px;z-index:74}
+ .bottom-nav{left:10px;right:10px;bottom:10px;padding:7px 4px}
+ .bottom-nav a{min-width:0;flex:1;padding:4px 2px;font-size:10.5px;min-height:50px}
+ .detail{padding-top:24px}.back-pill{min-height:46px;align-items:center}
+ .detail-banner{min-height:210px;padding:30px 10px 18px}.detail-banner .blogo{width:104px;height:104px}
+ .detail-banner .brand{font-size:29px}
+ .accept,.proof div{padding:16px}.accept .num{font-size:20px;letter-spacing:.02em}
+ .detail-info h1{font-size:clamp(30px,8.4vw,40px)}
+ .proof{gap:10px}.proof b{font-size:17px}
+ .plan-head{gap:10px}.plan-head h2{font-size:22px}
+ .coupon{gap:8px}.coupon input{font-size:16px;padding:13px 14px}.coupon button{padding:0 18px;min-height:50px}
+ .plan-card{gap:11px;padding:15px 13px}.plan-card .ps{font-size:12px;line-height:1.4}
+ .plan-card .pprice{flex-shrink:0}.plan-card .pprice b{font-size:19px}
+ .order-wa{min-height:56px;font-size:16px}
+ .toast{bottom:176px;max-width:calc(100vw - 32px);white-space:normal;text-align:center}
+}
+@media(max-width:380px){
+ .wrap{padding:0 12px}.logo{font-size:15px}.logo-mark{width:32px;height:32px;min-width:32px}
+ .icon-btn{width:42px;height:42px;min-width:42px}.wa-btn{padding:9px 11px}
+ .hero h1{font-size:clamp(31px,9.4vw,36px)}
+ .grid{gap:9px}.card-body{padding:11px 10px}
+ .banner{min-height:112px}.banner .blogo{width:48px;height:48px}
+ .price-box .price{font-size:17.5px}
+ .stats>div{padding:14px 10px}.stats .sic{display:none}
+ .pick-row .pp b{font-size:15.5px}
+}
 </style></head>
 <body>
 <header><div class="pill">
@@ -265,7 +367,7 @@ header.scrolled .pill{box-shadow:0 18px 54px rgba(0,0,0,.75),0 0 0 1px rgba(255,
 <nav class="main"><a href="#home" class="active">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <button class="icon-btn" onclick="focusSearch()" aria-label="Search">🔍</button>
 <a class="wa-btn" href="https://wa.me/923232653675" target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
-<button class="icon-btn burger" onclick="document.getElementById('mmenu').classList.toggle('open')" aria-label="Menu">☰</button>
+<button class="icon-btn burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu" onclick="const m=document.getElementById('mmenu');const o=m.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'✕':'☰'">☰</button>
 </div>
 <div class="mobile-menu" id="mmenu"><a href="#home">Home</a><a href="#tools">Tools</a><a href="#packs">Packs</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://wa.me/923232653675">WhatsApp: 0323 2653675</a></div>
 </header>
@@ -507,5 +609,10 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 if(matchMedia('(hover:hover)').matches){document.addEventListener('mousemove',e=>{const c=e.target.closest('.card');document.querySelectorAll('.card.tilt').forEach(x=>{if(x!==c){x.classList.remove('tilt');x.style.transform=''}});if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.classList.add('tilt');c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateY(-5px)`})}
 /* Hero mouse glow (desktop) */
 if(matchMedia('(hover:hover) and (pointer:fine)').matches){const heroEl=document.querySelector('.hero');if(heroEl){heroEl.addEventListener('mousemove',e=>{const r=heroEl.getBoundingClientRect();heroEl.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');heroEl.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')})}}
+
+/* mobile-trust-fix-2027-01-01: menu close + bottom nav from detail */
+document.addEventListener('click',e=>{const m=document.getElementById('mmenu');if(m.classList.contains('open')&&!e.target.closest('header')){m.classList.remove('open');const b=document.getElementById('burgerBtn');if(b){b.setAttribute('aria-expanded','false');b.textContent='☰'}}});
+document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>{const b=document.getElementById('burgerBtn');if(b){b.setAttribute('aria-expanded','false');b.textContent='☰'}}));
+document.querySelectorAll('.bottom-nav a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(document.getElementById('detail').classList.contains('open')){document.getElementById('detail').classList.remove('open');document.getElementById('homePage').style.display=''}}));
 </script>
 </body></html>
