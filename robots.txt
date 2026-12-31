@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zady49666-alt.github.io/toolvault-/sitemap.xml
