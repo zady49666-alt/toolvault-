@@ -118,6 +118,34 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdro
 @keyframes cardFloat{from{transform:translateY(0) rotateX(1.2deg)}to{transform:translateY(-7px) rotateX(-1.2deg)}}
 @media(prefers-reduced-motion:reduce){.proj,.reveal{animation:none!important;transition:none!important;opacity:1;transform:none}#portfolio::after{animation:none}}
 
+
+/* mini real-website preview inside cards */
+.b-screen{padding:0;min-height:210px;justify-content:flex-start;overflow:hidden}
+.mini{position:absolute;inset:0;display:flex;flex-direction:column;color:#f3efe7;font-family:Inter,system-ui,sans-serif;transition:transform .5s ease}
+.proj:hover .mini{transform:scale(1.045)}
+.mini::before{content:"";position:absolute;inset:0;background:radial-gradient(340px 180px at 50% -20%,var(--acc)55,transparent 65%),linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45));pointer-events:none}
+.m-nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;background:rgba(0,0,0,.5);border-bottom:1px solid rgba(255,255,255,.1)}
+.m-logo{font-family:Georgia,serif;font-weight:700;font-size:11.5px;white-space:nowrap}
+.m-logo b{color:var(--acc)}
+.m-links{display:flex;gap:9px;font-size:8px;letter-spacing:.8px;text-transform:uppercase;opacity:.75}
+.m-navbtn{background:var(--acc);color:#141414;font-size:8.5px;font-weight:800;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.m-hero{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 18px 6px}
+.m-kick{font-size:7.5px;letter-spacing:2px;text-transform:uppercase;color:var(--acc);font-weight:700}
+.m-h1{font-family:Georgia,serif;font-size:16.5px;line-height:1.18;font-weight:700;margin:6px 0 5px;max-width:300px;text-shadow:0 3px 12px rgba(0,0,0,.5)}
+.m-sub{font-size:9px;line-height:1.45;color:rgba(255,255,255,.82);max-width:290px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.m-badge{margin-top:8px;font-size:8.5px;font-weight:700;border:1px solid var(--acc)88;border-radius:99px;padding:3px 10px;background:rgba(0,0,0,.35)}
+.m-badge b{color:var(--acc)}
+.m-ctas{display:flex;gap:7px;margin-top:9px}
+.m-ctas span{font-size:9px;font-weight:800;padding:6px 14px;border-radius:99px}
+.m-main{background:var(--acc);color:#141414;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.m-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.m-cards{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:9px 12px 12px}
+.m-cards i{display:block;height:26px;border-radius:8px;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);position:relative}
+.m-cards i::after{content:"";position:absolute;left:7px;right:40%;top:8px;height:4px;border-radius:99px;background:var(--acc);opacity:.85}
+.m-cards i::before{content:"";position:absolute;left:7px;right:22%;top:16px;height:3px;border-radius:99px;background:rgba(255,255,255,.5)}
+.concept{z-index:3}
+@media(max-width:600px){.b-screen{min-height:200px}.m-links{display:none}}
+
 /* Services */
 .services{background:var(--ink);color:#fff}
 .services .sub{color:#bdbdbd}
@@ -272,47 +300,47 @@ a.info-card:hover{border-color:#ffd7da;transform:translateY(-3px);box-shadow:0 1
     <div class="proj-grid">
       <a class="proj reveal" style="--c1:#0e1411;--c2:#2c4a3a;--d:0.00s" href="https://zady49666-alt.github.io/toolvault-/demos/park-lane-hotel/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>park-lane-hotel · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Hotel · Lahore</small><strong>Park Lane</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book a Room</span></div></div>
+        <div class="b-screen" style="--acc:#b08d57"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Park Lane <b>Hotel</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Reserve Your Stay</span></div><div class="m-hero"><div class="m-kick">107 M.M. Alam Road, Lahore</div><div class="m-h1">Lahore's dining and stay address on M.M. Alam Road</div><div class="m-sub">Elegant rooms and suites, three dining venues, banquet halls, pool, gym and spa.</div><div class="m-badge">★ <b>4.2</b> · 6,800+ Google reviews</div><div class="m-ctas"><span class="m-main">Reserve Your Stay</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Park Lane Hotel</h3><p>Luxury hotel concept on M.M. Alam Road — rooms, dining and banquets with direct reservation.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#3a0d0d;--c2:#8a1c1c;--d:0.07s" href="https://zady49666-alt.github.io/toolvault-/demos/lalqila-lahore/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>lalqila-lahore · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Restaurant · Lahore</small><strong>LalQila</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book a Table</span></div></div>
+        <div class="b-screen" style="--acc:#e05252"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">LalQila <b>Lahore</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Reserve a Table</span></div><div class="m-hero"><div class="m-kick">Garden Town · Falcon Downtown</div><div class="m-h1">The grandeur of a Mughlai feast, every day</div><div class="m-sub">Buffet dining inspired by the Mughal era — hi-tea, dinner and celebrations.</div><div class="m-badge">★ <b>4.0</b> · 7,000+ reviews</div><div class="m-ctas"><span class="m-main">Reserve a Table</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>LalQila Lahore</h3><p>Buffet restaurant concept with clear branch info, menu highlights and table booking.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#241407;--c2:#7a4a16;--d:0.14s" href="https://zady49666-alt.github.io/toolvault-/demos/haveli-restaurant/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>haveli-restaurant · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Restaurant · Lahore</small><strong>Haveli</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Reserve Now</span></div></div>
+        <div class="b-screen" style="--acc:#c9a45c"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Haveli <b>Restaurant</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Reserve a Table</span></div><div class="m-hero"><div class="m-kick">Fort Road Food Street, Lahore</div><div class="m-h1">Dine above the history of old Lahore</div><div class="m-sub">Heritage rooftop dining facing the Badshahi Mosque — nine unique dining spaces.</div><div class="m-badge">★ <b>4.2</b> · 19,000+ Google reviews</div><div class="m-ctas"><span class="m-main">Reserve a Table</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Haveli Restaurant</h3><p>Heritage rooftop dining concept at Fort Road — menu, timings and reservations up front.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#0a1a2f;--c2:#1d4e79;--d:0.21s" href="https://zady49666-alt.github.io/toolvault-/demos/pakland-estate/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>pakland-estate · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Real Estate · Islamabad</small><strong>Pakland Estate</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">View Listings</span></div></div>
+        <div class="b-screen" style="--acc:#c9a45c"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Pakland <b>Estate</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Talk to an Advisor</span></div><div class="m-hero"><div class="m-kick">Luxury Real Estate · Islamabad</div><div class="m-h1">Islamabad's finest addresses, handled with discretion</div><div class="m-sub">Mansions, villas, penthouses and corporate floors across F-7, F-8, E-7 and DHA.</div><div class="m-badge">★ <b>Titanium+</b> · On Zameen since 2018</div><div class="m-ctas"><span class="m-main">Talk to an Advisor</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Pakland Estate</h3><p>Real estate concept for Blue Area — listings, agents and one-tap calling for buyers.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#160f08;--c2:#5c3a17;--d:0.28s" href="https://zady49666-alt.github.io/toolvault-/demos/koyla-chai-restaurant/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>koyla-chai-restaurant · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Restaurant · Karachi</small><strong>Koyla Chai</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book a Table</span></div></div>
+        <div class="b-screen" style="--acc:#e0a458"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Koyla Chai <b>Restaurant</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Book Your Table</span></div><div class="m-hero"><div class="m-kick">Block 2, Clifton · Since 2013</div><div class="m-h1">Karachi's multi-cuisine dining destination</div><div class="m-sub">Pakistani, Pan Asian, Persian, Turkish and Continental kitchens — rooftop and poolside.</div><div class="m-badge">★ <b>4.4</b> · 8,300+ Google reviews</div><div class="m-ctas"><span class="m-main">Book Your Table</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Koyla Chai Restaurant</h3><p>Clifton rooftop concept with menu, hours and WhatsApp table booking.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#101010;--c2:#3d3d3d;--d:0.35s" href="https://zady49666-alt.github.io/toolvault-/demos/atmosphere-fitness/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>atmosphere-fitness · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Gym · Karachi</small><strong>Atmosphere</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Start Trial</span></div></div>
+        <div class="b-screen" style="--acc:#d4af37"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Atmosphere <b>Fitness</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Book a Trial Visit</span></div><div class="m-hero"><div class="m-kick">North Nazimabad, Karachi</div><div class="m-h1">Train in an atmosphere built for results</div><div class="m-sub">Premium strength, cardio, HIIT, boxing and recovery facilities.</div><div class="m-badge">★ <b>4.6</b> · 290+ Google reviews</div><div class="m-ctas"><span class="m-main">Book a Trial Visit</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Atmosphere Fitness</h3><p>Premium gym concept — membership plans, facilities and trial booking.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#2b1020;--c2:#7a2b52;--d:0.42s" href="https://zady49666-alt.github.io/toolvault-/demos/azalea-salon-spa/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>azalea-salon-spa · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Salon &amp; Spa · Karachi</small><strong>Azalea</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book Appointment</span></div></div>
+        <div class="b-screen" style="--acc:#d8a7b1"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Azalea <b>Salon &amp; Spa</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Book Appointment</span></div><div class="m-hero"><div class="m-kick">Women-Only · DHA, Karachi</div><div class="m-h1">Beauty, care and calm — in the heart of DHA</div><div class="m-sub">Hair, skin, bridal and spa rituals by expert practitioners.</div><div class="m-badge">★ <b>4.8</b> · 117 Google reviews</div><div class="m-ctas"><span class="m-main">Book Appointment</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Azalea Salon &amp; Spa</h3><p>DHA salon concept with services, prices and easy appointment booking.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#0d1f16;--c2:#256b45;--d:0.49s" href="https://zady49666-alt.github.io/toolvault-/demos/hotel-daffodils/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>hotel-daffodils · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Hotel · Rawalpindi</small><strong>Hotel Daffodils</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book a Room</span></div></div>
+        <div class="b-screen" style="--acc:#e3c878"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Hotel <b>Daffodils</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Book on WhatsApp</span></div><div class="m-hero"><div class="m-kick">Bahria Town Phase 4, Rawalpindi</div><div class="m-h1">A comfortable family stay in Bahria Town</div><div class="m-sub">Rooms and serviced apartments with clear nightly rates and direct booking.</div><div class="m-badge">★ <b>4.5</b> · Guest rating</div><div class="m-ctas"><span class="m-main">Book on WhatsApp</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Hotel Daffodils</h3><p>Bahria Town hotel concept — rooms, rates and direct WhatsApp booking.</p><span class="view">View Live Demo →</span></div>
       </a>
       <a class="proj reveal" style="--c1:#1a1206;--c2:#8a6414;--d:0.56s" href="https://zady49666-alt.github.io/toolvault-/demos/grand-millennium-hotel/" target="_blank" rel="noopener">
         <div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>grand-millennium-hotel · live demo</span></div>
-        <div class="b-screen"><span class="concept">Concept Redesign</span><small>Hotel · Lahore</small><strong>Grand Millennium</strong><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-btn">Book a Room</span></div></div>
+        <div class="b-screen" style="--acc:#d4af37"><span class="concept">Concept Redesign</span><div class="mini"><div class="m-nav"><span class="m-logo">Grand <b>Millennium</b></span><span class="m-links"><span>Home</span><span>About</span><span>Services</span><span>Contact</span></span><span class="m-navbtn">Book Your Stay</span></div><div class="m-hero"><div class="m-kick">9-A Davis Road, Lahore</div><div class="m-h1">Space, service and comfort on Davis Road</div><div class="m-sub">Seventy rooms and suites with restaurant, spa, gym and meeting spaces.</div><div class="m-badge">★ <b>4.0</b> · 1,900+ Google reviews</div><div class="m-ctas"><span class="m-main">Book Your Stay</span><span class="m-ghost">Call Now</span></div></div><div class="m-cards"><i></i><i></i><i></i></div></div></div></div>
         <div class="body"><h3>Grand Millennium Hotel</h3><p>Davis Road hotel concept — premium rooms, facilities and direct reservation.</p><span class="view">View Live Demo →</span></div>
       </a>
     </div>
