@@ -110,6 +110,40 @@ footer .logo-mark{margin:0 auto 14px}
 .reveal{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* hero upgrade — Ali: hero section better */
+.top{padding:14px 5vw;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.42));border-bottom:1px solid rgba(255,255,255,.16)}
+.logo-mark{width:50px;height:50px;flex-basis:50px;font-size:1.15rem;border:1px solid rgba(255,255,255,.35)}
+.logo-name{font-size:1.22rem;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+nav a{padding:8px 14px;border-radius:99px}nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero{min-height:100svh;padding:160px 5vw 110px}
+.hero::after{background:linear-gradient(180deg,rgba(0,0,0,.66),rgba(0,0,0,.38) 40%,rgba(0,0,0,.58) 76%,var(--bg) 100%)}
+.hero-in{max-width:960px}
+.kicker{display:inline-block;padding:8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:99px;
+background:rgba(0,0,0,.38);backdrop-filter:blur(8px);color:#fff;font-size:.74rem}
+h1{font-size:clamp(2.7rem,7.2vw,5.2rem);line-height:1.04;letter-spacing:-.01em;margin:24px 0 18px;
+text-shadow:0 6px 34px rgba(0,0,0,.65),0 2px 8px rgba(0,0,0,.5)}
+.sub{font-size:clamp(1.05rem,2.2vw,1.28rem);line-height:1.6;color:#fff;max-width:680px;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.badge{margin-top:26px;padding:10px 24px;font-size:.98rem;color:#fff;border-color:rgba(255,255,255,.5);
+background:rgba(0,0,0,.45);backdrop-filter:blur(10px);box-shadow:0 14px 34px -12px rgba(0,0,0,.7)}
+.ctas{margin-top:36px}
+.ctas .btn{padding:16px 34px;font-size:1.05rem;min-height:56px;display:inline-flex;align-items:center}
+.ctas .btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 38px -12px var(--ac)}
+.ctas .ghost{border-color:rgba(255,255,255,.65);background:rgba(0,0,0,.38);backdrop-filter:blur(8px)}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:2;color:#fff;opacity:.85;
+font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;text-align:center}
+.scroll-cue::after{content:'';display:block;width:22px;height:36px;margin:8px auto 0;border:2px solid rgba(255,255,255,.7);
+border-radius:12px;background:radial-gradient(circle at 50% 26%,#fff 0 3px,transparent 4px);animation:cueDrop 1.8s ease-in-out infinite}
+@keyframes cueDrop{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(7px);opacity:.55}}
+@media(max-width:820px){
+ .hero{padding:130px 6vw 100px;min-height:100svh}
+ h1{font-size:clamp(2.15rem,10.5vw,3.1rem)}
+ .kicker{font-size:.66rem;letter-spacing:.16em}
+ .ctas{flex-direction:column;align-items:stretch;max-width:340px;margin-inline:auto}
+ .ctas .btn{justify-content:center;width:100%}
+ .logo-name{font-size:1.05rem;max-width:52vw}
+ .top .btn{padding:10px 18px;font-size:.9rem}
+}
 </style></head><body>
 <header class="top">
  <a class="logo" href="#top"><span class="logo-mark">TW</span>
@@ -123,6 +157,7 @@ footer .logo-mark{margin:0 auto 14px}
  <p class="sub fade-up d2">Seasonal menus and warm hospitality at Stoke Holy Cross — book your table today.</p>
  <div class="fade-up d2"><span class="badge">★ Book a table</span></div>
  <div class="ctas fade-up d3"><a class="btn" href="#contact">Book a Table</a><a class="btn ghost" href="#services">Explore Services</a></div>
+ <a class="scroll-cue" href="#about">Scroll</a>
 </div></div>
 <div class="marquee"><div class="marquee-track"><span>✦ Stoke Holy Cross, Norwich</span><span>✦ Seasonal dining</span><span>✦ Sunday lunch</span><span>✦ Private events</span><span>✦ Stoke Holy Cross, Norwich</span><span>✦ Seasonal dining</span><span>✦ Sunday lunch</span><span>✦ Private events</span></div></div>
 <section class="about" id="about">
