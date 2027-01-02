@@ -120,6 +120,35 @@ footer{border-top:1px solid var(--line);padding:38px 0 30px}
 .foot-links{display:flex;gap:26px;font-weight:600;font-size:14.5px;flex-wrap:wrap}
 .foot-links a:hover{color:var(--red)}
 .copy{color:var(--grey);font-size:13.5px;margin-top:22px;text-align:center}
+/* Contact form */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;margin-top:42px;align-items:start}
+.info-cards{display:grid;gap:16px}
+.info-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;transition:.25s}
+a.info-card:hover{border-color:#ffd7da;transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.1)}
+.info-icon{width:52px;height:52px;flex:0 0 52px;border-radius:14px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900}
+.info-icon.green{background:#25d366}
+.info-card small{display:block;color:var(--grey);font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700}
+.info-card b{font-size:17px;word-break:break-all}
+.info-card p{color:var(--grey);font-size:13.5px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 30px;box-shadow:0 22px 50px rgba(0,0,0,.08)}
+.form-card h3{font-size:23px;font-weight:800;margin-bottom:6px}
+.form-card>p{color:var(--grey);font-size:14.5px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:7px}
+.field label span{color:var(--red)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:15.5px;color:var(--ink);background:var(--light);border:2px solid var(--line);border-radius:13px;padding:13px 15px;outline:none;transition:.2s}
+.field textarea{min-height:118px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red);background:#fff;box-shadow:0 0 0 4px rgba(232,0,13,.1)}
+.field.error input,.field.error textarea{border-color:var(--red);background:#fff5f5}
+.err{display:none;color:var(--red);font-size:13.5px;font-weight:600;margin-top:6px}
+.field.error .err{display:block}
+.form-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.form-btns .btn{border:none;cursor:pointer;font-family:inherit}
+.btn.whatsapp{background:#25d366;box-shadow:0 10px 24px rgba(37,211,102,.3)}
+.btn.whatsapp:hover{background:#1eb856}
+.form-note{color:var(--grey);font-size:13px;margin-top:16px;text-align:center}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.form-card{padding:26px 20px}.form-btns .btn{width:100%;justify-content:center}}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;box-shadow:0 14px 32px rgba(0,0,0,.25);font-size:15px}
 </style>
 </head>
@@ -279,9 +308,69 @@ footer{border-top:1px solid var(--line);padding:38px 0 30px}
       <div>
         <div class="kicker">Let's Talk</div>
         <h2>Got a Project in Mind?</h2>
-        <p>Message me on WhatsApp and I will prepare a free demo of your new website. No advance, no obligation — just see the design first.</p>
+        <p>Fill the form below and I will prepare a free demo of your new website. No advance, no obligation — just see the design first.</p>
       </div>
-      <a class="btn" href="https://wa.me/923232653675?text=Assalamualaikum%20Zahid%2C%20I%20want%20a%20free%20website%20demo%20for%20my%20business" target="_blank" rel="noopener">Contact Me →</a>
+      <a class="btn" href="#contact-form">Fill the Form ↓</a>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <div class="kicker">Contact Info</div>
+        <h2>Let's Build Your<br><span class="red">New Website</span></h2>
+        <p class="sub">Call, WhatsApp or email me directly — or fill the form and your details will reach me on WhatsApp instantly.</p>
+        <div class="info-cards" style="margin-top:28px">
+          <a class="info-card" href="https://wa.me/923232653675?text=Assalamualaikum%20Zahid%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener">
+            <span class="info-icon green">✆</span>
+            <span><small>WhatsApp / Phone</small><b>0323 2653675</b><p>Tap to chat on WhatsApp</p></span>
+          </a>
+          <a class="info-card" href="tel:+923232653675">
+            <span class="info-icon">☎</span>
+            <span><small>Call Me</small><b>+92 323 2653675</b><p>Tap to call directly</p></span>
+          </a>
+          <a class="info-card" href="mailto:zady49666@gmail.com?subject=Website%20Enquiry%20for%20My%20Business">
+            <span class="info-icon">✉</span>
+            <span><small>Gmail</small><b>zady49666@gmail.com</b><p>Tap to send an email</p></span>
+          </a>
+          <div class="info-card">
+            <span class="info-icon">⌖</span>
+            <span><small>Location</small><b>Pakistan</b><p>Working with businesses across Pakistan</p></span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-card" id="contact-form" novalidate>
+        <h3>Request Your Free Demo</h3>
+        <p>Tell me about your business — I reply on WhatsApp with your free website demo.</p>
+        <div class="field" id="f-name">
+          <label for="cf-name">Your Name <span>*</span></label>
+          <input id="cf-name" type="text" placeholder="e.g. Ahmed Khan" autocomplete="name">
+          <div class="err">Please write your name so I know who I am talking to.</div>
+        </div>
+        <div class="field">
+          <label for="cf-contact">Email or Phone</label>
+          <input id="cf-contact" type="text" placeholder="e.g. 0300 1234567 or you@gmail.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="cf-type">Business Type</label>
+          <select id="cf-type">
+            <option>Hotel</option>
+            <option>Restaurant</option>
+            <option>Clinic</option>
+            <option>Salon</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field" id="f-message">
+          <label for="cf-message">Message <span>*</span></label>
+          <textarea id="cf-message" placeholder="e.g. I run a hotel in Lahore and want a new website with online booking..."></textarea>
+          <div class="err">Please write a short message about your business.</div>
+        </div>
+        <div class="form-btns">
+          <button class="btn whatsapp" type="submit">Send on WhatsApp →</button>
+          <button class="btn ghost" type="button" id="cf-email">Send via Email</button>
+        </div>
+        <p class="form-note">Free demo first · 50% advance · 50% after launch</p>
+      </form>
     </div>
   </div>
 </section>
@@ -307,5 +396,47 @@ footer{border-top:1px solid var(--line);padding:38px 0 30px}
 
 <a class="wa-float" href="https://wa.me/923232653675?text=Assalamualaikum%20Zahid%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener">WhatsApp Me</a>
 
+<script>
+(function(){
+  var form=document.getElementById('contact-form');
+  function val(id){return document.getElementById(id).value.trim();}
+  function validate(){
+    var ok=true;
+    var nameField=document.getElementById('f-name');
+    var msgField=document.getElementById('f-message');
+    nameField.classList.toggle('error',!val('cf-name'));
+    msgField.classList.toggle('error',!val('cf-message'));
+    if(!val('cf-name')){ok=false;document.getElementById('cf-name').focus();}
+    else if(!val('cf-message')){ok=false;document.getElementById('cf-message').focus();}
+    return ok;
+  }
+  function details(){
+    var lines=[
+      'Assalamualaikum Zahid, I want a website for my business.',
+      '',
+      'Name: '+val('cf-name'),
+      'Business Type: '+val('cf-type')
+    ];
+    if(val('cf-contact'))lines.push('Email/Phone: '+val('cf-contact'));
+    lines.push('','Message: '+val('cf-message'));
+    return lines.join('\n');
+  }
+  ['cf-name','cf-message'].forEach(function(id){
+    document.getElementById(id).addEventListener('input',function(){
+      this.closest('.field').classList.remove('error');
+    });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!validate())return;
+    window.open('https://wa.me/923232653675?text='+encodeURIComponent(details()),'_blank');
+  });
+  document.getElementById('cf-email').addEventListener('click',function(){
+    if(!validate())return;
+    var subject='Website Enquiry — '+val('cf-type')+' ('+val('cf-name')+')';
+    window.location.href='mailto:zady49666@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(details());
+  });
+})();
+</script>
 </body>
 </html>
